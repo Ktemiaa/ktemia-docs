@@ -108,8 +108,8 @@ Request:
 
 ```json
 {
-  "token": "eyJwIjoxLCJzIjoiNjgyMmZiMzMyMzA4NDZjNGFiZWRiM2Q2OTRiM2YyNjgiLCJ2IjoxfQ",
-  "resultId": "5782"
+  "token": "eyJwIjoxLCJzIjoiYjNjYTdiMWFlZWNlNDhhZjhmNGM2NjkwMDM3Yzc2ZjciLCJ2IjoxfQ",
+  "resultId": "4577442"
 }
 ```
 
@@ -117,21 +117,21 @@ Response:
 
 ```json
 {
-  "resultId": "5782",
+  "resultId": "4577442",
   "property": {
-    "name": "Threadneedles Autograph Collection",
-    "description": "Experience refined luxury combined with incredible convenience at our boutique hotel in London. Perfectly situated within the former Victorian City Bank, it features 5-star guest rooms and suites with distinctive, tim...",
+    "name": "Vintry & Mercer Hotel - Small Luxury Hotels of the World",
+    "description": "2 restaurants, a health club, and a bar/lounge are available at this smoke-free hotel. WiFi in public areas is free. Other amenities include a business center, concierge services, and dry cleaning. \nVintry & Mercer Hotel - Small Luxury Hotels of the World offers 92 air-conditioned accommodations with laptop-compatible safes and espresso makers. Each accommodation is individually decorated. Beds feature premium bedding. LED televisions come with pay movies. Bathrooms include bathrobes, complimentary toiletries, and hair dryers. This London hotel provides complimentary wireless Internet access. Business-friendly amenities include desks and phones. Additionally, rooms include complimentary bottled water and coffee/tea makers. Housekeeping is offered daily and hypo-allergenic bedding can be requested. \nRecreational amenities at the hotel include a health club.",
     "propertyType": {
       "code": "hotel",
       "name": "Hotel"
     },
     "stars": 5,
     "usesStarRating": true,
-    "phone": "+44 207 657 8080",
+    "phone": "+44 203 908 8088",
     "rating": {
-      "score": 8.9,
-      "label": "Very good",
-      "reviewCount": 504
+      "score": 9.4,
+      "label": "Wonderful",
+      "reviewCount": 2142
     },
     "amenities": [
       {
@@ -143,8 +143,8 @@ Response:
         "name": "Air-conditioned"
       },
       {
-        "code": "shuttle",
-        "name": "Airport shuttle"
+        "code": "bizcenter",
+        "name": "Business center"
       }
     ],
     "badges": [
@@ -157,124 +157,147 @@ Response:
   "location": {
     "city": "London",
     "neighborhood": "City of London",
-    "distance": "2.0 mi",
+    "distance": "1.6 mi",
     "distanceFrom": "from city center",
-    "lat": 51.51415,
-    "lng": -0.085678
+    "lat": 51.51133,
+    "lng": -0.093824
   },
   "images": [
     {
-      "url": "https://content.r9cdn.net/rimg/himg/1b/39/42/leonardo-5782-3599011-366479.jpg?…",
-      "thumbnail": "https://content.r9cdn.net/rimg/himg/1b/39/42/leonardo-5782-3599011-366479.jpg?…",
-      "category": "Lounge"
+      "url": "https://content.r9cdn.net/rimg/himg/1f/79/db/leonardo-4577442-3191879-526691.jpg?…",
+      "thumbnail": "https://content.r9cdn.net/rimg/himg/1f/79/db/leonardo-4577442-3191879-526691.jpg?…",
+      "category": "Lobby"
     },
     {
-      "url": "https://content.r9cdn.net/rimg/himg/98/7c/97/leonardo-5782-3599012-556705.jpg?…",
-      "thumbnail": "https://content.r9cdn.net/rimg/himg/98/7c/97/leonardo-5782-3599012-556705.jpg?…",
-      "category": "Lounge"
+      "url": "https://content.r9cdn.net/rimg/himg/c5/72/0f/leonardo-4577442-3191922-751588.jpg?…",
+      "thumbnail": "https://content.r9cdn.net/rimg/himg/c5/72/0f/leonardo-4577442-3191922-751588.jpg?…",
+      "category": "Restaurant"
+    },
+    {
+      "url": "https://content.r9cdn.net/rimg/himg/17/07/09/leonardo-4577442-3191919-736560.jpg?…",
+      "thumbnail": "https://content.r9cdn.net/rimg/himg/17/07/09/leonardo-4577442-3191919-736560.jpg?…",
+      "category": "Restaurant"
     }
   ],
   "usualPrice": {
-    "amount": 899.15,
+    "amount": 819,
     "currency": "USD",
-    "formatted": "$899"
+    "formatted": "$819"
   },
   "bookingOptions": [
     {
       "provider": "Booking.com",
       "price": {
-        "amount": 760,
+        "amount": 436,
         "currency": "USD",
-        "formatted": "$760"
+        "formatted": "$436"
       },
       "totalPrice": {
-        "amount": 904,
+        "amount": 524,
         "currency": "USD",
-        "formatted": "$904"
+        "formatted": "$524"
       },
       "rateType": "bestAvailable",
-      "roomCode": "36278308",
-      "freebies": null,
+      "roomCode": "304499001",
+      "freebies": [
+        "Free cancellation"
+      ],
       "taxEstimated": false,
       "instantBooking": true,
       "directWithProperty": false,
       "privateDeal": false,
-      "providerUrl": "https://www.booking.com/hotel/gb/threadneedles-london.html?…",
+      "providerUrl": "https://api.ktemia.com/hotels/book?…",
       "providerDomain": "www.booking.com"
-    },
-    {
-      "provider": "Marriott Bonvoy",
-      "price": {
-        "amount": 753,
-        "currency": "USD",
-        "formatted": "$753"
-      },
-      "totalPrice": {
-        "amount": 753,
-        "currency": "USD",
-        "formatted": "$753"
-      },
-      "rateType": "memberOnly",
-      "roomCode": null,
-      "freebies": null,
-      "taxEstimated": false,
-      "instantBooking": true,
-      "directWithProperty": false,
-      "privateDeal": false,
-      "providerUrl": null,
-      "providerDomain": null
     },
     {
       "provider": "Expedia",
       "price": {
-        "amount": 753,
+        "amount": 393,
         "currency": "USD",
-        "formatted": "$753"
+        "formatted": "$393"
       },
       "totalPrice": {
-        "amount": 904,
+        "amount": 471,
         "currency": "USD",
-        "formatted": "$904"
+        "formatted": "$471"
       },
       "rateType": "bestAvailable",
-      "roomCode": "200290792",
-      "freebies": null,
+      "roomCode": "219331221",
+      "freebies": [
+        "Free cancellation"
+      ],
       "taxEstimated": false,
       "instantBooking": true,
       "directWithProperty": false,
       "privateDeal": false,
-      "providerUrl": "https://www.expedia.com/Hotel-Search?…",
+      "providerUrl": "https://api.ktemia.com/hotels/book?…",
       "providerDomain": "www.expedia.com"
+    },
+    {
+      "provider": "Hotels.com",
+      "price": {
+        "amount": 393,
+        "currency": "USD",
+        "formatted": "$393"
+      },
+      "totalPrice": {
+        "amount": 471,
+        "currency": "USD",
+        "formatted": "$471"
+      },
+      "rateType": "bestAvailable",
+      "roomCode": "219331221",
+      "freebies": [
+        "Free cancellation"
+      ],
+      "taxEstimated": false,
+      "instantBooking": true,
+      "directWithProperty": false,
+      "privateDeal": false,
+      "providerUrl": "https://api.ktemia.com/hotels/book?…",
+      "providerDomain": "www.hotels.com"
     }
   ],
   "reviews": {
-    "score": 8.9,
-    "label": "Very good",
-    "count": 396,
+    "score": 9.4,
+    "label": "Wonderful",
+    "count": 1617,
     "recent": [
       {
-        "id": "r7tKjqEBLNjwf3gzyjSF",
+        "id": "Fvi_-qEBi1K4SmDc6wQC",
         "score": 10,
         "label": "Excellent",
-        "date": "2026-10",
-        "author": "Terence",
-        "positive": "Staff went over and above and a beautiful pleace",
-        "negative": "Dining room was dusty and dirts where they sat us in the corner.",
+        "date": "2026-11",
+        "author": "Debbie",
+        "positive": "I've stayed here before and it is genuinely excellent. The staff are very attentive, rooms very well appointed and overall there is attention to detail and little things to make the stay special. Highly recommend.",
+        "negative": "Nothing!",
         "comment": null,
         "source": "Booking.com",
-        "url": "https://www.booking.com/hotel/gb/threadneedles-london.en.html?…"
+        "url": "https://www.booking.com/hotel/gb/vintry-amp-mercer.en.html?…"
       },
       {
-        "id": "PMAxRqEB3jszjc9nSern",
+        "id": "F_i_-qEBi1K4SmDc6wQD",
         "score": 10,
         "label": "Excellent",
-        "date": "2026-10",
-        "author": "Mark",
-        "positive": null,
-        "negative": "nothing",
+        "date": "2026-11",
+        "author": "Justine",
+        "positive": "Boutique and perfect. Great location, exceptional staff, comfortable bed and facilities. Very cool bar in the basement too",
+        "negative": null,
         "comment": null,
         "source": "Booking.com",
-        "url": "https://www.booking.com/hotel/gb/threadneedles-london.en.html?…"
+        "url": "https://www.booking.com/hotel/gb/vintry-amp-mercer.en.html?…"
+      },
+      {
+        "id": "GPi_-qEBi1K4SmDc6wQD",
+        "score": 9,
+        "label": "Excellent",
+        "date": "2026-11",
+        "author": "Sarah",
+        "positive": "Wonderful hotel lovely staff and restaurants options excellent",
+        "negative": "Bit far out",
+        "comment": null,
+        "source": "Booking.com",
+        "url": "https://www.booking.com/hotel/gb/vintry-amp-mercer.en.html?…"
       }
     ]
   }

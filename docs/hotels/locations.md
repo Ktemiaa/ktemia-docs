@@ -159,6 +159,8 @@ Response:
 }
 ```
 
+_Trimmed: lists to 3 items, and query strings removed from URLs (shown as `?…`). A live `providerUrl` carries a signed token in that query string. The captured response is on [the canonical page](https://www.ktemia.com/docs/api/hotels/locations/)._
+
 ## Example: A named hotel
 
 `GET /hotels/locations` → 200

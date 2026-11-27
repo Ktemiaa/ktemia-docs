@@ -142,8 +142,8 @@ Request:
 ```json
 {
   "location": "29230",
-  "checkin": "2026-12-05",
-  "checkout": "2026-12-07",
+  "checkin": "2027-01-06",
+  "checkout": "2027-01-08",
   "adults": 2,
   "rooms": 1,
   "childAges": [],
@@ -163,7 +163,7 @@ Response:
 
 ```json
 {
-  "searchToken": "eyJwIjoxLCJzIjoiNjgyMmZiMzMyMzA4NDZjNGFiZWRiM2Q2OTRiM2YyNjgiLCJ2IjoxfQ",
+  "searchToken": "eyJwIjoxLCJzIjoiYjNjYTdiMWFlZWNlNDhhZjhmNGM2NjkwMDM3Yzc2ZjciLCJ2IjoxfQ",
   "expiresIn": 3600
 }
 ```
@@ -177,8 +177,8 @@ Request:
 ```json
 {
   "location": "29230",
-  "checkin": "2026-12-05",
-  "checkout": "2026-12-07",
+  "checkin": "2027-01-06",
+  "checkout": "2027-01-08",
   "adults": 2,
   "rooms": 1,
   "childAges": [],
@@ -200,7 +200,7 @@ Response:
 
 ```json
 {
-  "searchToken": "eyJwIjoxLCJzIjoiNmE2ODZlY2IyMmQyNGFhNjkyOTcxZjZmODg5MjZiN2IiLCJ2IjoxfQ",
+  "searchToken": "eyJwIjoxLCJzIjoiYmJmODVlZjE5OTU4NGY4MGJiOGVjNjFjNTQ5ZTYzYWYiLCJ2IjoxfQ",
   "expiresIn": 3600
 }
 ```

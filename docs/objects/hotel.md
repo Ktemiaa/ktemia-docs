@@ -60,9 +60,9 @@ A hotel is one property you can book for the dates you searched. `bestOption` is
 
 ```json
 {
-  "id": "5782",
-  "name": "Threadneedles Autograph Collection",
-  "description": "Experience refined luxury combined with incredible convenience at our boutique hotel in London. Perfectly situated within the former Victorian City Bank, it features 5-star guest rooms and suites with distinctive, tim...",
+  "id": "4577442",
+  "name": "Vintry & Mercer Hotel - Small Luxury Hotels of the World",
+  "description": "2 restaurants, a health club, and a bar/lounge are available at this smoke-free hotel. WiFi in public areas is free. Other amenities include a business center, concierge services, and dry cleaning. \nVintry & Mercer Hotel - Small Luxury Hotels of the World offers 92 air-conditioned accommodations with laptop-compatible safes and espresso makers. Each accommodation is individually decorated. Beds feature premium bedding. LED televisions come with pay movies. Bathrooms include bathrobes, complimentary toiletries, and hair dryers. This London hotel provides complimentary wireless Internet access. Business-friendly amenities include desks and phones. Additionally, rooms include complimentary bottled water and coffee/tea makers. Housekeeping is offered daily and hypo-allergenic bedding can be requested. \nRecreational amenities at the hotel include a health club.",
   "propertyType": {
     "code": "hotel",
     "name": "Hotel"
@@ -70,25 +70,25 @@ A hotel is one property you can book for the dates you searched. `bestOption` is
   "stars": 5,
   "usesStarRating": true,
   "rating": {
-    "score": 8.9,
-    "label": "Very good",
-    "reviewCount": 504
+    "score": 9.4,
+    "label": "Wonderful",
+    "reviewCount": 2142
   },
   "location": {
     "city": "London",
     "neighborhood": "City of London",
-    "distance": "2.0 mi",
+    "distance": "1.6 mi",
     "distanceFrom": "from city center",
-    "lat": 51.51415,
-    "lng": -0.085678
+    "lat": 51.51133,
+    "lng": -0.093824
   },
-  "phone": "+44 207 657 8080",
-  "image": "https://content.r9cdn.net/rimg/himg/1b/39/42/leonardo-5782-3599011-366479.jpg?…",
+  "phone": "+44 203 908 8088",
+  "image": "https://content.r9cdn.net/rimg/himg/1f/79/db/leonardo-4577442-3191879-526691.jpg?…",
   "imageCount": 15,
   "amenities": [
     "24hr front desk",
     "Air-conditioned",
-    "Airport shuttle"
+    "Business center"
   ],
   "badges": [
     {
@@ -96,30 +96,32 @@ A hotel is one property you can book for the dates you searched. `bestOption` is
       "label": "Free WiFi"
     }
   ],
-  "highlight": "Near observatory, near station, complimentary mini-bar",
+  "highlight": "Near monument, lovely decor, near museum",
   "bestOption": {
-    "provider": "Marriott Bonvoy",
+    "provider": "Expedia",
     "price": {
-      "amount": 753,
+      "amount": 393,
       "currency": "USD",
-      "formatted": "$753"
+      "formatted": "$393"
     },
     "totalPrice": {
-      "amount": 753,
+      "amount": 471,
       "currency": "USD",
-      "formatted": "$753"
+      "formatted": "$471"
     },
-    "rateType": "memberOnly",
-    "freebies": null,
+    "rateType": "bestAvailable",
+    "freebies": [
+      "Free cancellation"
+    ],
     "taxEstimated": false,
     "instantBooking": true,
     "privateDeal": false
   },
-  "optionCount": 8,
+  "optionCount": 6,
   "usualPrice": {
-    "amount": 899.15,
+    "amount": 819,
     "currency": "USD",
-    "formatted": "$899"
+    "formatted": "$819"
   },
   "viewRank": 0
 }

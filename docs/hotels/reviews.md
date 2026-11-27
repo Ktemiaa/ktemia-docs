@@ -68,7 +68,7 @@ Request:
 
 ```json
 {
-  "hotelId": "5782",
+  "hotelId": "4577442",
   "sortBy": "recent"
 }
 ```
@@ -77,34 +77,46 @@ Response:
 
 ```json
 {
-  "hotelId": "5782",
-  "totalReviews": 396,
+  "hotelId": "4577442",
+  "totalReviews": 1617,
   "page": 1,
   "hasMore": true,
   "reviews": [
     {
-      "id": "r7tKjqEBLNjwf3gzyjSF",
+      "id": "Fvi_-qEBi1K4SmDc6wQC",
       "score": 10,
       "label": "Excellent",
-      "date": "2026-10",
-      "author": "Terence",
-      "positive": "Staff went over and above and a beautiful pleace",
-      "negative": "Dining room was dusty and dirts where they sat us in the corner.",
+      "date": "2026-11",
+      "author": "Debbie",
+      "positive": "I've stayed here before and it is genuinely excellent. The staff are very attentive, rooms very well appointed and overall there is attention to detail and little things to make the stay special. Highly recommend.",
+      "negative": "Nothing!",
       "comment": null,
       "source": "Booking.com",
-      "url": "https://www.booking.com/hotel/gb/threadneedles-london.en.html?…"
+      "url": "https://www.booking.com/hotel/gb/vintry-amp-mercer.en.html?…"
     },
     {
-      "id": "PMAxRqEB3jszjc9nSern",
+      "id": "F_i_-qEBi1K4SmDc6wQD",
       "score": 10,
       "label": "Excellent",
-      "date": "2026-10",
-      "author": "Mark",
-      "positive": null,
-      "negative": "nothing",
+      "date": "2026-11",
+      "author": "Justine",
+      "positive": "Boutique and perfect. Great location, exceptional staff, comfortable bed and facilities. Very cool bar in the basement too",
+      "negative": null,
       "comment": null,
       "source": "Booking.com",
-      "url": "https://www.booking.com/hotel/gb/threadneedles-london.en.html?…"
+      "url": "https://www.booking.com/hotel/gb/vintry-amp-mercer.en.html?…"
+    },
+    {
+      "id": "GPi_-qEBi1K4SmDc6wQD",
+      "score": 9,
+      "label": "Excellent",
+      "date": "2026-11",
+      "author": "Sarah",
+      "positive": "Wonderful hotel lovely staff and restaurants options excellent",
+      "negative": "Bit far out",
+      "comment": null,
+      "source": "Booking.com",
+      "url": "https://www.booking.com/hotel/gb/vintry-amp-mercer.en.html?…"
     }
   ]
 }

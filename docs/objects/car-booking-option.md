@@ -61,35 +61,35 @@ Results include a short form of this object - price, provider, payment type. Det
 ```json
 {
   "provider": {
-    "code": "IWISECARS",
-    "name": "Wisecars",
-    "site": "wisecars.com"
+    "code": "IHERTZ",
+    "name": "Hertz",
+    "site": "hertz.com"
   },
   "price": {
-    "amount": 253,
+    "amount": 156,
     "currency": "USD",
-    "formatted": "$253"
+    "formatted": "$156"
   },
   "perDay": {
-    "amount": 37,
+    "amount": 23,
     "currency": "USD",
-    "formatted": "$37"
+    "formatted": "$23"
   },
   "totalPrice": {
-    "amount": 253,
+    "amount": 156,
     "currency": "USD",
-    "formatted": "$253"
+    "formatted": "$156"
   },
-  "paymentType": "PREPAY",
-  "requiresCreditCard": false,
+  "paymentType": "PAY_AT_PICKUP",
+  "requiresCreditCard": true,
   "cancellation": {
     "policyType": "FREE_POSSIBLE",
     "free": true,
     "limitHours": null,
     "fee": null,
     "summary": [
-      "Cancel for free up to 48 hours before pick-up.",
-      "If you cancel within 48 hours of pick-up, a fee applies."
+      "Cancel for free at any time before pick-up.",
+      "If you don't show up, a fee of $23 applies."
     ]
   },
   "mileage": {
@@ -105,7 +105,7 @@ Results include a short form of this object - price, provider, payment type. Det
   "insurance": null,
   "extras": {
     "contactless": false,
-    "enhancedCleaning": false,
+    "enhancedCleaning": true,
     "freeAdditionalDriver": false,
     "hiddenCharges": false
   },
@@ -114,33 +114,47 @@ Results include a short form of this object - price, provider, payment type. Det
       "type": "securityDeposit",
       "status": "amountKnown",
       "amount": {
-        "amount": 150,
+        "amount": 200,
         "currency": "USD",
-        "formatted": "$150"
+        "formatted": "$200"
       },
       "included": false
     }
   ],
   "badges": [
     {
+      "type": "greatDeal",
+      "label": "Great Deal"
+    },
+    {
+      "type": "enhancedCleaning",
+      "label": "Enhanced Cleaning"
+    },
+    {
       "type": "freeCancellation",
       "label": "Free Cancellation"
     }
   ],
-  "displayBadges": null,
+  "displayBadges": [
+    {
+      "type": "greatDeal",
+      "label": "31% cheaper",
+      "description": "This offer is 31% cheaper than the average small size car offer ($235)"
+    }
+  ],
   "vehicle": {
-    "name": "Ford EcoSport",
-    "class": "Intermediate SUV",
-    "doors": 5,
-    "bags": 3,
+    "name": "Ford Focus",
+    "class": "Compact",
+    "doors": 24,
+    "bags": 2,
     "passengers": 5,
     "transmission": "automatic",
     "airConditioning": true,
-    "fuelType": "Gas",
-    "sipCode": "IFAR"
+    "fuelType": null,
+    "sipCode": "CCAR"
   },
-  "providerUrl": "https://www.wisecars.com/en-us/results/?…",
-  "providerDomain": "www.wisecars.com"
+  "providerUrl": "https://api.ktemia.com/cars/book?…",
+  "providerDomain": "www.hertz.com"
 }
 ```
 

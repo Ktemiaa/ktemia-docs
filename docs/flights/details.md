@@ -94,8 +94,8 @@ Request:
 
 ```json
 {
-  "token": "eyJwIjoxLCJzIjoiNDk1NGMzNmY2ZWY1NDdiYWI4NTI3YzA3ZTBlOWNjZjMiLCJ2IjoxfQ",
-  "resultId": "31a71cd28ef337786fe1b368caf96730"
+  "token": "eyJwIjoxLCJzIjoiOWVhMWU5MjNlYzY4NDMyOWFjYmFiMjc0ZDU1ZWIyOTIiLCJ2IjoxfQ",
+  "resultId": "2ec157ee2988b649968d860fb7885445"
 }
 ```
 
@@ -103,7 +103,7 @@ Response:
 
 ```json
 {
-  "resultId": "31a71cd28ef337786fe1b368caf96730",
+  "resultId": "2ec157ee2988b649968d860fb7885445",
   "tripInfo": {
     "tripType": "oneWay",
     "isDomestic": true,
@@ -111,19 +111,19 @@ Response:
   },
   "legs": [
     {
-      "departure": "2026-12-03T13:59:00",
-      "arrival": "2026-12-03T17:17:00",
-      "duration": 378,
+      "departure": "2027-01-06T07:00:00",
+      "arrival": "2027-01-06T10:25:00",
+      "duration": 385,
       "stops": 0,
       "segments": [
         {
           "airline": "B6",
-          "flightNumber": "723",
+          "flightNumber": "523",
           "origin": "JFK",
           "destination": "LAX",
-          "departure": "2026-12-03T13:59:00",
-          "arrival": "2026-12-03T17:17:00",
-          "duration": 378,
+          "departure": "2027-01-06T07:00:00",
+          "arrival": "2027-01-06T10:25:00",
+          "duration": 385,
           "aircraft": "Airbus A318/A319/A320/A321"
         }
       ]
@@ -131,14 +131,14 @@ Response:
   ],
   "bookingOptions": [
     {
-      "providerCode": "B6",
-      "providerUrl": "https://www.jetblue.com/booking/trip-summary?…",
-      "providerDomain": "www.jetblue.com",
-      "price": 159,
+      "providerCode": "CHEAPFLIGHTSFARES",
+      "providerUrl": "https://api.ktemia.com/flights/book?…",
+      "providerDomain": null,
+      "price": 174,
       "currency": "USD",
-      "formattedPrice": "$159",
-      "totalPrice": 159,
-      "formattedTotalPrice": "$159",
+      "formattedPrice": "$174",
+      "totalPrice": 174,
+      "formattedTotalPrice": "$174",
       "bagFees": {
         "carryOn": {
           "status": "included",
@@ -148,11 +148,11 @@ Response:
         "checked": {
           "firstBag": {
             "status": "fee",
-            "price": 49
+            "price": 67
           },
           "secondBag": {
             "status": "fee",
-            "price": 69
+            "price": 149
           }
         },
         "disclosures": [
@@ -189,29 +189,24 @@ Response:
             },
             {
               "type": "wifi",
-              "label": "Streaming capable Wi-Fi"
-            },
-            {
-              "type": "entertainment",
-              "label": "Seatback on-demand & live TV"
+              "label": "Wi-Fi available"
             }
           ]
         }
       ],
       "badges": [
-        "direct",
         "freeCancellation"
       ]
     },
     {
-      "providerCode": "B6",
-      "providerUrl": "https://www.jetblue.com/booking/trip-summary?…",
-      "providerDomain": "www.jetblue.com",
-      "price": 214,
+      "providerCode": "CHEAPOAIR",
+      "providerUrl": "https://api.ktemia.com/flights/book?…",
+      "providerDomain": "www.cheapoair.com",
+      "price": 179,
       "currency": "USD",
-      "formattedPrice": "$214",
-      "totalPrice": 214,
-      "formattedTotalPrice": "$214",
+      "formattedPrice": "$179",
+      "totalPrice": 179,
+      "formattedTotalPrice": "$179",
       "bagFees": {
         "carryOn": {
           "status": "included",
@@ -221,84 +216,11 @@ Response:
         "checked": {
           "firstBag": {
             "status": "fee",
-            "price": 49
+            "price": 70
           },
           "secondBag": {
             "status": "fee",
-            "price": 69
-          }
-        },
-        "disclosures": [
-          "Up to 62in total"
-        ],
-        "policy": [
-          {
-            "type": "personalItem",
-            "restrictions": {
-              "dimensions": "Up to 16 x 12 x 7in"
-            }
-          },
-          {
-            "type": "carryOn",
-            "restrictions": {
-              "dimensions": "Up to 21 x 13 x 8in"
-            }
-          },
-          {
-            "type": "checked",
-            "restrictions": {
-              "dimensions": "Up to 62in total"
-            }
-          }
-        ]
-      },
-      "segmentFares": [
-        {
-          "cabin": "economy",
-          "quality": [
-            {
-              "type": "aircraft",
-              "label": "Airbus A318/A319/A320/A321 (Narrow-body jet)"
-            },
-            {
-              "type": "wifi",
-              "label": "Streaming capable Wi-Fi"
-            },
-            {
-              "type": "entertainment",
-              "label": "Seatback on-demand & live TV"
-            }
-          ]
-        }
-      ],
-      "badges": [
-        "direct",
-        "freeCancellation"
-      ]
-    },
-    {
-      "providerCode": "B6",
-      "providerUrl": "https://www.jetblue.com/booking/trip-summary?…",
-      "providerDomain": "www.jetblue.com",
-      "price": 294,
-      "currency": "USD",
-      "formattedPrice": "$294",
-      "totalPrice": 294,
-      "formattedTotalPrice": "$294",
-      "bagFees": {
-        "carryOn": {
-          "status": "included",
-          "price": 0,
-          "label": "Included"
-        },
-        "checked": {
-          "firstBag": {
-            "status": "unknown",
-            "price": null
-          },
-          "secondBag": {
-            "status": "unknown",
-            "price": null
+            "price": 85
           }
         },
         "disclosures": [
@@ -336,17 +258,80 @@ Response:
             },
             {
               "type": "wifi",
-              "label": "Streaming capable Wi-Fi"
-            },
-            {
-              "type": "entertainment",
-              "label": "Seatback on-demand & live TV"
+              "label": "Wi-Fi available"
             }
           ]
         }
       ],
       "badges": [
-        "direct",
+        "freeCancellation"
+      ]
+    },
+    {
+      "providerCode": "EXPEDIAAIR",
+      "providerUrl": "https://api.ktemia.com/flights/book?…",
+      "providerDomain": "www.expedia.com",
+      "price": 179,
+      "currency": "USD",
+      "formattedPrice": "$179",
+      "totalPrice": 179,
+      "formattedTotalPrice": "$179",
+      "bagFees": {
+        "carryOn": {
+          "status": "included",
+          "price": 0,
+          "label": "Included"
+        },
+        "checked": {
+          "firstBag": {
+            "status": "unknown",
+            "price": null
+          },
+          "secondBag": {
+            "status": "unknown",
+            "price": null
+          }
+        },
+        "disclosures": [
+          "Up to 62in total"
+        ],
+        "policy": [
+          {
+            "type": "personalItem",
+            "restrictions": {
+              "dimensions": "Up to 16 x 12 x 7in"
+            }
+          },
+          {
+            "type": "carryOn",
+            "restrictions": {
+              "dimensions": "Up to 21 x 13 x 8in"
+            }
+          },
+          {
+            "type": "checked",
+            "restrictions": {
+              "dimensions": "Up to 62in total"
+            }
+          }
+        ]
+      },
+      "segmentFares": [
+        {
+          "cabin": "economy",
+          "quality": [
+            {
+              "type": "aircraft",
+              "label": "Airbus A318/A319/A320/A321 (Narrow-body jet)"
+            },
+            {
+              "type": "wifi",
+              "label": "Wi-Fi available"
+            }
+          ]
+        }
+      ],
+      "badges": [
         "freeCancellation"
       ]
     }
@@ -356,8 +341,8 @@ Response:
       "id": "DN",
       "name": "Main Base",
       "cabin": "economy",
-      "price": 159,
-      "formattedPrice": "$159",
+      "price": 174,
+      "formattedPrice": "$174",
       "amenities": [
         {
           "type": "carryOnBag",
@@ -370,8 +355,8 @@ Response:
           "type": "checkedBag",
           "restriction": "fee",
           "prices": {
-            "firstBag": 49,
-            "secondBag": 69
+            "firstBag": 67,
+            "secondBag": 149
           }
         },
         {
@@ -385,8 +370,8 @@ Response:
       "id": "AN",
       "name": "Main",
       "cabin": "economy",
-      "price": 214,
-      "formattedPrice": "$214",
+      "price": 234,
+      "formattedPrice": "$234",
       "amenities": [
         {
           "type": "carryOnBag",
@@ -398,10 +383,7 @@ Response:
         {
           "type": "checkedBag",
           "restriction": "fee",
-          "prices": {
-            "firstBag": 49,
-            "secondBag": 69
-          }
+          "prices": null
         },
         {
           "type": "seatSelection",
@@ -414,8 +396,8 @@ Response:
       "id": "GR",
       "name": "Main Flex",
       "cabin": "economy",
-      "price": 294,
-      "formattedPrice": "$294",
+      "price": 316,
+      "formattedPrice": "$316",
       "amenities": [
         {
           "type": "carryOnBag",
@@ -458,9 +440,49 @@ Response:
     }
   },
   "providers": {
+    "CHEAPFLIGHTSFARES": {
+      "name": "Cheapflightsfares",
+      "type": "7.5"
+    },
+    "JETABROAD": {
+      "name": "Jetabroad",
+      "type": "7.0"
+    },
+    "JUSTFLYCA": {
+      "name": "Justfly.com",
+      "type": "10.0"
+    },
     "B6": {
       "name": "JetBlue",
       "type": "Airline"
+    },
+    "PRICELINEFLIGHTS": {
+      "name": "Priceline",
+      "type": "6.5"
+    },
+    "SUPERAIR": {
+      "name": "Super.com",
+      "type": "8.0"
+    },
+    "CHEAPOAIR": {
+      "name": "CheapOair",
+      "type": "10.0"
+    },
+    "FLIGHTHUB": {
+      "name": "FlightHub",
+      "type": "10.0"
+    },
+    "TRAVELOCITYAIR": {
+      "name": "Travelocity",
+      "type": "7.5"
+    },
+    "EXPEDIAAIR": {
+      "name": "Expedia",
+      "type": "6.5"
+    },
+    "ORBITZAIR": {
+      "name": "Orbitz",
+      "type": "7.5"
     }
   }
 }
@@ -476,8 +498,8 @@ Request:
 
 ```json
 {
-  "token": "eyJwIjoxLCJzIjoiODRiZjZlYzU3ZGQyNDJkZDk4NmZhNzAzM2JhY2I3ODkiLCJ2IjoxfQ",
-  "resultId": "07804f9e1b83425f0e30951ae0c29a9a"
+  "token": "eyJwIjoxLCJzIjoiYzE2YzBkMWUzZTBjNDE4Njg4Njk2NzlmMjUzNzYyYmQiLCJ2IjoxfQ",
+  "resultId": "b6ab729adf9b9f1855b812aab7984ea2"
 }
 ```
 
@@ -485,7 +507,7 @@ Response:
 
 ```json
 {
-  "resultId": "07804f9e1b83425f0e30951ae0c29a9a",
+  "resultId": "b6ab729adf9b9f1855b812aab7984ea2",
   "tripInfo": {
     "tripType": "roundTrip",
     "isDomestic": false,
@@ -493,37 +515,47 @@ Response:
   },
   "legs": [
     {
-      "departure": "2026-12-03T21:15:00",
-      "arrival": "2026-12-04T09:15:00",
-      "duration": 420,
-      "stops": 0,
+      "departure": "2027-01-06T14:53:00",
+      "arrival": "2027-01-07T08:50:00",
+      "duration": 777,
+      "stops": 1,
       "segments": [
         {
-          "airline": "AA",
-          "flightNumber": "104",
+          "airline": "BA",
+          "flightNumber": "6647",
           "origin": "JFK",
+          "destination": "BNA",
+          "departure": "2027-01-06T14:53:00",
+          "arrival": "2027-01-06T16:44:00",
+          "duration": 171,
+          "aircraft": "Embraer 175"
+        },
+        {
+          "airline": "BA",
+          "flightNumber": "222",
+          "origin": "BNA",
           "destination": "LHR",
-          "departure": "2026-12-03T21:15:00",
-          "arrival": "2026-12-04T09:15:00",
-          "duration": 420,
-          "aircraft": "Boeing 787-9 Dreamliner"
+          "departure": "2027-01-06T18:40:00",
+          "arrival": "2027-01-07T08:50:00",
+          "duration": 490,
+          "aircraft": "Boeing 777"
         }
       ]
     },
     {
-      "departure": "2026-12-10T19:20:00",
-      "arrival": "2026-12-10T22:25:00",
-      "duration": 485,
+      "departure": "2027-01-13T08:20:00",
+      "arrival": "2027-01-13T11:20:00",
+      "duration": 480,
       "stops": 0,
       "segments": [
         {
-          "airline": "AA",
-          "flightNumber": "6942",
+          "airline": "BA",
+          "flightNumber": "117",
           "origin": "LHR",
           "destination": "JFK",
-          "departure": "2026-12-10T19:20:00",
-          "arrival": "2026-12-10T22:25:00",
-          "duration": 485,
+          "departure": "2027-01-13T08:20:00",
+          "arrival": "2027-01-13T11:20:00",
+          "duration": 480,
           "aircraft": "Boeing 777"
         }
       ]
@@ -531,14 +563,14 @@ Response:
   ],
   "bookingOptions": [
     {
-      "providerCode": "AA",
-      "providerUrl": "https://www.aa.com/goto/metasearch?…",
-      "providerDomain": "www.aa.com",
-      "price": 830,
+      "providerCode": "CHEAPFLIGHTSFARES",
+      "providerUrl": "https://api.ktemia.com/flights/book?…",
+      "providerDomain": null,
+      "price": 647,
       "currency": "USD",
-      "formattedPrice": "$830",
-      "totalPrice": 1659,
-      "formattedTotalPrice": "$1,659",
+      "formattedPrice": "$647",
+      "totalPrice": 1293,
+      "formattedTotalPrice": "$1,293",
       "bagFees": {
         "carryOn": {
           "status": "included",
@@ -556,27 +588,25 @@ Response:
           }
         },
         "disclosures": [
-          "Up to 50lbs per bag",
-          "Up to 62in total",
-          "Up to 50lbs per bag"
+          "Up to 35 x 29 x 16in"
         ],
         "policy": [
           {
             "type": "personalItem",
             "restrictions": {
-              "dimensions": "Up to 17 x 13 x 7in"
+              "dimensions": "Up to 15 x 11 x 5in"
             }
           },
           {
             "type": "carryOn",
             "restrictions": {
-              "dimensions": "Up to 22 x 14 x 9in"
+              "dimensions": "Up to 22 x 17 x 9in"
             }
           },
           {
             "type": "checked",
             "restrictions": {
-              "weight": "Up to 50lbs per bag"
+              "dimensions": "Up to 35 x 29 x 16in"
             }
           }
         ]
@@ -587,15 +617,11 @@ Response:
           "quality": [
             {
               "type": "aircraft",
-              "label": "Boeing 787-9 Dreamliner (Wide-body jet)"
+              "label": "Embraer 175 (Narrow-body jet)"
             },
             {
               "type": "wifi",
-              "label": "Streaming capable Wi-Fi"
-            },
-            {
-              "type": "entertainment",
-              "label": "Seatback on-demand video"
+              "label": "Wi-Fi available"
             }
           ]
         },
@@ -608,29 +634,41 @@ Response:
             },
             {
               "type": "wifi",
-              "label": "Streaming capable Wi-Fi (fee)"
+              "label": "Wi-Fi available"
             },
             {
-              "type": "entertainment",
-              "label": "Seatback on-demand video"
+              "type": "redEye",
+              "label": "Overnight flight (red-eye)"
+            }
+          ]
+        },
+        {
+          "cabin": "economy",
+          "quality": [
+            {
+              "type": "aircraft",
+              "label": "Boeing 777 (Wide-body jet)"
+            },
+            {
+              "type": "wifi",
+              "label": "Wi-Fi available"
             }
           ]
         }
       ],
       "badges": [
-        "direct",
         "freeCancellation"
       ]
     },
     {
-      "providerCode": "AA",
-      "providerUrl": "https://www.aa.com/goto/metasearch?…",
-      "providerDomain": "www.aa.com",
-      "price": 1070,
+      "providerCode": "JUSTFLYCA",
+      "providerUrl": "https://api.ktemia.com/flights/book?…",
+      "providerDomain": null,
+      "price": 693,
       "currency": "USD",
-      "formattedPrice": "$1,070",
-      "totalPrice": 2139,
-      "formattedTotalPrice": "$2,139",
+      "formattedPrice": "$693",
+      "totalPrice": 1386,
+      "formattedTotalPrice": "$1,386",
       "bagFees": {
         "carryOn": {
           "status": "included",
@@ -639,8 +677,8 @@ Response:
         },
         "checked": {
           "firstBag": {
-            "status": "unknown",
-            "price": null
+            "status": "fee",
+            "price": 158
           },
           "secondBag": {
             "status": "unknown",
@@ -649,20 +687,19 @@ Response:
         },
         "disclosures": [
           "Up to 50lbs per bag",
-          "Up to 62in total",
-          "Up to 50lbs per bag"
+          "Up to 35 x 29 x 16in"
         ],
         "policy": [
           {
             "type": "personalItem",
             "restrictions": {
-              "dimensions": "Up to 17 x 13 x 7in"
+              "dimensions": "Up to 15 x 11 x 5in"
             }
           },
           {
             "type": "carryOn",
             "restrictions": {
-              "dimensions": "Up to 22 x 14 x 9in"
+              "dimensions": "Up to 22 x 17 x 9in"
             }
           },
           {
@@ -679,15 +716,11 @@ Response:
           "quality": [
             {
               "type": "aircraft",
-              "label": "Boeing 787-9 Dreamliner (Wide-body jet)"
+              "label": "Embraer 175 (Narrow-body jet)"
             },
             {
               "type": "wifi",
-              "label": "Streaming capable Wi-Fi"
-            },
-            {
-              "type": "entertainment",
-              "label": "Seatback on-demand video"
+              "label": "Wi-Fi available"
             }
           ]
         },
@@ -700,28 +733,139 @@ Response:
             },
             {
               "type": "wifi",
-              "label": "Streaming capable Wi-Fi (fee)"
+              "label": "Wi-Fi available"
             },
             {
-              "type": "entertainment",
-              "label": "Seatback on-demand video"
+              "type": "redEye",
+              "label": "Overnight flight (red-eye)"
+            }
+          ]
+        },
+        {
+          "cabin": "economy",
+          "quality": [
+            {
+              "type": "aircraft",
+              "label": "Boeing 777 (Wide-body jet)"
+            },
+            {
+              "type": "wifi",
+              "label": "Wi-Fi available"
             }
           ]
         }
       ],
       "badges": [
-        "direct",
+        "freeCancellation"
+      ]
+    },
+    {
+      "providerCode": "FLIGHTHUB",
+      "providerUrl": "https://api.ktemia.com/flights/book?…",
+      "providerDomain": "www.flighthub.com",
+      "price": 693,
+      "currency": "USD",
+      "formattedPrice": "$693",
+      "totalPrice": 1386,
+      "formattedTotalPrice": "$1,386",
+      "bagFees": {
+        "carryOn": {
+          "status": "included",
+          "price": 0,
+          "label": "Included"
+        },
+        "checked": {
+          "firstBag": {
+            "status": "fee",
+            "price": 158
+          },
+          "secondBag": {
+            "status": "unknown",
+            "price": null
+          }
+        },
+        "disclosures": [
+          "Up to 50lbs per bag",
+          "Up to 35 x 29 x 16in"
+        ],
+        "policy": [
+          {
+            "type": "personalItem",
+            "restrictions": {
+              "dimensions": "Up to 15 x 11 x 5in"
+            }
+          },
+          {
+            "type": "carryOn",
+            "restrictions": {
+              "dimensions": "Up to 22 x 17 x 9in"
+            }
+          },
+          {
+            "type": "checked",
+            "restrictions": {
+              "weight": "Up to 50lbs per bag"
+            }
+          }
+        ]
+      },
+      "segmentFares": [
+        {
+          "cabin": "economy",
+          "quality": [
+            {
+              "type": "aircraft",
+              "label": "Embraer 175 (Narrow-body jet)"
+            },
+            {
+              "type": "wifi",
+              "label": "Wi-Fi available"
+            }
+          ]
+        },
+        {
+          "cabin": "economy",
+          "quality": [
+            {
+              "type": "aircraft",
+              "label": "Boeing 777 (Wide-body jet)"
+            },
+            {
+              "type": "wifi",
+              "label": "Wi-Fi available"
+            },
+            {
+              "type": "redEye",
+              "label": "Overnight flight (red-eye)"
+            }
+          ]
+        },
+        {
+          "cabin": "economy",
+          "quality": [
+            {
+              "type": "aircraft",
+              "label": "Boeing 777 (Wide-body jet)"
+            },
+            {
+              "type": "wifi",
+              "label": "Wi-Fi available"
+            }
+          ]
+        }
+      ],
+      "badges": [
         "freeCancellation"
       ]
     }
   ],
   "fareFamilies": [
     {
-      "id": "BASIC",
+      "id": "NOBAG",
       "name": "Basic Economy",
       "cabin": "economy",
-      "price": 830,
-      "formattedPrice": "$830",
+      "price": 647,
+      "formattedPrice": "$647",
       "amenities": [
         {
           "type": "carryOnBag",
@@ -738,38 +882,17 @@ Response:
         {
           "type": "seatSelection",
           "restriction": "fee",
-          "prices": null
-        }
-      ]
-    },
-    {
-      "id": "MAIN",
-      "name": "Main Cabin",
-      "cabin": "economy",
-      "price": 1070,
-      "formattedPrice": "$1,070",
-      "amenities": [
-        {
-          "type": "carryOnBag",
-          "restriction": "included",
-          "prices": {
-            "firstBag": 0
-          }
-        },
-        {
-          "type": "checkedBag",
-          "restriction": "unknown",
-          "prices": null
-        },
-        {
-          "type": "seatSelection",
-          "restriction": "included",
           "prices": null
         }
       ]
     }
   ],
   "airports": {
+    "BNA": {
+      "name": "Nashville Intl",
+      "city": "Nashville",
+      "cityCode": "BNA"
+    },
     "LHR": {
       "name": "Heathrow",
       "city": "London",
@@ -784,35 +907,35 @@ Response:
     }
   },
   "airlines": {
-    "AA": {
-      "name": "American Airlines",
-      "feePageUrl": "https://www.aa.com/web/i18n/travel-info/baggage/checked-baggage-policy.html"
+    "BA": {
+      "name": "British Airways",
+      "feePageUrl": "https://www.britishairways.com/en-gb/information/baggage-essentials"
     }
   },
   "providers": {
-    "AA": {
-      "name": "American Airlines",
-      "type": "Airline"
+    "CHEAPFLIGHTSFARES": {
+      "name": "Cheapflightsfares",
+      "type": "7.5"
     },
-    "AS": {
-      "name": "Alaska Airlines",
-      "type": "Airline"
+    "JUSTFLYCA": {
+      "name": "Justfly.com",
+      "type": "10.0"
     },
-    "AY": {
-      "name": "Finnair",
-      "type": "Airline"
+    "OVAGO": {
+      "name": "Ovago",
+      "type": "10.0"
     },
-    "IB": {
-      "name": "Iberia",
-      "type": "Airline"
+    "BCLASS": {
+      "name": "BusinessClass",
+      "type": "9.0"
     },
-    "ASWHISKY": {
-      "name": "Alaska Airlines",
-      "type": "Airline"
+    "FLIGHTHUB": {
+      "name": "FlightHub",
+      "type": "10.0"
     },
-    "BA": {
-      "name": "British Airways",
-      "type": "Airline"
+    "GURUFARE": {
+      "name": "Gurufare",
+      "type": "10.0"
     }
   }
 }
@@ -828,8 +951,8 @@ Request:
 
 ```json
 {
-  "token": "eyJwIjoxLCJzIjoiZjVmZDc1YzM4NTM5NDhkZGE2ZjAyZjE3MDQ3ZjNmM2EiLCJ2IjoxfQ",
-  "resultId": "84604222a90ff5883c97f139be649c27"
+  "token": "eyJwIjoxLCJzIjoiY2M0MjkwYWQ1ZGY4NDJiMjg5NDE5YTdiOTcyOGQ4YmQiLCJ2IjoxfQ",
+  "resultId": "2803841466bbda8a3476dad86890eb77"
 }
 ```
 
@@ -837,7 +960,7 @@ Response:
 
 ```json
 {
-  "resultId": "84604222a90ff5883c97f139be649c27",
+  "resultId": "2803841466bbda8a3476dad86890eb77",
   "tripInfo": {
     "tripType": "multiCity",
     "isDomestic": true,
@@ -845,90 +968,52 @@ Response:
   },
   "legs": [
     {
-      "departure": "2026-12-03T17:29:00",
-      "arrival": "2026-12-03T23:12:00",
-      "duration": 523,
-      "stops": 1,
-      "segments": [
-        {
-          "airline": "AS",
-          "flightNumber": "41",
-          "origin": "JFK",
-          "destination": "SFO",
-          "departure": "2026-12-03T17:29:00",
-          "arrival": "2026-12-03T21:05:00",
-          "duration": 396,
-          "aircraft": "Boeing 737 MAX 9"
-        },
-        {
-          "airline": "AS",
-          "flightNumber": "661",
-          "origin": "SFO",
-          "destination": "LAX",
-          "departure": "2026-12-03T21:45:00",
-          "arrival": "2026-12-03T23:12:00",
-          "duration": 87,
-          "aircraft": "Boeing 737-900 (winglets)"
-        }
-      ]
-    },
-    {
-      "departure": "2026-12-10T13:50:00",
-      "arrival": "2026-12-10T15:16:00",
-      "duration": 86,
+      "departure": "2027-01-06T07:00:00",
+      "arrival": "2027-01-06T10:23:00",
+      "duration": 383,
       "stops": 0,
       "segments": [
         {
-          "airline": "AS",
-          "flightNumber": "465",
-          "origin": "LAX",
-          "destination": "SFO",
-          "departure": "2026-12-10T13:50:00",
-          "arrival": "2026-12-10T15:16:00",
-          "duration": 86,
-          "aircraft": "Boeing 737 MAX 9"
+          "airline": "DL",
+          "flightNumber": "742",
+          "origin": "JFK",
+          "destination": "LAX",
+          "departure": "2027-01-06T07:00:00",
+          "arrival": "2027-01-06T10:23:00",
+          "duration": 383,
+          "aircraft": "Airbus A330-900neo"
         }
       ]
     },
     {
-      "departure": "2026-12-17T09:10:00",
-      "arrival": "2026-12-17T22:29:00",
-      "duration": 619,
-      "stops": 1,
+      "departure": "2027-01-09T13:30:00",
+      "arrival": "2027-01-09T14:59:00",
+      "duration": 89,
+      "stops": 0,
       "segments": [
         {
-          "airline": "AS",
-          "flightNumber": "3178",
-          "origin": "SFO",
-          "destination": "PSP",
-          "departure": "2026-12-17T09:10:00",
-          "arrival": "2026-12-17T10:51:00",
-          "duration": 101,
-          "aircraft": "Embraer 175"
-        },
-        {
-          "airline": "AS",
-          "flightNumber": "242",
-          "origin": "PSP",
-          "destination": "JFK",
-          "departure": "2026-12-17T14:14:00",
-          "arrival": "2026-12-17T22:29:00",
-          "duration": 315,
-          "aircraft": "Boeing 737-800 (winglets)"
+          "airline": "DL",
+          "flightNumber": "849",
+          "origin": "LAX",
+          "destination": "SFO",
+          "departure": "2027-01-09T13:30:00",
+          "arrival": "2027-01-09T14:59:00",
+          "duration": 89,
+          "aircraft": "Boeing 737-900"
         }
       ]
     }
   ],
   "bookingOptions": [
     {
-      "providerCode": "AS",
-      "providerUrl": "https://www.alaskaair.com/search/cart?…",
-      "providerDomain": "www.alaskaair.com",
-      "price": 463,
+      "providerCode": "DL",
+      "providerUrl": "https://api.ktemia.com/flights/book?…",
+      "providerDomain": "www.delta.com",
+      "price": 297,
       "currency": "USD",
-      "formattedPrice": "$463",
-      "totalPrice": 463,
-      "formattedTotalPrice": "$463",
+      "formattedPrice": "$297",
+      "totalPrice": 297,
+      "formattedTotalPrice": "$297",
       "bagFees": {
         "policy": [
           {
@@ -938,13 +1023,13 @@ Response:
           {
             "type": "carryOn",
             "restrictions": {
-              "dimensions": "Up to 21 x 13 x 8in"
+              "dimensions": "Up to 22 x 13 x 9in"
             }
           },
           {
             "type": "checked",
             "restrictions": {
-              "dimensions": "Up to 62in total"
+              "weight": "Up to 50lbs per bag"
             }
           }
         ]
@@ -955,15 +1040,11 @@ Response:
           "quality": [
             {
               "type": "aircraft",
-              "label": "Boeing 737 MAX 9 (Narrow-body jet)"
+              "label": "Airbus A330-900neo (Wide-body jet)"
             },
             {
               "type": "wifi",
-              "label": "Streaming capable Wi-Fi (fee)"
-            },
-            {
-              "type": "entertainment",
-              "label": "Streaming entertainment"
+              "label": "Wi-Fi available"
             }
           ]
         },
@@ -972,32 +1053,11 @@ Response:
           "quality": [
             {
               "type": "aircraft",
-              "label": "Boeing 737-900 (winglets) (Narrow-body jet)"
+              "label": "Boeing 737-900 (Narrow-body jet)"
             },
             {
               "type": "wifi",
-              "label": "Streaming capable Wi-Fi (fee)"
-            },
-            {
-              "type": "entertainment",
-              "label": "Streaming entertainment"
-            }
-          ]
-        },
-        {
-          "cabin": "economy",
-          "quality": [
-            {
-              "type": "aircraft",
-              "label": "Boeing 737 MAX 9 (Narrow-body jet)"
-            },
-            {
-              "type": "wifi",
-              "label": "Streaming capable Wi-Fi (fee)"
-            },
-            {
-              "type": "entertainment",
-              "label": "Streaming entertainment"
+              "label": "Wi-Fi available"
             }
           ]
         }
@@ -1008,14 +1068,14 @@ Response:
       ]
     },
     {
-      "providerCode": "AS",
-      "providerUrl": "https://www.alaskaair.com/search/cart?…",
-      "providerDomain": "www.alaskaair.com",
-      "price": 628,
+      "providerCode": "DL",
+      "providerUrl": "https://api.ktemia.com/flights/book?…",
+      "providerDomain": "www.delta.com",
+      "price": 397,
       "currency": "USD",
-      "formattedPrice": "$628",
-      "totalPrice": 628,
-      "formattedTotalPrice": "$628",
+      "formattedPrice": "$397",
+      "totalPrice": 397,
+      "formattedTotalPrice": "$397",
       "bagFees": {
         "policy": [
           {
@@ -1025,13 +1085,13 @@ Response:
           {
             "type": "carryOn",
             "restrictions": {
-              "dimensions": "Up to 21 x 13 x 8in"
+              "dimensions": "Up to 22 x 13 x 9in"
             }
           },
           {
             "type": "checked",
             "restrictions": {
-              "dimensions": "Up to 62in total"
+              "weight": "Up to 50lbs per bag"
             }
           }
         ]
@@ -1042,7 +1102,7 @@ Response:
           "quality": [
             {
               "type": "aircraft",
-              "label": "Boeing 737 MAX 9 (Narrow-body jet)"
+              "label": "Airbus A330-900neo (Wide-body jet)"
             },
             {
               "type": "wifi",
@@ -1055,7 +1115,56 @@ Response:
           "quality": [
             {
               "type": "aircraft",
-              "label": "Boeing 737-900 (winglets) (Narrow-body jet)"
+              "label": "Boeing 737-900 (Narrow-body jet)"
+            },
+            {
+              "type": "wifi",
+              "label": "Wi-Fi available"
+            }
+          ]
+        }
+      ],
+      "badges": [
+        "direct",
+        "freeCancellation"
+      ]
+    },
+    {
+      "providerCode": "DL",
+      "providerUrl": "https://api.ktemia.com/flights/book?…",
+      "providerDomain": "www.delta.com",
+      "price": 407,
+      "currency": "USD",
+      "formattedPrice": "$407",
+      "totalPrice": 407,
+      "formattedTotalPrice": "$407",
+      "bagFees": {
+        "policy": [
+          {
+            "type": "personalItem",
+            "restrictions": {}
+          },
+          {
+            "type": "carryOn",
+            "restrictions": {
+              "dimensions": "Up to 22 x 13 x 9in"
+            }
+          },
+          {
+            "type": "checked",
+            "restrictions": {
+              "weight": "Up to 50lbs per bag"
+            }
+          }
+        ]
+      },
+      "segmentFares": [
+        {
+          "cabin": "economy",
+          "quality": [
+            {
+              "type": "aircraft",
+              "label": "Airbus A330-900neo (Wide-body jet)"
             },
             {
               "type": "wifi",
@@ -1068,7 +1177,7 @@ Response:
           "quality": [
             {
               "type": "aircraft",
-              "label": "Boeing 737 MAX 9 (Narrow-body jet)"
+              "label": "Boeing 737-900 (Narrow-body jet)"
             },
             {
               "type": "wifi",
@@ -1085,11 +1194,11 @@ Response:
   ],
   "fareFamilies": [
     {
-      "id": "SV",
-      "name": "Saver",
+      "id": "BASICECON",
+      "name": "Delta Main Basic",
       "cabin": "economy",
-      "price": 463,
-      "formattedPrice": "$463",
+      "price": 297,
+      "formattedPrice": "$297",
       "amenities": [
         {
           "type": "carryOnBag",
@@ -1111,11 +1220,11 @@ Response:
       ]
     },
     {
-      "id": "MA",
-      "name": "Main",
+      "id": "MAINCABIN",
+      "name": "Delta Main Classic",
       "cabin": "economy",
-      "price": 628,
-      "formattedPrice": "$628",
+      "price": 397,
+      "formattedPrice": "$397",
       "amenities": [
         {
           "type": "carryOnBag",
@@ -1135,6 +1244,32 @@ Response:
           "prices": null
         }
       ]
+    },
+    {
+      "id": "COMFTBASIC",
+      "name": "Delta Comfort Basic",
+      "cabin": "economy",
+      "price": 407,
+      "formattedPrice": "$407",
+      "amenities": [
+        {
+          "type": "carryOnBag",
+          "restriction": "included",
+          "prices": {
+            "firstBag": 0
+          }
+        },
+        {
+          "type": "checkedBag",
+          "restriction": "fee",
+          "prices": null
+        },
+        {
+          "type": "seatSelection",
+          "restriction": "unavailable",
+          "prices": null
+        }
+      ]
     }
   ],
   "airports": {
@@ -1143,11 +1278,6 @@ Response:
       "city": "Los Angeles",
       "cityCode": "LAX",
       "utcOffsetHours": -8
-    },
-    "PSP": {
-      "name": "Palm Springs",
-      "city": "Palm Springs",
-      "cityCode": "PSP"
     },
     "SFO": {
       "name": "San Francisco",
@@ -1163,14 +1293,14 @@ Response:
     }
   },
   "airlines": {
-    "AS": {
-      "name": "Alaska Airlines",
-      "feePageUrl": "https://www.alaskaair.com/content/travel-info/policies/baggage-checked.aspx?…"
+    "DL": {
+      "name": "Delta",
+      "feePageUrl": "https://www.delta.com/content/www/en_US/traveling-with-us/baggage/before-your-trip.html"
     }
   },
   "providers": {
-    "AS": {
-      "name": "Alaska Airlines",
+    "DL": {
+      "name": "Delta",
       "type": "Airline"
     }
   }

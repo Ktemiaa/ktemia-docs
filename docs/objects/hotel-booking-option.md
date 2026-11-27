@@ -36,23 +36,25 @@ Results include a short form of this object on `bestOption` - price, provider, a
 {
   "provider": "Booking.com",
   "price": {
-    "amount": 760,
+    "amount": 436,
     "currency": "USD",
-    "formatted": "$760"
+    "formatted": "$436"
   },
   "totalPrice": {
-    "amount": 904,
+    "amount": 524,
     "currency": "USD",
-    "formatted": "$904"
+    "formatted": "$524"
   },
   "rateType": "bestAvailable",
-  "roomCode": "36278308",
-  "freebies": null,
+  "roomCode": "304499001",
+  "freebies": [
+    "Free cancellation"
+  ],
   "taxEstimated": false,
   "instantBooking": true,
   "directWithProperty": false,
   "privateDeal": false,
-  "providerUrl": "https://www.booking.com/hotel/gb/threadneedles-london.html?…",
+  "providerUrl": "https://api.ktemia.com/hotels/book?…",
   "providerDomain": "www.booking.com"
 }
 ```

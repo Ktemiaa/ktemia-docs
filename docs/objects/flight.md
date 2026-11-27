@@ -41,22 +41,22 @@ A flight is one way of making the trip you searched. `legs` follows the trip: on
 
 ```json
 {
-  "id": "31a71cd28ef337786fe1b368caf96730",
+  "id": "2ec157ee2988b649968d860fb7885445",
   "legs": [
     {
-      "departure": "2026-12-03T13:59:00",
-      "arrival": "2026-12-03T17:17:00",
-      "duration": 378,
+      "departure": "2027-01-06T07:00:00",
+      "arrival": "2027-01-06T10:25:00",
+      "duration": 385,
       "stops": 0,
       "segments": [
         {
           "airline": "B6",
-          "flightNumber": "723",
+          "flightNumber": "523",
           "origin": "JFK",
           "destination": "LAX",
-          "departure": "2026-12-03T13:59:00",
-          "arrival": "2026-12-03T17:17:00",
-          "duration": 378,
+          "departure": "2027-01-06T07:00:00",
+          "arrival": "2027-01-06T10:25:00",
+          "duration": 385,
           "aircraft": "Airbus A318/A319/A320/A321"
         }
       ]
@@ -64,37 +64,37 @@ A flight is one way of making the trip you searched. `legs` follows the trip: on
   ],
   "bookingOptions": [
     {
-      "providerCode": "B6",
-      "price": 159,
+      "providerCode": "CHEAPFLIGHTSFARES",
+      "price": 174,
       "currency": "USD",
-      "formattedPrice": "$159",
-      "totalPrice": 159,
-      "formattedTotalPrice": "$159",
-      "isDirect": true,
+      "formattedPrice": "$174",
+      "totalPrice": 174,
+      "formattedTotalPrice": "$174",
+      "isDirect": false,
       "isFreeCancellation": true
     },
     {
-      "providerCode": "B6",
-      "price": 214,
+      "providerCode": "GTTWHISKY",
+      "price": 179,
       "currency": "USD",
-      "formattedPrice": "$214",
-      "totalPrice": 214,
-      "formattedTotalPrice": "$214",
-      "isDirect": true,
+      "formattedPrice": "$179",
+      "totalPrice": 179,
+      "formattedTotalPrice": "$179",
+      "isDirect": false,
       "isFreeCancellation": true
     },
     {
-      "providerCode": "B6",
-      "price": 294,
+      "providerCode": "CHEAPOAIR",
+      "price": 179,
       "currency": "USD",
-      "formattedPrice": "$294",
-      "totalPrice": 294,
-      "formattedTotalPrice": "$294",
-      "isDirect": true,
+      "formattedPrice": "$179",
+      "totalPrice": 179,
+      "formattedTotalPrice": "$179",
+      "isDirect": false,
       "isFreeCancellation": true
     }
   ],
-  "totalProviders": 1,
+  "totalProviders": 12,
   "isBest": true,
   "isCheapest": false
 }

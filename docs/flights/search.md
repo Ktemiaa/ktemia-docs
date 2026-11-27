@@ -152,7 +152,7 @@ Request:
 {
   "origin": "JFK",
   "destination": "LAX",
-  "departureDate": "2026-12-03",
+  "departureDate": "2027-01-06",
   "returnDate": null,
   "legs": null,
   "cabin": "economy",
@@ -175,7 +175,7 @@ Response:
 
 ```json
 {
-  "searchToken": "eyJwIjoxLCJzIjoiNDk1NGMzNmY2ZWY1NDdiYWI4NTI3YzA3ZTBlOWNjZjMiLCJ2IjoxfQ",
+  "searchToken": "eyJwIjoxLCJzIjoiOWVhMWU5MjNlYzY4NDMyOWFjYmFiMjc0ZDU1ZWIyOTIiLCJ2IjoxfQ",
   "expiresIn": 3600
 }
 ```
@@ -190,8 +190,8 @@ Request:
 {
   "origin": "JFK",
   "destination": "LHR",
-  "departureDate": "2026-12-03",
-  "returnDate": "2026-12-10",
+  "departureDate": "2027-01-06",
+  "returnDate": "2027-01-13",
   "legs": null,
   "cabin": "economy",
   "passengers": {
@@ -199,7 +199,7 @@ Request:
     "children": 0,
     "infantsOnLap": 0
   },
-  "maxStops": 0,
+  "maxStops": null,
   "airlines": null,
   "alliances": null,
   "maxPrice": null,
@@ -213,7 +213,7 @@ Response:
 
 ```json
 {
-  "searchToken": "eyJwIjoxLCJzIjoiODRiZjZlYzU3ZGQyNDJkZDk4NmZhNzAzM2JhY2I3ODkiLCJ2IjoxfQ",
+  "searchToken": "eyJwIjoxLCJzIjoiYzE2YzBkMWUzZTBjNDE4Njg4Njk2NzlmMjUzNzYyYmQiLCJ2IjoxfQ",
   "expiresIn": 3600
 }
 ```
@@ -234,17 +234,12 @@ Request:
     {
       "origin": "JFK",
       "destination": "LAX",
-      "date": "2026-12-03"
+      "date": "2027-01-06"
     },
     {
       "origin": "LAX",
       "destination": "SFO",
-      "date": "2026-12-10"
-    },
-    {
-      "origin": "SFO",
-      "destination": "JFK",
-      "date": "2026-12-17"
+      "date": "2027-01-09"
     }
   ],
   "cabin": "economy",
@@ -257,7 +252,7 @@ Request:
   "airlines": null,
   "alliances": null,
   "maxPrice": null,
-  "sortBy": "price",
+  "sortBy": "bestValue",
   "sortOrder": "asc",
   "country": null
 }
@@ -267,7 +262,7 @@ Response:
 
 ```json
 {
-  "searchToken": "eyJwIjoxLCJzIjoiZjVmZDc1YzM4NTM5NDhkZGE2ZjAyZjE3MDQ3ZjNmM2EiLCJ2IjoxfQ",
+  "searchToken": "eyJwIjoxLCJzIjoiY2M0MjkwYWQ1ZGY4NDJiMjg5NDE5YTdiOTcyOGQ4YmQiLCJ2IjoxfQ",
   "expiresIn": 3600
 }
 ```

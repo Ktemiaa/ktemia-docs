@@ -99,7 +99,7 @@ Request:
 
 ```json
 {
-  "token": "eyJwIjoxLCJzIjoiNDk1NGMzNmY2ZWY1NDdiYWI4NTI3YzA3ZTBlOWNjZjMiLCJ2IjoxfQ"
+  "token": "eyJwIjoxLCJzIjoiOWVhMWU5MjNlYzY4NDMyOWFjYmFiMjc0ZDU1ZWIyOTIiLCJ2IjoxfQ"
 }
 ```
 
@@ -109,22 +109,22 @@ Response:
 {
   "flights": [
     {
-      "id": "31a71cd28ef337786fe1b368caf96730",
+      "id": "2ec157ee2988b649968d860fb7885445",
       "legs": [
         {
-          "departure": "2026-12-03T13:59:00",
-          "arrival": "2026-12-03T17:17:00",
-          "duration": 378,
+          "departure": "2027-01-06T07:00:00",
+          "arrival": "2027-01-06T10:25:00",
+          "duration": 385,
           "stops": 0,
           "segments": [
             {
               "airline": "B6",
-              "flightNumber": "723",
+              "flightNumber": "523",
               "origin": "JFK",
               "destination": "LAX",
-              "departure": "2026-12-03T13:59:00",
-              "arrival": "2026-12-03T17:17:00",
-              "duration": 378,
+              "departure": "2027-01-06T07:00:00",
+              "arrival": "2027-01-06T10:25:00",
+              "duration": 385,
               "aircraft": "Airbus A318/A319/A320/A321"
             }
           ]
@@ -132,90 +132,90 @@ Response:
       ],
       "bookingOptions": [
         {
-          "providerCode": "B6",
-          "price": 159,
+          "providerCode": "CHEAPFLIGHTSFARES",
+          "price": 174,
           "currency": "USD",
-          "formattedPrice": "$159",
-          "totalPrice": 159,
-          "formattedTotalPrice": "$159",
-          "isDirect": true,
+          "formattedPrice": "$174",
+          "totalPrice": 174,
+          "formattedTotalPrice": "$174",
+          "isDirect": false,
           "isFreeCancellation": true
         },
         {
-          "providerCode": "B6",
-          "price": 214,
+          "providerCode": "GTTWHISKY",
+          "price": 179,
           "currency": "USD",
-          "formattedPrice": "$214",
-          "totalPrice": 214,
-          "formattedTotalPrice": "$214",
-          "isDirect": true,
+          "formattedPrice": "$179",
+          "totalPrice": 179,
+          "formattedTotalPrice": "$179",
+          "isDirect": false,
           "isFreeCancellation": true
         },
         {
-          "providerCode": "B6",
-          "price": 294,
+          "providerCode": "CHEAPOAIR",
+          "price": 179,
           "currency": "USD",
-          "formattedPrice": "$294",
-          "totalPrice": 294,
-          "formattedTotalPrice": "$294",
-          "isDirect": true,
+          "formattedPrice": "$179",
+          "totalPrice": 179,
+          "formattedTotalPrice": "$179",
+          "isDirect": false,
           "isFreeCancellation": true
         }
       ],
-      "totalProviders": 1,
+      "totalProviders": 12,
       "isBest": true,
       "isCheapest": false
     },
     {
-      "id": "d4cd86dc2bb25a56b4f3874981b4ca11",
+      "id": "f3117ec8fdb49dd1f1953a52c43832d4",
       "legs": [
         {
-          "departure": "2026-12-03T10:00:00",
-          "arrival": "2026-12-03T13:19:00",
-          "duration": 379,
+          "departure": "2027-01-06T08:05:00",
+          "arrival": "2027-01-06T11:30:00",
+          "duration": 385,
           "stops": 0,
           "segments": [
             {
-              "airline": "B6",
-              "flightNumber": "223",
+              "airline": "AA",
+              "flightNumber": "33",
               "origin": "JFK",
               "destination": "LAX",
-              "departure": "2026-12-03T10:00:00",
-              "arrival": "2026-12-03T13:19:00",
-              "duration": 379,
-              "aircraft": "Airbus A318/A319/A320/A321"
+              "departure": "2027-01-06T08:05:00",
+              "arrival": "2027-01-06T11:30:00",
+              "duration": 385,
+              "aircraft": "Airbus A320"
             }
           ]
         }
       ],
       "bookingOptions": [
         {
-          "providerCode": "B6",
-          "price": 159,
+          "providerCode": "AA",
+          "price": 179,
           "currency": "USD",
-          "formattedPrice": "$159",
-          "totalPrice": 159,
-          "formattedTotalPrice": "$159",
+          "formattedPrice": "$179",
+          "totalPrice": 179,
+          "formattedTotalPrice": "$179",
           "isDirect": true,
           "isFreeCancellation": true
         },
         {
-          "providerCode": "B6",
-          "price": 214,
+          "providerCode": "AA",
+          "price": 234,
           "currency": "USD",
-          "formattedPrice": "$214",
-          "totalPrice": 214,
-          "formattedTotalPrice": "$214",
+          "formattedPrice": "$234",
+          "totalPrice": 234,
+          "formattedTotalPrice": "$234",
           "isDirect": true,
           "isFreeCancellation": true
         },
         {
-          "providerCode": "B6",
-          "price": 294,
+          "providerCode": "AA",
+          "price": 330,
           "currency": "USD",
-          "formattedPrice": "$294",
-          "totalPrice": 294,
-          "formattedTotalPrice": "$294",
+          "formattedPrice": "$330",
+          "totalPrice": 330,
+          "formattedTotalPrice": "$330",
           "isDirect": true,
           "isFreeCancellation": true
         }
@@ -225,154 +225,154 @@ Response:
       "isCheapest": false
     },
     {
-      "id": "bb25bbda9781fe7333bc3b33f49e2e13",
+      "id": "e0c3148f3137aed0dac7903dcb0eaff0",
       "legs": [
         {
-          "departure": "2026-12-03T12:00:00",
-          "arrival": "2026-12-03T15:04:00",
-          "duration": 364,
+          "departure": "2027-01-06T06:00:00",
+          "arrival": "2027-01-06T09:22:00",
+          "duration": 382,
           "stops": 0,
           "segments": [
             {
-              "airline": "DL",
-              "flightNumber": "1788",
+              "airline": "B6",
+              "flightNumber": "123",
               "origin": "JFK",
               "destination": "LAX",
-              "departure": "2026-12-03T12:00:00",
-              "arrival": "2026-12-03T15:04:00",
-              "duration": 364,
-              "aircraft": "Airbus A330-300"
+              "departure": "2027-01-06T06:00:00",
+              "arrival": "2027-01-06T09:22:00",
+              "duration": 382,
+              "aircraft": "Airbus A321neo"
             }
           ]
         }
       ],
       "bookingOptions": [
         {
-          "providerCode": "DL",
-          "price": 215,
+          "providerCode": "CHEAPFLIGHTSFARES",
+          "price": 174,
           "currency": "USD",
-          "formattedPrice": "$215",
-          "totalPrice": 215,
-          "formattedTotalPrice": "$215",
-          "isDirect": true,
+          "formattedPrice": "$174",
+          "totalPrice": 174,
+          "formattedTotalPrice": "$174",
+          "isDirect": false,
           "isFreeCancellation": true
         },
         {
-          "providerCode": "DL",
-          "price": 270,
+          "providerCode": "GTTWHISKY",
+          "price": 179,
           "currency": "USD",
-          "formattedPrice": "$270",
-          "totalPrice": 270,
-          "formattedTotalPrice": "$270",
-          "isDirect": true,
+          "formattedPrice": "$179",
+          "totalPrice": 179,
+          "formattedTotalPrice": "$179",
+          "isDirect": false,
           "isFreeCancellation": true
         },
         {
-          "providerCode": "DL",
-          "price": 305,
+          "providerCode": "CHEAPOAIR",
+          "price": 179,
           "currency": "USD",
-          "formattedPrice": "$305",
-          "totalPrice": 305,
-          "formattedTotalPrice": "$305",
-          "isDirect": true,
+          "formattedPrice": "$179",
+          "totalPrice": 179,
+          "formattedTotalPrice": "$179",
+          "isDirect": false,
           "isFreeCancellation": true
         }
       ],
-      "totalProviders": 1,
+      "totalProviders": 12,
       "isBest": false,
-      "isCheapest": false
+      "isCheapest": true
     }
   ],
   "page": 1,
   "hasMore": true,
-  "expiresIn": 3599,
-  "totalResults": 152,
-  "nextToken": "eyJwIjoyLCJzIjoiNDk1NGMzNmY2ZWY1NDdiYWI4NTI3YzA3ZTBlOWNjZjMiLCJ2IjoxfQ",
+  "expiresIn": 3598,
+  "totalResults": 135,
+  "nextToken": "eyJwIjoyLCJzIjoiOWVhMWU5MjNlYzY4NDMyOWFjYmFiMjc0ZDU1ZWIyOTIiLCJ2IjoxfQ",
   "availableFilters": {
     "price": {
       "min": 159,
-      "max": 13111,
-      "average": 543,
+      "max": 2391,
+      "average": 446,
       "currency": "USD"
     },
     "stops": [
       {
         "value": 0,
         "label": "Nonstop",
-        "minPrice": 159,
-        "count": 32
+        "minPrice": 174,
+        "count": 26
       },
       {
         "value": 1,
         "label": "1 stop",
-        "minPrice": 225,
-        "count": 87
+        "minPrice": 189,
+        "count": 77
       },
       {
         "value": 2,
         "label": "2+ stops",
-        "minPrice": 237,
-        "count": 33
+        "minPrice": 252,
+        "count": 32
       }
     ],
     "cabins": [
       {
         "value": "economy",
         "label": "Economy",
-        "minPrice": 159,
-        "count": 149
+        "minPrice": 174,
+        "count": 135
       },
       {
         "value": "premiumEconomy",
         "label": "Premium Economy",
         "minPrice": 375,
-        "count": 20
+        "count": 15
       },
       {
         "value": "business",
         "label": "Business",
-        "minPrice": 988,
-        "count": 45
+        "minPrice": 685,
+        "count": 27
       }
     ],
     "airlines": [
       {
+        "value": "EI",
+        "label": "Aer Lingus",
+        "minPrice": null,
+        "count": 6
+      },
+      {
+        "value": "AM",
+        "label": "Aeromexico",
+        "minPrice": null,
+        "count": 0
+      },
+      {
         "value": "AS",
         "label": "Alaska Airlines",
-        "minPrice": 225,
-        "count": 59
-      },
-      {
-        "value": "AA",
-        "label": "American Airlines",
-        "minPrice": 215,
-        "count": 33
-      },
-      {
-        "value": "DL",
-        "label": "Delta",
-        "minPrice": 215,
-        "count": 40
+        "minPrice": 194,
+        "count": 46
       }
     ],
     "alliances": [
       {
         "value": "oneworld",
         "label": "oneworld",
-        "minPrice": 215,
-        "count": 92
+        "minPrice": 179,
+        "count": 75
       },
       {
         "value": "skyteam",
         "label": "SkyTeam",
-        "minPrice": 215,
-        "count": 40
+        "minPrice": 219,
+        "count": 27
       },
       {
         "value": "starAlliance",
         "label": "Star Alliance",
         "minPrice": null,
-        "count": 107
+        "count": 11
       }
     ]
   },
@@ -380,11 +380,47 @@ Response:
     "AA": {
       "name": "American Airlines"
     },
-    "B6": {
-      "name": "JetBlue"
+    "JETABROAD": {
+      "name": "Jetabroad"
+    },
+    "JUSTFLYCA": {
+      "name": "Justfly.com"
+    },
+    "SUPERAIR": {
+      "name": "Super.com"
+    },
+    "CHEAPOAIR": {
+      "name": "CheapOair"
     },
     "DL": {
       "name": "Delta"
+    },
+    "TRAVELOCITYAIR": {
+      "name": "Travelocity"
+    },
+    "AIRTICKETS24DOTCOM": {
+      "name": "Mytrip"
+    },
+    "ORBITZAIR": {
+      "name": "Orbitz"
+    },
+    "CHEAPFLIGHTSFARES": {
+      "name": "Cheapflightsfares"
+    },
+    "AS": {
+      "name": "Alaska Airlines"
+    },
+    "B6": {
+      "name": "JetBlue"
+    },
+    "PRICELINEFLIGHTS": {
+      "name": "Priceline"
+    },
+    "FLIGHTHUB": {
+      "name": "FlightHub"
+    },
+    "EXPEDIAAIR": {
+      "name": "Expedia"
     }
   }
 }
@@ -400,7 +436,7 @@ Request:
 
 ```json
 {
-  "token": "eyJwIjoyLCJzIjoiNDk1NGMzNmY2ZWY1NDdiYWI4NTI3YzA3ZTBlOWNjZjMiLCJ2IjoxfQ"
+  "token": "eyJwIjoyLCJzIjoiOWVhMWU5MjNlYzY4NDMyOWFjYmFiMjc0ZDU1ZWIyOTIiLCJ2IjoxfQ"
 }
 ```
 
@@ -410,55 +446,65 @@ Response:
 {
   "flights": [
     {
-      "id": "e07f78ca1625f1cf6ee283f5958ef947",
+      "id": "b9b4dbd7c0de78bdd4aca9db17204622",
       "legs": [
         {
-          "departure": "2026-12-03T08:00:00",
-          "arrival": "2026-12-03T11:20:00",
-          "duration": 380,
-          "stops": 0,
+          "departure": "2027-01-06T06:47:00",
+          "arrival": "2027-01-06T12:12:00",
+          "duration": 505,
+          "stops": 1,
           "segments": [
             {
-              "airline": "DL",
-              "flightNumber": "713",
+              "airline": "AA",
+              "flightNumber": "1487",
               "origin": "JFK",
+              "destination": "PHX",
+              "departure": "2027-01-06T06:47:00",
+              "arrival": "2027-01-06T10:29:00",
+              "duration": 342,
+              "aircraft": "Airbus A320"
+            },
+            {
+              "airline": "AA",
+              "flightNumber": "2439",
+              "origin": "PHX",
               "destination": "LAX",
-              "departure": "2026-12-03T08:00:00",
-              "arrival": "2026-12-03T11:20:00",
-              "duration": 380,
-              "aircraft": "Airbus A330-900neo"
+              "departure": "2027-01-06T11:33:00",
+              "arrival": "2027-01-06T12:12:00",
+              "duration": 99,
+              "aircraft": "Airbus A321"
             }
           ]
         }
       ],
       "bookingOptions": [
         {
-          "providerCode": "DL",
-          "price": 215,
+          "providerCode": "AA",
+          "price": 189,
           "currency": "USD",
-          "formattedPrice": "$215",
-          "totalPrice": 215,
-          "formattedTotalPrice": "$215",
+          "formattedPrice": "$189",
+          "totalPrice": 189,
+          "formattedTotalPrice": "$189",
           "isDirect": true,
           "isFreeCancellation": true
         },
         {
-          "providerCode": "DL",
-          "price": 270,
+          "providerCode": "AA",
+          "price": 244,
           "currency": "USD",
-          "formattedPrice": "$270",
-          "totalPrice": 270,
-          "formattedTotalPrice": "$270",
+          "formattedPrice": "$244",
+          "totalPrice": 244,
+          "formattedTotalPrice": "$244",
           "isDirect": true,
           "isFreeCancellation": true
         },
         {
-          "providerCode": "DL",
-          "price": 275,
+          "providerCode": "AA",
+          "price": 340,
           "currency": "USD",
-          "formattedPrice": "$275",
-          "totalPrice": 275,
-          "formattedTotalPrice": "$275",
+          "formattedPrice": "$340",
+          "totalPrice": 340,
+          "formattedTotalPrice": "$340",
           "isDirect": true,
           "isFreeCancellation": true
         }
@@ -468,23 +514,23 @@ Response:
       "isCheapest": false
     },
     {
-      "id": "72756ddbbfc9b80bd819f89a1f9956c2",
+      "id": "1ed587dccea171ae60cfcf2e95f76218",
       "legs": [
         {
-          "departure": "2026-12-03T16:30:00",
-          "arrival": "2026-12-03T19:56:00",
-          "duration": 386,
+          "departure": "2027-01-06T11:29:00",
+          "arrival": "2027-01-06T14:56:00",
+          "duration": 387,
           "stops": 0,
           "segments": [
             {
               "airline": "AA",
-              "flightNumber": "306",
+              "flightNumber": "3",
               "origin": "JFK",
               "destination": "LAX",
-              "departure": "2026-12-03T16:30:00",
-              "arrival": "2026-12-03T19:56:00",
-              "duration": 386,
-              "aircraft": "Airbus A321 (sharklets)"
+              "departure": "2027-01-06T11:29:00",
+              "arrival": "2027-01-06T14:56:00",
+              "duration": 387,
+              "aircraft": "Airbus A320"
             }
           ]
         }
@@ -492,31 +538,31 @@ Response:
       "bookingOptions": [
         {
           "providerCode": "AA",
-          "price": 215,
+          "price": 339,
           "currency": "USD",
-          "formattedPrice": "$215",
-          "totalPrice": 215,
-          "formattedTotalPrice": "$215",
+          "formattedPrice": "$339",
+          "totalPrice": 339,
+          "formattedTotalPrice": "$339",
           "isDirect": true,
           "isFreeCancellation": true
         },
         {
           "providerCode": "AA",
-          "price": 270,
+          "price": 394,
           "currency": "USD",
-          "formattedPrice": "$270",
-          "totalPrice": 270,
-          "formattedTotalPrice": "$270",
+          "formattedPrice": "$394",
+          "totalPrice": 394,
+          "formattedTotalPrice": "$394",
           "isDirect": true,
           "isFreeCancellation": true
         },
         {
           "providerCode": "AA",
-          "price": 366,
+          "price": 490,
           "currency": "USD",
-          "formattedPrice": "$366",
-          "totalPrice": 366,
-          "formattedTotalPrice": "$366",
+          "formattedPrice": "$490",
+          "totalPrice": 490,
+          "formattedTotalPrice": "$490",
           "isDirect": true,
           "isFreeCancellation": true
         }
@@ -526,23 +572,33 @@ Response:
       "isCheapest": false
     },
     {
-      "id": "0a31ca45d361aee2277c098194b215b8",
+      "id": "62d93b564c767810c949361ecfad85fd",
       "legs": [
         {
-          "departure": "2026-12-03T17:40:00",
-          "arrival": "2026-12-03T21:06:00",
-          "duration": 386,
-          "stops": 0,
+          "departure": "2027-01-06T10:00:00",
+          "arrival": "2027-01-06T16:44:00",
+          "duration": 584,
+          "stops": 1,
           "segments": [
             {
               "airline": "AA",
-              "flightNumber": "302",
+              "flightNumber": "1245",
               "origin": "JFK",
+              "destination": "DFW",
+              "departure": "2027-01-06T10:00:00",
+              "arrival": "2027-01-06T13:22:00",
+              "duration": 262,
+              "aircraft": "Airbus A321"
+            },
+            {
+              "airline": "AA",
+              "flightNumber": "1247",
+              "origin": "DFW",
               "destination": "LAX",
-              "departure": "2026-12-03T17:40:00",
-              "arrival": "2026-12-03T21:06:00",
-              "duration": 386,
-              "aircraft": "Airbus A321neo"
+              "departure": "2027-01-06T15:17:00",
+              "arrival": "2027-01-06T16:44:00",
+              "duration": 207,
+              "aircraft": "Airbus A321"
             }
           ]
         }
@@ -550,31 +606,31 @@ Response:
       "bookingOptions": [
         {
           "providerCode": "AA",
-          "price": 215,
+          "price": 189,
           "currency": "USD",
-          "formattedPrice": "$215",
-          "totalPrice": 215,
-          "formattedTotalPrice": "$215",
+          "formattedPrice": "$189",
+          "totalPrice": 189,
+          "formattedTotalPrice": "$189",
           "isDirect": true,
           "isFreeCancellation": true
         },
         {
           "providerCode": "AA",
-          "price": 270,
+          "price": 244,
           "currency": "USD",
-          "formattedPrice": "$270",
-          "totalPrice": 270,
-          "formattedTotalPrice": "$270",
+          "formattedPrice": "$244",
+          "totalPrice": 244,
+          "formattedTotalPrice": "$244",
           "isDirect": true,
           "isFreeCancellation": true
         },
         {
           "providerCode": "AA",
-          "price": 366,
+          "price": 340,
           "currency": "USD",
-          "formattedPrice": "$366",
-          "totalPrice": 366,
-          "formattedTotalPrice": "$366",
+          "formattedPrice": "$340",
+          "totalPrice": 340,
+          "formattedTotalPrice": "$340",
           "isDirect": true,
           "isFreeCancellation": true
         }
@@ -586,109 +642,130 @@ Response:
   ],
   "page": 2,
   "hasMore": true,
-  "expiresIn": 3598,
-  "totalResults": 152,
-  "nextToken": "eyJwIjozLCJzIjoiNDk1NGMzNmY2ZWY1NDdiYWI4NTI3YzA3ZTBlOWNjZjMiLCJ2IjoxfQ",
+  "expiresIn": 3597,
+  "totalResults": 135,
+  "nextToken": "eyJwIjozLCJzIjoiOWVhMWU5MjNlYzY4NDMyOWFjYmFiMjc0ZDU1ZWIyOTIiLCJ2IjoxfQ",
   "availableFilters": {
     "price": {
       "min": 159,
-      "max": 13111,
-      "average": 543,
+      "max": 2391,
+      "average": 446,
       "currency": "USD"
     },
     "stops": [
       {
         "value": 0,
         "label": "Nonstop",
-        "minPrice": 159,
-        "count": 32
+        "minPrice": 174,
+        "count": 26
       },
       {
         "value": 1,
         "label": "1 stop",
-        "minPrice": 225,
-        "count": 87
+        "minPrice": 189,
+        "count": 77
       },
       {
         "value": 2,
         "label": "2+ stops",
-        "minPrice": 237,
-        "count": 33
+        "minPrice": 252,
+        "count": 32
       }
     ],
     "cabins": [
       {
         "value": "economy",
         "label": "Economy",
-        "minPrice": 159,
-        "count": 149
+        "minPrice": 174,
+        "count": 135
       },
       {
         "value": "premiumEconomy",
         "label": "Premium Economy",
         "minPrice": 375,
-        "count": 20
+        "count": 15
       },
       {
         "value": "business",
         "label": "Business",
-        "minPrice": 988,
-        "count": 45
+        "minPrice": 685,
+        "count": 27
       }
     ],
     "airlines": [
       {
+        "value": "EI",
+        "label": "Aer Lingus",
+        "minPrice": null,
+        "count": 6
+      },
+      {
+        "value": "AM",
+        "label": "Aeromexico",
+        "minPrice": null,
+        "count": 0
+      },
+      {
         "value": "AS",
         "label": "Alaska Airlines",
-        "minPrice": 225,
-        "count": 59
-      },
-      {
-        "value": "AA",
-        "label": "American Airlines",
-        "minPrice": 215,
-        "count": 33
-      },
-      {
-        "value": "DL",
-        "label": "Delta",
-        "minPrice": 215,
-        "count": 40
+        "minPrice": 194,
+        "count": 46
       }
     ],
     "alliances": [
       {
         "value": "oneworld",
         "label": "oneworld",
-        "minPrice": 215,
-        "count": 92
+        "minPrice": 179,
+        "count": 75
       },
       {
         "value": "skyteam",
         "label": "SkyTeam",
-        "minPrice": 215,
-        "count": 40
+        "minPrice": 219,
+        "count": 27
       },
       {
         "value": "starAlliance",
         "label": "Star Alliance",
         "minPrice": null,
-        "count": 107
+        "count": 11
       }
     ]
   },
   "providers": {
+    "CHEAPFLIGHTSFARES": {
+      "name": "Cheapflightsfares"
+    },
     "AA": {
       "name": "American Airlines"
     },
-    "AS": {
-      "name": "Alaska Airlines"
+    "JETABROAD": {
+      "name": "Jetabroad"
+    },
+    "B6": {
+      "name": "JetBlue"
+    },
+    "PRICELINEFLIGHTS": {
+      "name": "Priceline"
+    },
+    "SUPERAIR": {
+      "name": "Super.com"
+    },
+    "CHEAPOAIR": {
+      "name": "CheapOair"
     },
     "DL": {
       "name": "Delta"
     },
-    "ASWHISKY": {
-      "name": "Alaska Airlines"
+    "TRAVELOCITYAIR": {
+      "name": "Travelocity"
+    },
+    "EXPEDIAAIR": {
+      "name": "Expedia"
+    },
+    "ORBITZAIR": {
+      "name": "Orbitz"
     }
   }
 }
@@ -704,7 +781,7 @@ Request:
 
 ```json
 {
-  "token": "eyJwIjoxLCJzIjoiODRiZjZlYzU3ZGQyNDJkZDk4NmZhNzAzM2JhY2I3ODkiLCJ2IjoxfQ"
+  "token": "eyJwIjoxLCJzIjoiYzE2YzBkMWUzZTBjNDE4Njg4Njk2NzlmMjUzNzYyYmQiLCJ2IjoxfQ"
 }
 ```
 
@@ -714,63 +791,73 @@ Response:
 {
   "flights": [
     {
-      "id": "07804f9e1b83425f0e30951ae0c29a9a",
+      "id": "a2925fc12bd0c751dd994fcded9af26a",
       "legs": [
         {
-          "departure": "2026-12-03T21:15:00",
-          "arrival": "2026-12-04T09:15:00",
-          "duration": 420,
+          "departure": "2027-01-06T08:00:00",
+          "arrival": "2027-01-06T20:10:00",
+          "duration": 430,
           "stops": 0,
           "segments": [
             {
-              "airline": "AA",
-              "flightNumber": "104",
+              "airline": "AF",
+              "flightNumber": "9656",
               "origin": "JFK",
               "destination": "LHR",
-              "departure": "2026-12-03T21:15:00",
-              "arrival": "2026-12-04T09:15:00",
-              "duration": 420,
-              "aircraft": "Boeing 787-9 Dreamliner"
+              "departure": "2027-01-06T08:00:00",
+              "arrival": "2027-01-06T20:10:00",
+              "duration": 430,
+              "aircraft": "Airbus A330-900neo"
             }
           ]
         },
         {
-          "departure": "2026-12-10T19:20:00",
-          "arrival": "2026-12-10T22:25:00",
-          "duration": 485,
+          "departure": "2027-01-13T15:50:00",
+          "arrival": "2027-01-13T19:10:00",
+          "duration": 500,
           "stops": 0,
           "segments": [
             {
-              "airline": "AA",
-              "flightNumber": "6942",
+              "airline": "AF",
+              "flightNumber": "6758",
               "origin": "LHR",
               "destination": "JFK",
-              "departure": "2026-12-10T19:20:00",
-              "arrival": "2026-12-10T22:25:00",
-              "duration": 485,
-              "aircraft": "Boeing 777"
+              "departure": "2027-01-13T15:50:00",
+              "arrival": "2027-01-13T19:10:00",
+              "duration": 500,
+              "aircraft": "Airbus A330-900neo"
             }
           ]
         }
       ],
       "bookingOptions": [
         {
-          "providerCode": "AA",
-          "price": 830,
+          "providerCode": "AF",
+          "price": 663,
           "currency": "USD",
-          "formattedPrice": "$830",
-          "totalPrice": 1659,
-          "formattedTotalPrice": "$1,659",
+          "formattedPrice": "$663",
+          "totalPrice": 1325,
+          "formattedTotalPrice": "$1,325",
           "isDirect": true,
           "isFreeCancellation": true
         },
         {
-          "providerCode": "AA",
-          "price": 1070,
+          "providerCode": "AF",
+          "price": 903,
           "currency": "USD",
-          "formattedPrice": "$1,070",
-          "totalPrice": 2139,
-          "formattedTotalPrice": "$2,139",
+          "formattedPrice": "$903",
+          "totalPrice": 1805,
+          "formattedTotalPrice": "$1,805",
+          "isDirect": true,
+          "isFreeCancellation": true
+        },
+        {
+          "providerCode": "AF",
+          "price": 1303,
+          "currency": "USD",
+          "formattedPrice": "$1,303",
+          "totalPrice": 2605,
+          "formattedTotalPrice": "$2,605",
           "isDirect": true,
           "isFreeCancellation": true
         }
@@ -780,40 +867,50 @@ Response:
       "isCheapest": false
     },
     {
-      "id": "26253ca87e823ccb9ef262c410c733c7",
+      "id": "b6ab729adf9b9f1855b812aab7984ea2",
       "legs": [
         {
-          "departure": "2026-12-03T08:05:00",
-          "arrival": "2026-12-03T20:00:00",
-          "duration": 415,
-          "stops": 0,
+          "departure": "2027-01-06T14:53:00",
+          "arrival": "2027-01-07T08:50:00",
+          "duration": 777,
+          "stops": 1,
           "segments": [
             {
-              "airline": "AA",
-              "flightNumber": "6939",
+              "airline": "BA",
+              "flightNumber": "6647",
               "origin": "JFK",
+              "destination": "BNA",
+              "departure": "2027-01-06T14:53:00",
+              "arrival": "2027-01-06T16:44:00",
+              "duration": 171,
+              "aircraft": "Embraer 175"
+            },
+            {
+              "airline": "BA",
+              "flightNumber": "222",
+              "origin": "BNA",
               "destination": "LHR",
-              "departure": "2026-12-03T08:05:00",
-              "arrival": "2026-12-03T20:00:00",
-              "duration": 415,
+              "departure": "2027-01-06T18:40:00",
+              "arrival": "2027-01-07T08:50:00",
+              "duration": 490,
               "aircraft": "Boeing 777"
             }
           ]
         },
         {
-          "departure": "2026-12-10T18:05:00",
-          "arrival": "2026-12-10T21:10:00",
-          "duration": 485,
+          "departure": "2027-01-13T08:20:00",
+          "arrival": "2027-01-13T11:20:00",
+          "duration": 480,
           "stops": 0,
           "segments": [
             {
-              "airline": "AA",
-              "flightNumber": "6940",
+              "airline": "BA",
+              "flightNumber": "117",
               "origin": "LHR",
               "destination": "JFK",
-              "departure": "2026-12-10T18:05:00",
-              "arrival": "2026-12-10T21:10:00",
-              "duration": 485,
+              "departure": "2027-01-13T08:20:00",
+              "arrival": "2027-01-13T11:20:00",
+              "duration": 480,
               "aircraft": "Boeing 777"
             }
           ]
@@ -821,98 +918,108 @@ Response:
       ],
       "bookingOptions": [
         {
-          "providerCode": "AA",
-          "price": 830,
+          "providerCode": "CHEAPFLIGHTSFARESWHISKY",
+          "price": 647,
           "currency": "USD",
-          "formattedPrice": "$830",
-          "totalPrice": 1659,
-          "formattedTotalPrice": "$1,659",
-          "isDirect": true,
+          "formattedPrice": "$647",
+          "totalPrice": 1293,
+          "formattedTotalPrice": "$1,293",
+          "isDirect": false,
           "isFreeCancellation": true
         },
         {
-          "providerCode": "AA",
-          "price": 1070,
+          "providerCode": "CHEAPFLIGHTSFARES",
+          "price": 647,
           "currency": "USD",
-          "formattedPrice": "$1,070",
-          "totalPrice": 2139,
-          "formattedTotalPrice": "$2,139",
-          "isDirect": true,
+          "formattedPrice": "$647",
+          "totalPrice": 1293,
+          "formattedTotalPrice": "$1,293",
+          "isDirect": false,
+          "isFreeCancellation": true
+        },
+        {
+          "providerCode": "JUSTFLYCA",
+          "price": 693,
+          "currency": "USD",
+          "formattedPrice": "$693",
+          "totalPrice": 1386,
+          "formattedTotalPrice": "$1,386",
+          "isDirect": false,
           "isFreeCancellation": true
         }
       ],
-      "totalProviders": 1,
+      "totalProviders": 4,
       "isBest": false,
       "isCheapest": true
     },
     {
-      "id": "776442bf2801c050166cb6a027ef8bbd",
+      "id": "b65f64447cc9a5aecd8ab4d5dfb7f4ba",
       "legs": [
         {
-          "departure": "2026-12-03T21:15:00",
-          "arrival": "2026-12-04T09:15:00",
-          "duration": 420,
+          "departure": "2027-01-06T08:00:00",
+          "arrival": "2027-01-06T20:10:00",
+          "duration": 430,
           "stops": 0,
           "segments": [
             {
-              "airline": "AY",
-              "flightNumber": "3774",
+              "airline": "VS",
+              "flightNumber": "26",
               "origin": "JFK",
               "destination": "LHR",
-              "departure": "2026-12-03T21:15:00",
-              "arrival": "2026-12-04T09:15:00",
-              "duration": 420,
-              "aircraft": "Boeing 787-9 Dreamliner"
+              "departure": "2027-01-06T08:00:00",
+              "arrival": "2027-01-06T20:10:00",
+              "duration": 430,
+              "aircraft": "Airbus A330"
             }
           ]
         },
         {
-          "departure": "2026-12-10T17:00:00",
-          "arrival": "2026-12-10T20:05:00",
-          "duration": 485,
+          "departure": "2027-01-13T15:50:00",
+          "arrival": "2027-01-13T19:10:00",
+          "duration": 500,
           "stops": 0,
           "segments": [
             {
-              "airline": "AY",
-              "flightNumber": "3786",
+              "airline": "VS",
+              "flightNumber": "9",
               "origin": "LHR",
               "destination": "JFK",
-              "departure": "2026-12-10T17:00:00",
-              "arrival": "2026-12-10T20:05:00",
-              "duration": 485,
-              "aircraft": "Boeing 777-200/200ER"
+              "departure": "2027-01-13T15:50:00",
+              "arrival": "2027-01-13T19:10:00",
+              "duration": 500,
+              "aircraft": "Airbus A330"
             }
           ]
         }
       ],
       "bookingOptions": [
         {
-          "providerCode": "AY",
-          "price": 830,
+          "providerCode": "VS",
+          "price": 663,
           "currency": "USD",
-          "formattedPrice": "$830",
-          "totalPrice": 1659,
-          "formattedTotalPrice": "$1,659",
+          "formattedPrice": "$663",
+          "totalPrice": 1325,
+          "formattedTotalPrice": "$1,325",
           "isDirect": true,
           "isFreeCancellation": true
         },
         {
-          "providerCode": "AY",
-          "price": 1070,
+          "providerCode": "VS",
+          "price": 903,
           "currency": "USD",
-          "formattedPrice": "$1,070",
-          "totalPrice": 2139,
-          "formattedTotalPrice": "$2,139",
+          "formattedPrice": "$903",
+          "totalPrice": 1805,
+          "formattedTotalPrice": "$1,805",
           "isDirect": true,
           "isFreeCancellation": true
         },
         {
-          "providerCode": "AY",
-          "price": 1295,
+          "providerCode": "VS",
+          "price": 1013,
           "currency": "USD",
-          "formattedPrice": "$1,295",
-          "totalPrice": 2589,
-          "formattedTotalPrice": "$2,589",
+          "formattedPrice": "$1,013",
+          "totalPrice": 2025,
+          "formattedTotalPrice": "$2,025",
           "isDirect": true,
           "isFreeCancellation": true
         }
@@ -924,109 +1031,130 @@ Response:
   ],
   "page": 1,
   "hasMore": true,
-  "expiresIn": 3598,
-  "totalResults": 700,
-  "nextToken": "eyJwIjoyLCJzIjoiODRiZjZlYzU3ZGQyNDJkZDk4NmZhNzAzM2JhY2I3ODkiLCJ2IjoxfQ",
+  "expiresIn": 3597,
+  "totalResults": 2092,
+  "nextToken": "eyJwIjoyLCJzIjoiYzE2YzBkMWUzZTBjNDE4Njg4Njk2NzlmMjUzNzYyYmQiLCJ2IjoxfQ",
   "availableFilters": {
     "price": {
-      "min": 665,
-      "max": 13931,
-      "average": 1790,
+      "min": 539,
+      "max": 13844,
+      "average": 1389,
       "currency": "USD"
     },
     "stops": [
       {
         "value": 0,
         "label": "Nonstop",
-        "minPrice": 830,
-        "count": 1139
+        "minPrice": 663,
+        "count": 1890
       },
       {
         "value": 1,
         "label": "1 stop",
-        "minPrice": 665,
-        "count": 711
+        "minPrice": 703,
+        "count": 949
       },
       {
         "value": 2,
         "label": "2+ stops",
         "minPrice": null,
-        "count": 11
+        "count": 3
       }
     ],
     "cabins": [
       {
         "value": "economy",
         "label": "Economy",
-        "minPrice": 830,
-        "count": 700
+        "minPrice": 647,
+        "count": 2012
       },
       {
         "value": "premiumEconomy",
         "label": "Premium Economy",
-        "minPrice": 3626,
-        "count": 144
+        "minPrice": 2021,
+        "count": 347
       },
       {
         "value": "business",
         "label": "Business",
-        "minPrice": 6388,
-        "count": 192
+        "minPrice": 2419,
+        "count": 485
       }
     ],
     "airlines": [
       {
         "value": "EI",
         "label": "Aer Lingus",
-        "minPrice": null,
-        "count": 71
+        "minPrice": 838,
+        "count": 219
       },
       {
         "value": "AM",
         "label": "Aeromexico",
         "minPrice": null,
-        "count": 4
+        "count": 7
       },
       {
-        "value": "UX",
-        "label": "Air Europa",
+        "value": "AC",
+        "label": "Air Canada",
         "minPrice": null,
-        "count": 3
+        "count": 40
       }
     ],
     "alliances": [
       {
         "value": "oneworld",
         "label": "oneworld",
-        "minPrice": 830,
-        "count": 552
+        "minPrice": 647,
+        "count": 1029
       },
       {
         "value": "skyteam",
         "label": "SkyTeam",
-        "minPrice": 830,
-        "count": 144
+        "minPrice": 650,
+        "count": 674
       },
       {
         "value": "starAlliance",
         "label": "Star Alliance",
-        "minPrice": null,
-        "count": 601
+        "minPrice": 703,
+        "count": 37
       }
     ]
   },
   "providers": {
-    "AA": {
-      "name": "American Airlines"
+    "KL": {
+      "name": "KLM"
+    },
+    "JUSTFLYCA": {
+      "name": "Justfly.com"
+    },
+    "OVAGO": {
+      "name": "Ovago"
+    },
+    "AF": {
+      "name": "Air France"
+    },
+    "BCLASS": {
+      "name": "BusinessClass"
     },
     "DL": {
       "name": "Delta"
     },
-    "AY": {
-      "name": "Finnair"
+    "GLOBEHUNTERS": {
+      "name": "Globehunters"
     },
-    "IB": {
-      "name": "Iberia"
+    "CHEAPFLIGHTSFARES": {
+      "name": "Cheapflightsfares"
+    },
+    "FLIGHTHUB": {
+      "name": "FlightHub"
+    },
+    "VS": {
+      "name": "Virgin Atlantic"
+    },
+    "GURUFARE": {
+      "name": "Gurufare"
     }
   }
 }
@@ -1042,7 +1170,7 @@ Request:
 
 ```json
 {
-  "token": "eyJwIjoxLCJzIjoiZjVmZDc1YzM4NTM5NDhkZGE2ZjAyZjE3MDQ3ZjNmM2EiLCJ2IjoxfQ"
+  "token": "eyJwIjoxLCJzIjoiY2M0MjkwYWQ1ZGY4NDJiMjg5NDE5YTdiOTcyOGQ4YmQiLCJ2IjoxfQ"
 }
 ```
 
@@ -1052,205 +1180,129 @@ Response:
 {
   "flights": [
     {
-      "id": "84604222a90ff5883c97f139be649c27",
+      "id": "d833100786f5b51dd33c42242e419ebahf",
       "legs": [
         {
-          "departure": "2026-12-03T17:29:00",
-          "arrival": "2026-12-03T23:12:00",
-          "duration": 523,
-          "stops": 1,
-          "segments": [
-            {
-              "airline": "AS",
-              "flightNumber": "41",
-              "origin": "JFK",
-              "destination": "SFO",
-              "departure": "2026-12-03T17:29:00",
-              "arrival": "2026-12-03T21:05:00",
-              "duration": 396,
-              "aircraft": "Boeing 737 MAX 9"
-            },
-            {
-              "airline": "AS",
-              "flightNumber": "661",
-              "origin": "SFO",
-              "destination": "LAX",
-              "departure": "2026-12-03T21:45:00",
-              "arrival": "2026-12-03T23:12:00",
-              "duration": 87,
-              "aircraft": "Boeing 737-900 (winglets)"
-            }
-          ]
-        },
-        {
-          "departure": "2026-12-10T13:50:00",
-          "arrival": "2026-12-10T15:16:00",
-          "duration": 86,
+          "departure": "2027-01-06T07:00:00",
+          "arrival": "2027-01-06T10:25:00",
+          "duration": 385,
           "stops": 0,
           "segments": [
             {
-              "airline": "AS",
-              "flightNumber": "465",
-              "origin": "LAX",
-              "destination": "SFO",
-              "departure": "2026-12-10T13:50:00",
-              "arrival": "2026-12-10T15:16:00",
-              "duration": 86,
-              "aircraft": "Boeing 737 MAX 9"
+              "airline": "B6",
+              "flightNumber": "523",
+              "origin": "JFK",
+              "destination": "LAX",
+              "departure": "2027-01-06T07:00:00",
+              "arrival": "2027-01-06T10:25:00",
+              "duration": 385,
+              "aircraft": "Airbus A318/A319/A320/A321"
             }
           ]
         },
         {
-          "departure": "2026-12-17T09:10:00",
-          "arrival": "2026-12-17T22:29:00",
-          "duration": 619,
-          "stops": 1,
+          "departure": "2027-01-09T10:27:00",
+          "arrival": "2027-01-09T12:04:00",
+          "duration": 97,
+          "stops": 0,
           "segments": [
             {
-              "airline": "AS",
-              "flightNumber": "3178",
-              "origin": "SFO",
-              "destination": "PSP",
-              "departure": "2026-12-17T09:10:00",
-              "arrival": "2026-12-17T10:51:00",
-              "duration": 101,
-              "aircraft": "Embraer 175"
-            },
-            {
-              "airline": "AS",
-              "flightNumber": "242",
-              "origin": "PSP",
-              "destination": "JFK",
-              "departure": "2026-12-17T14:14:00",
-              "arrival": "2026-12-17T22:29:00",
-              "duration": 315,
-              "aircraft": "Boeing 737-800 (winglets)"
+              "airline": "F9",
+              "flightNumber": "2857",
+              "origin": "LAX",
+              "destination": "SFO",
+              "departure": "2027-01-09T10:27:00",
+              "arrival": "2027-01-09T12:04:00",
+              "duration": 97,
+              "aircraft": "Airbus A321-100/200"
             }
           ]
         }
       ],
       "bookingOptions": [
         {
-          "providerCode": "AS",
-          "price": 463,
+          "providerCode": "splitbookingow",
+          "price": 223,
           "currency": "USD",
-          "formattedPrice": "$463",
-          "totalPrice": 463,
-          "formattedTotalPrice": "$463",
-          "isDirect": true,
-          "isFreeCancellation": true
-        },
-        {
-          "providerCode": "AS",
-          "price": 628,
-          "currency": "USD",
-          "formattedPrice": "$628",
-          "totalPrice": 628,
-          "formattedTotalPrice": "$628",
-          "isDirect": true,
-          "isFreeCancellation": true
+          "formattedPrice": "$223",
+          "totalPrice": 223,
+          "formattedTotalPrice": "$223",
+          "isDirect": false,
+          "isFreeCancellation": false
         }
       ],
-      "totalProviders": 1,
-      "isBest": false,
-      "isCheapest": true
+      "totalProviders": 0,
+      "isBest": true,
+      "isCheapest": false
     },
     {
-      "id": "07b8838a3b0cabc4c7e90a358f0d4238",
+      "id": "7a381034a6db55cf8838252904592b0f",
       "legs": [
         {
-          "departure": "2026-12-03T17:29:00",
-          "arrival": "2026-12-03T23:12:00",
-          "duration": 523,
-          "stops": 1,
-          "segments": [
-            {
-              "airline": "AS",
-              "flightNumber": "41",
-              "origin": "JFK",
-              "destination": "SFO",
-              "departure": "2026-12-03T17:29:00",
-              "arrival": "2026-12-03T21:05:00",
-              "duration": 396,
-              "aircraft": "Boeing 737 MAX 9"
-            },
-            {
-              "airline": "AS",
-              "flightNumber": "661",
-              "origin": "SFO",
-              "destination": "LAX",
-              "departure": "2026-12-03T21:45:00",
-              "arrival": "2026-12-03T23:12:00",
-              "duration": 87,
-              "aircraft": "Boeing 737-900 (winglets)"
-            }
-          ]
-        },
-        {
-          "departure": "2026-12-10T15:44:00",
-          "arrival": "2026-12-10T17:10:00",
-          "duration": 86,
+          "departure": "2027-01-06T08:05:00",
+          "arrival": "2027-01-06T11:30:00",
+          "duration": 385,
           "stops": 0,
           "segments": [
             {
-              "airline": "AS",
-              "flightNumber": "91",
-              "origin": "LAX",
-              "destination": "SFO",
-              "departure": "2026-12-10T15:44:00",
-              "arrival": "2026-12-10T17:10:00",
-              "duration": 86,
-              "aircraft": "Boeing 737-900 (winglets)"
+              "airline": "AA",
+              "flightNumber": "33",
+              "origin": "JFK",
+              "destination": "LAX",
+              "departure": "2027-01-06T08:05:00",
+              "arrival": "2027-01-06T11:30:00",
+              "duration": 385,
+              "aircraft": "Airbus A321neo"
             }
           ]
         },
         {
-          "departure": "2026-12-17T09:10:00",
-          "arrival": "2026-12-17T22:29:00",
-          "duration": 619,
-          "stops": 1,
+          "departure": "2027-01-09T19:55:00",
+          "arrival": "2027-01-09T21:27:00",
+          "duration": 92,
+          "stops": 0,
           "segments": [
             {
-              "airline": "AS",
-              "flightNumber": "3178",
-              "origin": "SFO",
-              "destination": "PSP",
-              "departure": "2026-12-17T09:10:00",
-              "arrival": "2026-12-17T10:51:00",
-              "duration": 101,
-              "aircraft": "Embraer 175"
-            },
-            {
-              "airline": "AS",
-              "flightNumber": "242",
-              "origin": "PSP",
-              "destination": "JFK",
-              "departure": "2026-12-17T14:14:00",
-              "arrival": "2026-12-17T22:29:00",
-              "duration": 315,
-              "aircraft": "Boeing 737-800 (winglets)"
+              "airline": "AA",
+              "flightNumber": "1758",
+              "origin": "LAX",
+              "destination": "SFO",
+              "departure": "2027-01-09T19:55:00",
+              "arrival": "2027-01-09T21:27:00",
+              "duration": 92,
+              "aircraft": "Airbus A321neo"
             }
           ]
         }
       ],
       "bookingOptions": [
         {
-          "providerCode": "AS",
-          "price": 463,
+          "providerCode": "AA",
+          "price": 257,
           "currency": "USD",
-          "formattedPrice": "$463",
-          "totalPrice": 463,
-          "formattedTotalPrice": "$463",
+          "formattedPrice": "$257",
+          "totalPrice": 257,
+          "formattedTotalPrice": "$257",
           "isDirect": true,
           "isFreeCancellation": true
         },
         {
-          "providerCode": "AS",
-          "price": 628,
+          "providerCode": "AA",
+          "price": 357,
           "currency": "USD",
-          "formattedPrice": "$628",
-          "totalPrice": 628,
-          "formattedTotalPrice": "$628",
+          "formattedPrice": "$357",
+          "totalPrice": 357,
+          "formattedTotalPrice": "$357",
+          "isDirect": true,
+          "isFreeCancellation": true
+        },
+        {
+          "providerCode": "AA",
+          "price": 483,
+          "currency": "USD",
+          "formattedPrice": "$483",
+          "totalPrice": 483,
+          "formattedTotalPrice": "$483",
           "isDirect": true,
           "isFreeCancellation": true
         }
@@ -1260,101 +1312,73 @@ Response:
       "isCheapest": false
     },
     {
-      "id": "fdd9cbb6d1ebf89d459ab7b636c5404f",
+      "id": "4bc73d89896e5d62238e2ee0b8ffb825",
       "legs": [
         {
-          "departure": "2026-12-03T17:29:00",
-          "arrival": "2026-12-03T23:12:00",
-          "duration": 523,
-          "stops": 1,
-          "segments": [
-            {
-              "airline": "AS",
-              "flightNumber": "41",
-              "origin": "JFK",
-              "destination": "SFO",
-              "departure": "2026-12-03T17:29:00",
-              "arrival": "2026-12-03T21:05:00",
-              "duration": 396,
-              "aircraft": "Boeing 737 MAX 9"
-            },
-            {
-              "airline": "AS",
-              "flightNumber": "661",
-              "origin": "SFO",
-              "destination": "LAX",
-              "departure": "2026-12-03T21:45:00",
-              "arrival": "2026-12-03T23:12:00",
-              "duration": 87,
-              "aircraft": "Boeing 737-900 (winglets)"
-            }
-          ]
-        },
-        {
-          "departure": "2026-12-10T12:43:00",
-          "arrival": "2026-12-10T14:09:00",
-          "duration": 86,
+          "departure": "2027-01-06T07:00:00",
+          "arrival": "2027-01-06T10:29:00",
+          "duration": 389,
           "stops": 0,
           "segments": [
             {
-              "airline": "AS",
-              "flightNumber": "640",
-              "origin": "LAX",
-              "destination": "SFO",
-              "departure": "2026-12-10T12:43:00",
-              "arrival": "2026-12-10T14:09:00",
-              "duration": 86,
-              "aircraft": "Boeing 737-900 (winglets)"
+              "airline": "AA",
+              "flightNumber": "171",
+              "origin": "JFK",
+              "destination": "LAX",
+              "departure": "2027-01-06T07:00:00",
+              "arrival": "2027-01-06T10:29:00",
+              "duration": 389,
+              "aircraft": "Airbus A321neo"
             }
           ]
         },
         {
-          "departure": "2026-12-17T09:10:00",
-          "arrival": "2026-12-17T22:29:00",
-          "duration": 619,
-          "stops": 1,
+          "departure": "2027-01-09T19:55:00",
+          "arrival": "2027-01-09T21:27:00",
+          "duration": 92,
+          "stops": 0,
           "segments": [
             {
-              "airline": "AS",
-              "flightNumber": "3178",
-              "origin": "SFO",
-              "destination": "PSP",
-              "departure": "2026-12-17T09:10:00",
-              "arrival": "2026-12-17T10:51:00",
-              "duration": 101,
-              "aircraft": "Embraer 175"
-            },
-            {
-              "airline": "AS",
-              "flightNumber": "242",
-              "origin": "PSP",
-              "destination": "JFK",
-              "departure": "2026-12-17T14:14:00",
-              "arrival": "2026-12-17T22:29:00",
-              "duration": 315,
-              "aircraft": "Boeing 737-800 (winglets)"
+              "airline": "AA",
+              "flightNumber": "1758",
+              "origin": "LAX",
+              "destination": "SFO",
+              "departure": "2027-01-09T19:55:00",
+              "arrival": "2027-01-09T21:27:00",
+              "duration": 92,
+              "aircraft": "Airbus A321neo"
             }
           ]
         }
       ],
       "bookingOptions": [
         {
-          "providerCode": "AS",
-          "price": 463,
+          "providerCode": "AA",
+          "price": 257,
           "currency": "USD",
-          "formattedPrice": "$463",
-          "totalPrice": 463,
-          "formattedTotalPrice": "$463",
+          "formattedPrice": "$257",
+          "totalPrice": 257,
+          "formattedTotalPrice": "$257",
           "isDirect": true,
           "isFreeCancellation": true
         },
         {
-          "providerCode": "AS",
-          "price": 628,
+          "providerCode": "AA",
+          "price": 357,
           "currency": "USD",
-          "formattedPrice": "$628",
-          "totalPrice": 628,
-          "formattedTotalPrice": "$628",
+          "formattedPrice": "$357",
+          "totalPrice": 357,
+          "formattedTotalPrice": "$357",
+          "isDirect": true,
+          "isFreeCancellation": true
+        },
+        {
+          "providerCode": "AA",
+          "price": 483,
+          "currency": "USD",
+          "formattedPrice": "$483",
+          "totalPrice": 483,
+          "formattedTotalPrice": "$483",
           "isDirect": true,
           "isFreeCancellation": true
         }
@@ -1367,93 +1391,111 @@ Response:
   "page": 1,
   "hasMore": true,
   "expiresIn": 3598,
-  "totalResults": 829,
-  "nextToken": "eyJwIjoyLCJzIjoiZjVmZDc1YzM4NTM5NDhkZGE2ZjAyZjE3MDQ3ZjNmM2EiLCJ2IjoxfQ",
+  "totalResults": 737,
+  "nextToken": "eyJwIjoyLCJzIjoiY2M0MjkwYWQ1ZGY4NDJiMjg5NDE5YTdiOTcyOGQ4YmQiLCJ2IjoxfQ",
   "availableFilters": {
     "price": {
-      "min": 402,
-      "max": 4481,
-      "average": 1202,
+      "min": 218,
+      "max": 5327,
+      "average": 889,
       "currency": "USD"
     },
     "stops": [
       {
         "value": 0,
         "label": "Nonstop",
-        "minPrice": 587,
-        "count": 829
+        "minPrice": 223,
+        "count": 634
       },
       {
         "value": 1,
         "label": "1 stop",
-        "minPrice": null,
-        "count": 445
+        "minPrice": 308,
+        "count": 434
       },
       {
         "value": 2,
         "label": "2+ stops",
         "minPrice": null,
-        "count": 0
+        "count": 86
       }
     ],
     "cabins": [
       {
         "value": "economy",
         "label": "Economy",
-        "minPrice": 463,
-        "count": 582
+        "minPrice": 223,
+        "count": 702
       },
       {
         "value": "premiumEconomy",
         "label": "Premium Economy",
         "minPrice": null,
-        "count": 29
+        "count": 1
       },
       {
         "value": "business",
         "label": "Business",
-        "minPrice": 2046,
-        "count": 63
+        "minPrice": 1162,
+        "count": 81
       }
     ],
     "airlines": [
       {
         "value": "AS",
         "label": "Alaska Airlines",
-        "minPrice": 463,
-        "count": 91
+        "minPrice": 278,
+        "count": 237
       },
       {
         "value": "AA",
         "label": "American Airlines",
-        "minPrice": 466,
+        "minPrice": 257,
         "count": 200
       },
       {
         "value": "DL",
         "label": "Delta",
-        "minPrice": 596,
-        "count": 538
+        "minPrice": 282,
+        "count": 276
       }
     ],
     "alliances": [
       {
         "value": "oneworld",
         "label": "oneworld",
-        "minPrice": 463,
-        "count": 291
+        "minPrice": 257,
+        "count": 382
       },
       {
         "value": "skyteam",
         "label": "SkyTeam",
-        "minPrice": 596,
-        "count": 487
+        "minPrice": 282,
+        "count": 197
+      },
+      {
+        "value": "starAlliance",
+        "label": "Star Alliance",
+        "minPrice": null,
+        "count": 1
       }
     ]
   },
   "providers": {
-    "AS": {
-      "name": "Alaska Airlines"
+    "AA": {
+      "name": "American Airlines"
+    },
+    "splitbookingow": {
+      "name": "split bookings"
+    },
+    "F9": {
+      "name": "Frontier"
+    },
+    "DL": {
+      "name": "Delta"
+    },
+    "ORBITZAIR": {
+      "name": "Orbitz"
     }
   }
 }

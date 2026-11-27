@@ -82,134 +82,143 @@ A car is one vehicle you can hire for the dates you searched. `bookingOptions` i
 
 ```json
 {
-  "id": "2b0173a66e41e77c3658adb6028886f7",
+  "id": "1fb8a97afdc526375c50b3440b0085f2",
   "car": {
-    "name": "Nissan Versa",
-    "class": "Compact",
-    "classGroups": [
-      "small"
-    ],
-    "image": "https://content.r9cdn.net/rimg/car-images/generic/34_sedan_gray.png?…",
-    "passengers": 5,
-    "bags": 3,
-    "doors": 4,
+    "name": "Class Special Car",
+    "class": "Supplier choice",
+    "classGroups": [],
+    "image": "https://content.r9cdn.net/rimg/car-images/generic/14_special.png?…",
+    "passengers": 4,
+    "bags": 1,
+    "doors": 0,
     "transmission": "automatic",
     "airConditioning": true,
-    "fuelType": "Gas",
-    "sipCode": "CCAR"
+    "fuelType": null,
+    "sipCode": "XXAR"
   },
   "agency": {
-    "code": "europcar",
-    "name": "Europcar"
+    "code": "hertz",
+    "name": "Hertz"
   },
   "pickup": {
-    "locationId": "20015907",
-    "type": "IN_TERMINAL",
-    "isAirport": true,
-    "airportCode": "AUS",
-    "address": "Please Go To Fox Counter",
+    "locationId": "45257",
+    "type": "NON_AIRPORT",
+    "isAirport": false,
+    "airportCode": null,
+    "address": "5717 S I35",
     "city": "Austin",
     "country": "US",
-    "distance": "7.4 mi from city center",
-    "lat": 30.19453,
-    "lng": -97.66987,
+    "distance": "5.8 mi from city center",
+    "lat": 30.197302,
+    "lng": -97.76337,
     "rating": {
-      "overall": 6,
-      "label": "good",
-      "count": 6,
-      "breakdowns": null
+      "overall": 4.8,
+      "label": "okay",
+      "count": 7,
+      "breakdowns": [
+        {
+          "type": "comfort",
+          "label": "Comfort",
+          "score": 4.8,
+          "rating": "okay"
+        },
+        {
+          "type": "clean",
+          "label": "Cleanliness",
+          "score": 5.1,
+          "rating": "okay"
+        },
+        {
+          "type": "pickupDropoff",
+          "label": "Pick-up/Drop-off",
+          "score": 4.5,
+          "rating": "okay"
+        }
+      ]
     },
-    "operatingHours": null
+    "operatingHours": [
+      {
+        "days": "Monday - Saturday",
+        "open": 900,
+        "close": 1200
+      }
+    ]
   },
   "price": {
-    "amount": 189,
+    "amount": 150,
     "currency": "USD",
-    "formatted": "$189"
+    "formatted": "$150"
   },
   "bestOption": {
-    "provider": "IEUROPCAR",
+    "provider": "IHERTZ",
     "price": {
-      "amount": 189,
+      "amount": 150,
       "currency": "USD",
-      "formatted": "$189"
+      "formatted": "$150"
     },
     "perDay": {
-      "amount": 27,
+      "amount": 22,
       "currency": "USD",
-      "formatted": "$27"
+      "formatted": "$22"
     },
-    "paymentType": "PREPAY",
+    "paymentType": "PAY_AT_PICKUP",
     "freeCancellation": true,
     "mileage": "Unlimited miles",
     "fuelPolicy": "full-to-full"
   },
   "bookingOptions": [
     {
-      "provider": "IEUROPCAR",
-      "providerName": "Europcar",
+      "provider": "IHERTZ",
+      "providerName": "Hertz",
       "price": {
-        "amount": 189,
+        "amount": 150,
         "currency": "USD",
-        "formatted": "$189"
+        "formatted": "$150"
       },
       "perDay": {
-        "amount": 27,
+        "amount": 22,
         "currency": "USD",
-        "formatted": "$27"
-      },
-      "paymentType": "PREPAY",
-      "freeCancellation": true
-    },
-    {
-      "provider": "IEXPEDIACARAPI",
-      "providerName": "Expedia",
-      "price": {
-        "amount": 256,
-        "currency": "USD",
-        "formatted": "$256"
-      },
-      "perDay": {
-        "amount": 37,
-        "currency": "USD",
-        "formatted": "$37"
-      },
-      "paymentType": "PREPAY",
-      "freeCancellation": true
-    },
-    {
-      "provider": "IEXPEDIACARAPI",
-      "providerName": "Expedia",
-      "price": {
-        "amount": 265,
-        "currency": "USD",
-        "formatted": "$265"
-      },
-      "perDay": {
-        "amount": 38,
-        "currency": "USD",
-        "formatted": "$38"
+        "formatted": "$22"
       },
       "paymentType": "PAY_AT_PICKUP",
       "freeCancellation": true
-    }
-  ],
-  "optionCount": 5,
-  "badges": [
+    },
     {
-      "type": "greatDeal",
-      "label": "38% cheaper",
-      "description": "This offer is 38% cheaper than the average small size car offer ($305)"
+      "provider": "IEXPEDIACARAPI",
+      "providerName": "Expedia",
+      "price": {
+        "amount": 181,
+        "currency": "USD",
+        "formatted": "$181"
+      },
+      "perDay": {
+        "amount": 26,
+        "currency": "USD",
+        "formatted": "$26"
+      },
+      "paymentType": "PREPAY",
+      "freeCancellation": false
+    },
+    {
+      "provider": "IPRICELINECAR",
+      "providerName": "Priceline",
+      "price": {
+        "amount": 181,
+        "currency": "USD",
+        "formatted": "$181"
+      },
+      "perDay": {
+        "amount": 26,
+        "currency": "USD",
+        "formatted": "$26"
+      },
+      "paymentType": "PREPAY",
+      "freeCancellation": true
     }
   ],
-  "discount": {
-    "percent": 38,
-    "classType": "small",
-    "classAvgPrice": {
-      "amount": 304.98,
-      "currency": "USD",
-      "formatted": "$305"
-    }
-  },
+  "optionCount": 8,
+  "badges": null,
+  "discount": null,
   "viewRank": 2
 }
 ```

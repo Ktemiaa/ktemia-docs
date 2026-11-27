@@ -36,14 +36,14 @@ Results include a short form of this object - price, provider, flags. Details li
 
 ```json
 {
-  "providerCode": "B6",
-  "providerUrl": "https://www.jetblue.com/booking/trip-summary?…",
-  "providerDomain": "www.jetblue.com",
-  "price": 159,
+  "providerCode": "CHEAPFLIGHTSFARES",
+  "providerUrl": "https://api.ktemia.com/flights/book?…",
+  "providerDomain": null,
+  "price": 174,
   "currency": "USD",
-  "formattedPrice": "$159",
-  "totalPrice": 159,
-  "formattedTotalPrice": "$159",
+  "formattedPrice": "$174",
+  "totalPrice": 174,
+  "formattedTotalPrice": "$174",
   "bagFees": {
     "carryOn": {
       "status": "included",
@@ -53,11 +53,11 @@ Results include a short form of this object - price, provider, flags. Details li
     "checked": {
       "firstBag": {
         "status": "fee",
-        "price": 49
+        "price": 67
       },
       "secondBag": {
         "status": "fee",
-        "price": 69
+        "price": 149
       }
     },
     "disclosures": [
@@ -94,17 +94,12 @@ Results include a short form of this object - price, provider, flags. Details li
         },
         {
           "type": "wifi",
-          "label": "Streaming capable Wi-Fi"
-        },
-        {
-          "type": "entertainment",
-          "label": "Seatback on-demand & live TV"
+          "label": "Wi-Fi available"
         }
       ]
     }
   ],
   "badges": [
-    "direct",
     "freeCancellation"
   ]
 }

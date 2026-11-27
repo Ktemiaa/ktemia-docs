@@ -120,8 +120,8 @@ Request:
 
 ```json
 {
-  "token": "eyJwIjoxLCJzIjoiMzY5Yjc0Yzc0NDI1NGYxYThjMWIyNGQ3NjgxMmZjMWUiLCJ2IjoxfQ",
-  "resultId": "cd9d6ba5326148f167cee70439f61ea9"
+  "token": "eyJwIjoxLCJzIjoiNGY1MDc3OTAyYmEzNGU3M2IyMDMxODk5ZmQ0ODM3MTMiLCJ2IjoxfQ",
+  "resultId": "eee27a49752804a38165c1c23cd9cf89"
 }
 ```
 
@@ -129,76 +129,95 @@ Response:
 
 ```json
 {
-  "resultId": "cd9d6ba5326148f167cee70439f61ea9",
+  "resultId": "eee27a49752804a38165c1c23cd9cf89",
   "car": {
-    "name": "Ford EcoSport",
-    "class": "Intermediate SUV",
+    "name": "Ford Focus",
+    "class": "Compact",
     "classGroups": [
-      "suv"
+      "small"
     ],
-    "image": "https://content.r9cdn.net/rimg/car-images/generic/05_suv-small_black.png?…"
+    "image": "https://content.r9cdn.net/rimg/car-images/generic/40_hatchback_white.png?…"
   },
   "agency": {
-    "code": "fox",
-    "name": "Fox"
+    "code": "hertz",
+    "name": "Hertz"
   },
   "pickup": {
-    "locationId": "56753",
-    "type": "IN_TERMINAL",
-    "isAirport": true,
-    "airportCode": "AUS",
-    "address": "3819 Presidential Boulevard",
+    "locationId": "40624",
+    "type": "NON_AIRPORT",
+    "isAirport": false,
+    "airportCode": null,
+    "address": "709 East 10th Street",
     "city": "Austin",
     "country": "US",
-    "distance": "7.1 mi from city center",
-    "lat": 30.19453,
-    "lng": -97.66987,
+    "distance": "1.0 mi from city center",
+    "lat": 30.269367,
+    "lng": -97.734024,
     "rating": {
-      "overall": 6.4,
-      "label": "good",
-      "count": 96,
-      "breakdowns": null
+      "overall": 3.4,
+      "label": "mediocre",
+      "count": 19,
+      "breakdowns": [
+        {
+          "type": "comfort",
+          "label": "Comfort",
+          "score": 4.3,
+          "rating": "okay"
+        },
+        {
+          "type": "clean",
+          "label": "Cleanliness",
+          "score": 4.1,
+          "rating": "okay"
+        },
+        {
+          "type": "pickupDropoff",
+          "label": "Pick-up/Drop-off",
+          "score": 3.7,
+          "rating": "mediocre"
+        }
+      ]
     },
     "operatingHours": [
       {
-        "days": "Monday - Sunday",
-        "open": 700,
-        "close": 2359
+        "days": "Monday - Saturday",
+        "open": 900,
+        "close": 1200
       }
     ]
   },
   "bookingOptions": [
     {
       "provider": {
-        "code": "IWISECARS",
-        "name": "Wisecars",
-        "site": "wisecars.com"
+        "code": "IHERTZ",
+        "name": "Hertz",
+        "site": "hertz.com"
       },
       "price": {
-        "amount": 253,
+        "amount": 156,
         "currency": "USD",
-        "formatted": "$253"
+        "formatted": "$156"
       },
       "perDay": {
-        "amount": 37,
+        "amount": 23,
         "currency": "USD",
-        "formatted": "$37"
+        "formatted": "$23"
       },
       "totalPrice": {
-        "amount": 253,
+        "amount": 156,
         "currency": "USD",
-        "formatted": "$253"
+        "formatted": "$156"
       },
-      "paymentType": "PREPAY",
-      "requiresCreditCard": false,
+      "paymentType": "PAY_AT_PICKUP",
+      "requiresCreditCard": true,
       "cancellation": {
         "policyType": "FREE_POSSIBLE",
         "free": true,
         "limitHours": null,
         "fee": null,
         "summary": [
-          "Cancel for free up to 48 hours before pick-up.",
-          "If you cancel within 48 hours of pick-up, a fee applies."
+          "Cancel for free at any time before pick-up.",
+          "If you don't show up, a fee of $23 applies."
         ]
       },
       "mileage": {
@@ -214,7 +233,7 @@ Response:
       "insurance": null,
       "extras": {
         "contactless": false,
-        "enhancedCleaning": false,
+        "enhancedCleaning": true,
         "freeAdditionalDriver": false,
         "hiddenCharges": false
       },
@@ -223,65 +242,78 @@ Response:
           "type": "securityDeposit",
           "status": "amountKnown",
           "amount": {
-            "amount": 150,
+            "amount": 200,
             "currency": "USD",
-            "formatted": "$150"
+            "formatted": "$200"
           },
           "included": false
         }
       ],
       "badges": [
         {
+          "type": "greatDeal",
+          "label": "Great Deal"
+        },
+        {
+          "type": "enhancedCleaning",
+          "label": "Enhanced Cleaning"
+        },
+        {
           "type": "freeCancellation",
           "label": "Free Cancellation"
         }
       ],
-      "displayBadges": null,
+      "displayBadges": [
+        {
+          "type": "greatDeal",
+          "label": "31% cheaper",
+          "description": "This offer is 31% cheaper than the average small size car offer ($235)"
+        }
+      ],
       "vehicle": {
-        "name": "Ford EcoSport",
-        "class": "Intermediate SUV",
-        "doors": 5,
-        "bags": 3,
+        "name": "Ford Focus",
+        "class": "Compact",
+        "doors": 24,
+        "bags": 2,
         "passengers": 5,
         "transmission": "automatic",
         "airConditioning": true,
-        "fuelType": "Gas",
-        "sipCode": "IFAR"
+        "fuelType": null,
+        "sipCode": "CCAR"
       },
-      "providerUrl": "https://www.wisecars.com/en-us/results/?…",
-      "providerDomain": "www.wisecars.com"
+      "providerUrl": "https://api.ktemia.com/cars/book?…",
+      "providerDomain": "www.hertz.com"
     },
     {
       "provider": {
-        "code": "IAUTOEUROPE",
-        "name": "Auto Europe",
-        "site": "autoeurope.com"
+        "code": "IEXPEDIACARAPI",
+        "name": "Expedia",
+        "site": "expedia.com"
       },
       "price": {
-        "amount": 274,
+        "amount": 189,
         "currency": "USD",
-        "formatted": "$274"
+        "formatted": "$189"
       },
       "perDay": {
-        "amount": 40,
+        "amount": 27,
         "currency": "USD",
-        "formatted": "$40"
+        "formatted": "$27"
       },
       "totalPrice": {
-        "amount": 274,
+        "amount": 189,
         "currency": "USD",
-        "formatted": "$274"
+        "formatted": "$189"
       },
       "paymentType": "PREPAY",
-      "requiresCreditCard": false,
+      "requiresCreditCard": true,
       "cancellation": {
-        "policyType": "FREE_POSSIBLE",
-        "free": true,
+        "policyType": "UNKNOWN",
+        "free": false,
         "limitHours": null,
         "fee": null,
         "summary": [
-          "Cancel for free up to 48 hours before pick-up.",
-          "If you cancel within 48 hours of pick-up, a fee applies."
+          "Please check the provider terms for full details."
         ]
       },
       "mileage": {
@@ -297,74 +329,69 @@ Response:
       "insurance": null,
       "extras": {
         "contactless": false,
-        "enhancedCleaning": false,
+        "enhancedCleaning": true,
         "freeAdditionalDriver": false,
         "hiddenCharges": false
       },
       "knownFees": [
         {
           "type": "securityDeposit",
-          "status": "amountKnown",
-          "amount": {
-            "amount": 150,
-            "currency": "USD",
-            "formatted": "$150"
-          },
+          "status": "notIncluded",
+          "amount": null,
           "included": false
         }
       ],
       "badges": [
         {
-          "type": "freeCancellation",
-          "label": "Free Cancellation"
+          "type": "enhancedCleaning",
+          "label": "Enhanced Cleaning"
         }
       ],
       "displayBadges": null,
       "vehicle": {
-        "name": "Ford EcoSport",
-        "class": "Intermediate SUV",
-        "doors": 5,
-        "bags": 3,
+        "name": "Ford Focus",
+        "class": "Compact",
+        "doors": 2,
+        "bags": 1,
         "passengers": 5,
         "transmission": "automatic",
         "airConditioning": true,
-        "fuelType": "Gas",
-        "sipCode": "IFAR"
+        "fuelType": null,
+        "sipCode": "CCAR"
       },
-      "providerUrl": "https://book.autoeurope.com/en-us/options?…",
-      "providerDomain": "book.autoeurope.com"
+      "providerUrl": "https://api.ktemia.com/cars/book?…",
+      "providerDomain": "www.expedia.com"
     },
     {
       "provider": {
-        "code": "ICARRENTAL8",
-        "name": "Car Rental 8",
-        "site": "carrental8.com"
+        "code": "IPRICELINECAR",
+        "name": "Priceline",
+        "site": "priceline.com"
       },
       "price": {
-        "amount": 274,
+        "amount": 189,
         "currency": "USD",
-        "formatted": "$274"
+        "formatted": "$189"
       },
       "perDay": {
-        "amount": 40,
+        "amount": 27,
         "currency": "USD",
-        "formatted": "$40"
+        "formatted": "$27"
       },
       "totalPrice": {
-        "amount": 274,
+        "amount": 189,
         "currency": "USD",
-        "formatted": "$274"
+        "formatted": "$189"
       },
       "paymentType": "PREPAY",
-      "requiresCreditCard": false,
+      "requiresCreditCard": true,
       "cancellation": {
         "policyType": "FREE_POSSIBLE",
         "free": true,
         "limitHours": null,
         "fee": null,
         "summary": [
-          "Cancel for free up to 48 hours before pick-up.",
-          "If you cancel within 48 hours of pick-up, a fee applies."
+          "Cancel for free within 24 hours of booking."
         ]
       },
       "mileage": {
@@ -380,42 +407,46 @@ Response:
       "insurance": null,
       "extras": {
         "contactless": false,
-        "enhancedCleaning": false,
+        "enhancedCleaning": true,
         "freeAdditionalDriver": false,
         "hiddenCharges": false
       },
       "knownFees": [
         {
           "type": "securityDeposit",
-          "status": "amountKnown",
-          "amount": {
-            "amount": 150,
-            "currency": "USD",
-            "formatted": "$150"
-          },
+          "status": "notIncluded",
+          "amount": null,
           "included": false
         }
       ],
       "badges": [
         {
+          "type": "enhancedCleaning",
+          "label": "Enhanced Cleaning"
+        },
+        {
           "type": "freeCancellation",
           "label": "Free Cancellation"
+        },
+        {
+          "type": "earlyCheckin",
+          "label": "Early check-in"
         }
       ],
       "displayBadges": null,
       "vehicle": {
-        "name": "Ford EcoSport",
-        "class": "Intermediate SUV",
-        "doors": 5,
-        "bags": 3,
+        "name": "Ford Focus",
+        "class": "Compact",
+        "doors": 4,
+        "bags": 2,
         "passengers": 5,
         "transmission": "automatic",
         "airConditioning": true,
-        "fuelType": "Gas",
-        "sipCode": "IFAR"
+        "fuelType": null,
+        "sipCode": "CCAR"
       },
-      "providerUrl": "https://www.carrental8.com/en-us/bookings/create?…",
-      "providerDomain": "www.carrental8.com"
+      "providerUrl": "https://api.ktemia.com/cars/book?…",
+      "providerDomain": "www.priceline.com"
     }
   ]
 }

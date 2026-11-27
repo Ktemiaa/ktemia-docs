@@ -151,8 +151,8 @@ Request:
 {
   "pickupLocation": "22863",
   "dropoffLocation": null,
-  "pickupDate": "2026-12-05",
-  "dropoffDate": "2026-12-12",
+  "pickupDate": "2027-01-06",
+  "dropoffDate": "2027-01-13",
   "pickupTime": "12:00",
   "dropoffTime": "12:00",
   "driverAge": null,
@@ -170,7 +170,7 @@ Response:
 
 ```json
 {
-  "searchToken": "eyJwIjoxLCJzIjoiMzY5Yjc0Yzc0NDI1NGYxYThjMWIyNGQ3NjgxMmZjMWUiLCJ2IjoxfQ",
+  "searchToken": "eyJwIjoxLCJzIjoiNGY1MDc3OTAyYmEzNGU3M2IyMDMxODk5ZmQ0ODM3MTMiLCJ2IjoxfQ",
   "expiresIn": 3600
 }
 ```

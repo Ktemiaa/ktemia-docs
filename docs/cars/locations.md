@@ -137,7 +137,7 @@ Response:
       "timezone": "America/Chicago"
     },
     {
-      "locationId": "22863",
+      "locationId": "AUS",
       "name": "Austin Bergstrom, Austin, Texas, United States, (AUS)",
       "city": "Austin",
       "country": "United States",
