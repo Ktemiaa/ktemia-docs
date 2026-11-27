@@ -3,7 +3,7 @@
   "url": "https://context7.com/ktemiaa/ktemia-docs",
   "public_key": "pk_lfGGSSNKfYdusWIhKPYhk",
   "projectTitle": "Ktemia API",
-  "description": "Travel search API for flights, hotels, and car rentals. Each result lists every seller with a price and booking URL. Search returns a token; results and details read it.",
+  "description": "Travel search API for flights, hotels, and car rentals. Each result lists every seller with a price and booking link. Search returns a token; results and details read it.",
   "folders": [
     "docs",
     "examples"

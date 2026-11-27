@@ -284,6 +284,6 @@ Install in Claude Code:
 /plugin install ktemia@ktemia
 ```
 
-Set `KTEMIA_API_KEY` in the environment. The flight skill looks up airport codes, asks when a name matches several cities, and returns each seller’s booking URL. It does not book tickets. Do not guess origin, destination, or dates.
+Set `KTEMIA_API_KEY` in the environment. The flight skill looks up airport codes, asks when a name matches several cities, and returns each seller’s booking link. It does not book tickets. Do not guess origin, destination, or dates.
 
 Docs: https://www.ktemia.com/docs/api/flights/search/

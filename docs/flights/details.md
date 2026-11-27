@@ -14,7 +14,7 @@ Expand one itinerary into every fare, each with a booking link.
 
 Query parameters are `token` and `resultId`. You do not send the route, dates, cabin, or sort again. This call usually answers in 3–4 seconds and includes a booking link for each fare.
 
-## The booking URL
+## The booking link
 
 `bookingOptions[].providerUrl` is a Ktemia link that opens the seller’s own booking page for this fare. Send the traveller to it unchanged: it resolves the seller at the moment of the click and answers a `302` to their site, with the trip filled in.
 
@@ -466,7 +466,7 @@ Response:
 }
 ```
 
-_Trimmed: lists to 3 items, and query strings removed from URLs (shown as `?…`). Live responses return full booking URLs. The captured response is on [the canonical page](https://www.ktemia.com/docs/api/flights/details/)._
+_Trimmed: lists to 3 items, and query strings removed from URLs (shown as `?…`). A live `providerUrl` carries a signed token in that query string. The captured response is on [the canonical page](https://www.ktemia.com/docs/api/flights/details/)._
 
 ## Example: Round-trip itinerary
 
@@ -818,7 +818,7 @@ Response:
 }
 ```
 
-_Trimmed: lists to 3 items, and query strings removed from URLs (shown as `?…`). Live responses return full booking URLs. The captured response is on [the canonical page](https://www.ktemia.com/docs/api/flights/details/)._
+_Trimmed: lists to 3 items, and query strings removed from URLs (shown as `?…`). A live `providerUrl` carries a signed token in that query string. The captured response is on [the canonical page](https://www.ktemia.com/docs/api/flights/details/)._
 
 ## Example: Multi-city itinerary
 
@@ -1177,7 +1177,7 @@ Response:
 }
 ```
 
-_Trimmed: lists to 3 items, and query strings removed from URLs (shown as `?…`). Live responses return full booking URLs. The captured response is on [the canonical page](https://www.ktemia.com/docs/api/flights/details/)._
+_Trimmed: lists to 3 items, and query strings removed from URLs (shown as `?…`). A live `providerUrl` carries a signed token in that query string. The captured response is on [the canonical page](https://www.ktemia.com/docs/api/flights/details/)._
 
 ## Skill
 
@@ -1191,6 +1191,6 @@ Install in Claude Code:
 /plugin install ktemia@ktemia
 ```
 
-Set `KTEMIA_API_KEY` in the environment. The flight skill looks up airport codes, asks when a name matches several cities, and returns each seller’s booking URL. It does not book tickets. Do not guess origin, destination, or dates.
+Set `KTEMIA_API_KEY` in the environment. The flight skill looks up airport codes, asks when a name matches several cities, and returns each seller’s booking link. It does not book tickets. Do not guess origin, destination, or dates.
 
 Docs: https://www.ktemia.com/docs/api/flights/details/

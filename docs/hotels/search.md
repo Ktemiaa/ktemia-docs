@@ -42,7 +42,7 @@ Booking sites that came back in all 10 cities we tested in November 2026: Bookin
 
 Several of these sites issue no developer key of their own. A **Hotels.com API** is the common one: Hotels.com is an Expedia Group brand and appears on Expedia's Lodging Listings API as a point of sale, where one key is mapped to one point of sale and one brand. Here it is a value you send - `providers: ["Hotels.com"]` - on the same search that can also price Booking.com, Agoda.com, or Priceline.
 
-To compare two sites, send both, for example `["Booking.com", "Expedia"]`. `bestOption` on each hotel is then the cheaper of the two, and [Retrieve hotel details](https://www.ktemia.com/docs/api/hotels/details/) lists only those sites, each with its price and booking URL. `availableFilters.bookingSites` still lists every site in the search, so you can switch sites with a new search.
+To compare two sites, send both, for example `["Booking.com", "Expedia"]`. `bestOption` on each hotel is then the cheaper of the two, and [Retrieve hotel details](https://www.ktemia.com/docs/api/hotels/details/) lists only those sites, each with its price and booking link. `availableFilters.bookingSites` still lists every site in the search, so you can switch sites with a new search.
 
 ## Body parameters
 

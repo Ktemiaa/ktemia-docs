@@ -20,7 +20,7 @@ curl https://api.ktemia.com/flights/search \
 curl "https://api.ktemia.com/flights/results?token=SEARCH_TOKEN" -H "X-API-Key: $KTEMIA_API_KEY"
 ```
 
-Every vertical works the same way: a search returns a token, results pages through offers, details expands one offer into every seller's price and booking URL.
+Every vertical works the same way: a search returns a token, results pages through offers, details expands one offer into every seller's price and booking link.
 
 ## Contents
 

@@ -24,7 +24,7 @@ A flight is one way of making the trip you searched. `legs` follows the trip: on
     - `arrival` (string, optional): Local arrival time, same format.
     - `duration` (integer, optional): Block time in minutes.
     - `aircraft` (string, optional): Aircraft name when the carrier publishes one.
-- `bookingOptions` (array of objects, optional): Fares on this itinerary. Details expands each option with a booking URL, bags, and cabin amenities.
+- `bookingOptions` (array of objects, optional): Fares on this itinerary. Details expands each option with a booking link, bags, and cabin amenities.
   - `providerCode` (string, optional): IATA code of the selling airline or agency.
   - `price` (number, optional): Displayed fare in the country’s native currency, per person unless noted.
   - `currency` (string, optional): ISO 4217 code of that country’s native currency.
@@ -100,6 +100,6 @@ A flight is one way of making the trip you searched. `legs` follows the trip: on
 }
 ```
 
-_Trimmed: lists to 3 items, and query strings removed from URLs (shown as `?…`). Live responses return full booking URLs. The captured response is on [the canonical page](https://www.ktemia.com/docs/api/objects/flight/)._
+_Trimmed: lists to 3 items, and query strings removed from URLs (shown as `?…`). A live `providerUrl` carries a signed token in that query string. The captured response is on [the canonical page](https://www.ktemia.com/docs/api/objects/flight/)._
 
 Docs: https://www.ktemia.com/docs/api/objects/flight/

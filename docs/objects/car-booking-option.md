@@ -144,6 +144,6 @@ Results include a short form of this object - price, provider, payment type. Det
 }
 ```
 
-_Trimmed: lists to 3 items, and query strings removed from URLs (shown as `?…`). Live responses return full booking URLs. The captured response is on [the canonical page](https://www.ktemia.com/docs/api/objects/car-booking-option/)._
+_Trimmed: lists to 3 items, and query strings removed from URLs (shown as `?…`). A live `providerUrl` carries a signed token in that query string. The captured response is on [the canonical page](https://www.ktemia.com/docs/api/objects/car-booking-option/)._
 
 Docs: https://www.ktemia.com/docs/api/objects/car-booking-option/

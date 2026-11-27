@@ -14,7 +14,7 @@ Expand one car into every seller, each with a booking link.
 
 Query parameters are `token` and `resultId`. You do not send the location, dates, or sort again. This call usually answers in 2–5 seconds and includes a booking link for each seller that resolved.
 
-## The booking URL
+## The booking link
 
 `bookingOptions[].providerUrl` is a Ktemia link that opens the seller’s own booking page for this hire. Send the traveller to it unchanged: it resolves the seller at the moment of the click and answers a `302` to their site, with the hire filled in.
 
@@ -421,6 +421,6 @@ Response:
 }
 ```
 
-_Trimmed: lists to 3 items, and query strings removed from URLs (shown as `?…`). Live responses return full booking URLs. The captured response is on [the canonical page](https://www.ktemia.com/docs/api/cars/details/)._
+_Trimmed: lists to 3 items, and query strings removed from URLs (shown as `?…`). A live `providerUrl` carries a signed token in that query string. The captured response is on [the canonical page](https://www.ktemia.com/docs/api/cars/details/)._
 
 Docs: https://www.ktemia.com/docs/api/cars/details/

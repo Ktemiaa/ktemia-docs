@@ -46,7 +46,7 @@ Why one search lists several providers for the same flight: [flight aggregator A
       - `arrival` (string, optional): Local arrival time, same format.
       - `duration` (integer, optional): Block time in minutes.
       - `aircraft` (string, optional): Aircraft name when the carrier publishes one.
-  - `bookingOptions` (array of objects, optional): Fares on this itinerary. Details expands each option with a booking URL, bags, and cabin amenities.
+  - `bookingOptions` (array of objects, optional): Fares on this itinerary. Details expands each option with a booking link, bags, and cabin amenities.
     - `providerCode` (string, optional): IATA code of the selling airline or agency.
     - `price` (number, optional): Displayed fare in the country’s native currency, per person unless noted.
     - `currency` (string, optional): ISO 4217 code of that country’s native currency.
@@ -390,7 +390,7 @@ Response:
 }
 ```
 
-_Trimmed: lists to 3 items, and query strings removed from URLs (shown as `?…`). Live responses return full booking URLs. The captured response is on [the canonical page](https://www.ktemia.com/docs/api/flights/results/)._
+_Trimmed: lists to 3 items, and query strings removed from URLs (shown as `?…`). A live `providerUrl` carries a signed token in that query string. The captured response is on [the canonical page](https://www.ktemia.com/docs/api/flights/results/)._
 
 ## Example: Page 2
 
@@ -694,7 +694,7 @@ Response:
 }
 ```
 
-_Trimmed: lists to 3 items, and query strings removed from URLs (shown as `?…`). Live responses return full booking URLs. The captured response is on [the canonical page](https://www.ktemia.com/docs/api/flights/results/)._
+_Trimmed: lists to 3 items, and query strings removed from URLs (shown as `?…`). A live `providerUrl` carries a signed token in that query string. The captured response is on [the canonical page](https://www.ktemia.com/docs/api/flights/results/)._
 
 ## Example: Round trip, page 1
 
@@ -1032,7 +1032,7 @@ Response:
 }
 ```
 
-_Trimmed: lists to 3 items, and query strings removed from URLs (shown as `?…`). Live responses return full booking URLs. The captured response is on [the canonical page](https://www.ktemia.com/docs/api/flights/results/)._
+_Trimmed: lists to 3 items, and query strings removed from URLs (shown as `?…`). A live `providerUrl` carries a signed token in that query string. The captured response is on [the canonical page](https://www.ktemia.com/docs/api/flights/results/)._
 
 ## Example: Multi-city, page 1
 
@@ -1459,7 +1459,7 @@ Response:
 }
 ```
 
-_Trimmed: lists to 3 items, and query strings removed from URLs (shown as `?…`). Live responses return full booking URLs. The captured response is on [the canonical page](https://www.ktemia.com/docs/api/flights/results/)._
+_Trimmed: lists to 3 items, and query strings removed from URLs (shown as `?…`). A live `providerUrl` carries a signed token in that query string. The captured response is on [the canonical page](https://www.ktemia.com/docs/api/flights/results/)._
 
 ## Skill
 
@@ -1473,6 +1473,6 @@ Install in Claude Code:
 /plugin install ktemia@ktemia
 ```
 
-Set `KTEMIA_API_KEY` in the environment. The flight skill looks up airport codes, asks when a name matches several cities, and returns each seller’s booking URL. It does not book tickets. Do not guess origin, destination, or dates.
+Set `KTEMIA_API_KEY` in the environment. The flight skill looks up airport codes, asks when a name matches several cities, and returns each seller’s booking link. It does not book tickets. Do not guess origin, destination, or dates.
 
 Docs: https://www.ktemia.com/docs/api/flights/results/

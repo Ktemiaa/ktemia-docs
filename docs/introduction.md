@@ -103,7 +103,7 @@ Docs: https://www.ktemia.com/docs/api/
 `GET /flights/airlines?query=` returns 2-character airline codes. Send `code` in the `airlines` array on a flight search.
 `POST /flights/search` starts a search and returns a searchToken. It does not return offers. One-way is origin, destination, and departureDate. Round trip adds returnDate. Multi-city sends `legs` (2 to 6) and does not send the flat fields in the same body.
 `GET /flights/results?token=` returns a page of 20 offers. Use nextToken for the following page.
-`GET /flights/details?token=&resultId=` returns one itinerary, including each provider booking URL.
+`GET /flights/details?token=&resultId=` returns one itinerary, including a booking link for each seller.
 
 ## Skill
 
@@ -117,21 +117,21 @@ Install in Claude Code:
 /plugin install ktemia@ktemia
 ```
 
-Set `KTEMIA_API_KEY` in the environment. The flight skill looks up airport codes, asks when a name matches several cities, and returns each seller’s booking URL. It does not book tickets. Do not guess origin, destination, or dates.
+Set `KTEMIA_API_KEY` in the environment. The flight skill looks up airport codes, asks when a name matches several cities, and returns each seller’s booking link. It does not book tickets. Do not guess origin, destination, or dates.
 
 ## Cars
 
 `GET /cars/locations?query=` returns pickup ids. Send `locationId` as pickupLocation.
 `POST /cars/search` starts a search and returns a searchToken. It does not return cars. Required fields are pickupLocation, pickupDate, and dropoffDate.
 `GET /cars/results?token=` returns a page of 20 cars. Use nextToken for the following page.
-`GET /cars/details?token=&resultId=` returns one car, including each provider booking URL.
+`GET /cars/details?token=&resultId=` returns one car, including a booking link for each seller.
 
 ## Hotels
 
 `GET /hotels/locations?query=` returns place ids. Send `locationId` as location. A named hotel also returns `hotelId`, which is for reviews.
 `POST /hotels/search` starts a search and returns a searchToken. It does not return hotels. Required fields are location, checkin, and checkout. Prices come back in the country’s native currency.
 `GET /hotels/results?token=` returns a page of up to 30 hotels. Use nextToken for the following page.
-`GET /hotels/details?token=&resultId=` returns one hotel, including each provider booking URL and up to 5 recent reviews.
+`GET /hotels/details?token=&resultId=` returns one hotel, including a booking link for each seller and up to 5 recent reviews.
 `GET /hotels/reviews?hotelId=` pages guest reviews, 10 at a time. It does not need a search token.
 
 Each endpoint page lists every parameter, the allowed values, and a captured example.
