@@ -9,7 +9,7 @@ A travel API for search and compare: flights, hotels, and car rentals in one con
 
 Ktemia is a travel search API. You describe a trip for a person. The response is the providers who can sell it: airlines, agencies, and other sellers, with prices you can compare.
 
-The API does not issue a ticket, take payment, or hold a reservation. When you open an offer, the response includes that provider’s URL. The person books on the provider’s site.
+The API does not issue a ticket, take payment, or hold a reservation. Each offer carries a `providerUrl`: a Ktemia link that resolves the seller when the traveller opens it and answers a `302` to that seller’s own booking page. Pass it on unchanged; it is good for an hour. The person books on the provider’s site.
 
 Choosing between providers first? [Travel APIs compared by who gives you a key](https://www.ktemia.com/blog/best-travel-api/) covers Amadeus, Skyscanner, Booking.com Demand, Expedia Rapid, CarTrawler, and Ktemia.
 

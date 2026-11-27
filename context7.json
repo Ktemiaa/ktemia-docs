@@ -17,7 +17,7 @@
     "Ask the user for missing places or dates instead of guessing. Dates are YYYY-MM-DD and cannot be in the past.",
     "There is no currency field. Send country to pick the market; prices come back in that country's currency.",
     "Filter ids come from availableFilters on a results page: airlines for flights, bookingSites (as providers) for hotels and cars, agency (as agencies) for cars.",
-    "Return providerUrl to the user exactly as the API gave it. Ktemia compares prices; it does not book.",
+    "Return providerUrl to the user exactly as the API gave it: it is a Ktemia link that resolves the seller when opened and answers a 302 to their booking page. Do not unwrap, rewrite or cache it. It is good for one hour, after which it answers 410 BOOKING_LINK_EXPIRED and the search has to be run again. Ktemia compares prices; it does not book.",
     "In an MCP client, these endpoints are available as the seven @ktemia/mcp tools; read the next page by calling the same search tool again with nextToken only."
   ]
 }
