@@ -3,9 +3,9 @@
 > Canonical, always current: [ktemia.com/docs/api/objects/car-booking-option/](https://www.ktemia.com/docs/api/objects/car-booking-option/). This repository is generated from it.
 
 
-A seller for a car, with terms and a provider URL.
+A seller for a car, with terms and a link to their booking page.
 
-Results include a short form of this object - price, provider, payment type. Details fills in `providerUrl`, cancellation, mileage, fuel, and known fees.
+Results include a short form of this object - price, provider, payment type. Details lists every seller with a `providerUrl`, cancellation, mileage, fuel, and known fees.
 
 ## Attributes
 
@@ -13,8 +13,8 @@ Results include a short form of this object - price, provider, payment type. Det
   - `code` (string, optional): Seller code.
   - `name` (string, optional): Display name.
   - `site` (string, optional): Seller hostname, without a scheme.
-- `providerUrl` (string, optional): Booking link on the seller’s site. Open it as returned. Null when the seller did not resolve.
-- `providerDomain` (string, optional): Host of `providerUrl`.
+- `providerUrl` (string, optional): Link that opens the seller’s own booking page for this hire. Send the traveller to it unchanged; it redirects to the seller. Valid for one hour.
+- `providerDomain` (string, optional): Host the seller books on, for example `www.wisecars.com`. `null` when it is not known before the link is opened.
 - `price` (object, optional): Displayed price.
   - `amount` (number, optional): Numeric amount in the country’s native currency.
   - `currency` (string, optional): ISO 4217 code of that country’s native currency.

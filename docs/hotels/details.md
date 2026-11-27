@@ -10,13 +10,23 @@ Authentication: send header `X-API-Key` on every request.
 
 `GET /hotels/details`
 
-Expand one hotel into booking options with provider URLs.
+Expand one hotel into every seller, each with a booking link.
 
 Query parameters are `token` and `resultId`. You do not send the city, dates, or sort again. This call usually answers in 3–8 seconds and includes a booking link for each seller that resolved.
 
 ## The booking URL
 
-`bookingOptions[].providerUrl` opens the seller’s site with the stay filled in. Open it in a new tab and leave the query string as returned. A `null` URL means that seller did not resolve; the others on the same hotel are still usable.
+`bookingOptions[].providerUrl` is a Ktemia link that opens the seller’s own booking page for this rate. Send the traveller to it unchanged: it resolves the seller at the moment of the click and answers a `302` to their site, with the stay filled in.
+
+Resolving on click rather than up front is what lets every option carry a link. The seller’s page is fetched once per click, so a details response costs no seller fetches at all and no option is left without a way to book.
+
+A link is valid for one hour, the same as the search token that produced it. After that, or if the rate has gone, opening it returns `410 BOOKING_LINK_EXPIRED` instead of a redirect — search again for a current price and a fresh link. `providerDomain` names the host the link leads to, where that is known in advance.
+
+## Which price to compare
+
+Every option quotes two amounts: `price` is the stay **before taxes**, and `totalPrice` is the stay **including taxes**. Sellers differ over which one they advertise, so a rate that looks wrong against the seller’s own page is usually the other figure of the pair.
+
+Sort order and `bestOption` both use `price`, because that is what the upstream ranks by. Show `totalPrice` to a traveller deciding what to pay, and set `taxEstimated` expectations: when it is `true` the tax portion is the seller’s estimate, so the final figure can move slightly at checkout.
 
 `reviews.recent` is up to five of the newest guest reviews, on the same 0–10 scale as the hotel score. Page through the rest with [Hotel reviews](https://www.ktemia.com/docs/api/hotels/reviews/).
 
@@ -55,13 +65,13 @@ Query parameters are `token` and `resultId`. You do not send the city, dates, or
   - `amount` (number, optional): Numeric amount in the country’s native currency.
   - `currency` (string, optional): ISO 4217 code of that country’s native currency.
   - `formatted` (string, optional): Same amount, already formatted for display.
-- `bookingOptions` (array of objects, optional): Every seller for this stay, with a provider URL when it resolved.
+- `bookingOptions` (array of objects, optional): Every seller for this stay, each with a booking link.
   - `provider` (string, optional): Seller name.
-  - `price` (object, optional): Stay price before taxes.
+  - `price` (object, optional): Stay price **before taxes**. Compare this with a seller that advertises pre-tax rates.
     - `amount` (number, optional): Numeric amount in the country’s native currency.
     - `currency` (string, optional): ISO 4217 code of that country’s native currency.
     - `formatted` (string, optional): Same amount, already formatted for display.
-  - `totalPrice` (object, optional): Stay price with taxes included.
+  - `totalPrice` (object, optional): Stay price **including taxes**. This is what the stay actually costs.
     - `amount` (number, optional): Numeric amount in the country’s native currency.
     - `currency` (string, optional): ISO 4217 code of that country’s native currency.
     - `formatted` (string, optional): Same amount, already formatted for display.
@@ -72,8 +82,8 @@ Query parameters are `token` and `resultId`. You do not send the city, dates, or
   - `instantBooking` (boolean, optional): True when the seller can confirm immediately.
   - `directWithProperty` (boolean, optional): True when this option is booked with the property itself.
   - `privateDeal` (boolean, optional): True when the rate is a private or member deal.
-  - `providerUrl` (string, optional): URL that opens this seller’s site with the stay filled in. `null` when it did not resolve.
-  - `providerDomain` (string, optional): Host of `providerUrl`.
+  - `providerUrl` (string, optional): Link that opens this seller’s own booking page for the stay. Send the traveller to it unchanged; it redirects to the seller. Valid for one hour.
+  - `providerDomain` (string, optional): Host the seller books on, for example `www.booking.com`. `null` when it is not known before the link is opened.
 - `reviews` (object, optional): Guest score plus up to 5 recent reviews. [Hotel reviews](https://www.ktemia.com/docs/api/hotels/reviews/) pages the rest. An empty `recent` means the review call failed; the booking options are still valid.
   - `score` (number, optional): Guest score on a 0–10 scale.
   - `label` (string, optional): Short label for the score.

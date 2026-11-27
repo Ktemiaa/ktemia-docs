@@ -147,8 +147,10 @@ Every page of the docs. Append `.md` to a URL (without the trailing slash) for t
 ### Guides
 
 - [Getting started](https://www.ktemia.com/docs/getting-started/): Call the live flights, cars, and hotels APIs: POST search, GET results, GET details. Same compare job as the dashboard and the copilot.
-- [MCP server](https://www.ktemia.com/docs/mcp/): Run the Ktemia MCP server in Cursor, Claude Code, Claude Desktop, or Codex. Seven read-only tools for flights, hotels, and cars.
+- [Ktemia MCP server](https://www.ktemia.com/docs/mcp/): The Ktemia MCP server: flight search, hotel search, and car rental search for AI agents in Cursor, Claude, Codex, and VS Code. Hosted at mcp.ktemia.com, or install from npm or PyPI.
 - [Required fields](https://www.ktemia.com/docs/copilot/): If a field is missing, the copilot asks and the API names it. Neither invents a city or a day.
+- [Vercel AI SDK](https://www.ktemia.com/docs/vercel-ai-sdk/): Add live flight, hotel, and rental car search to a Vercel AI SDK agent with @ktemia/ai-sdk. Seven tools for generateText, streamText, and ToolLoopAgent, across 100+ providers.
+- [LangChain](https://www.ktemia.com/docs/langchain/): Add live flight, hotel, and rental car search to a LangChain agent: seven tools for Python (langchain-ktemia) and JavaScript (@ktemia/langchain) across 100+ providers.
 - [API changelog](https://www.ktemia.com/docs/changelog/): Dated changes to the Ktemia flights, hotels, and cars APIs: new endpoints, filters, limits, and tooling.
 
 ### Reference
@@ -182,11 +184,11 @@ Every page of the docs. Append `.md` to a URL (without the trailing slash) for t
 ### Objects
 
 - [The Flight object](https://www.ktemia.com/docs/api/objects/flight/): One itinerary: legs, segments, and the fares on it.
-- [The Booking option object](https://www.ktemia.com/docs/api/objects/booking-option/): A fare on an itinerary, with bags, amenities, and a provider URL.
+- [The Booking option object](https://www.ktemia.com/docs/api/objects/booking-option/): A fare on an itinerary, with bags, amenities, and a booking link.
 - [The Car object](https://www.ktemia.com/docs/api/objects/car/): One vehicle: the car, the desk, and the sellers on it.
-- [The Car booking option object](https://www.ktemia.com/docs/api/objects/car-booking-option/): A seller for a car, with terms and a provider URL.
+- [The Car booking option object](https://www.ktemia.com/docs/api/objects/car-booking-option/): A seller for a car, with terms and a link to their booking page.
 - [The Hotel object](https://www.ktemia.com/docs/api/objects/hotel/): One property: the stay, the place, and the cheapest seller.
-- [The Hotel booking option object](https://www.ktemia.com/docs/api/objects/hotel-booking-option/): A seller for a stay, with a provider URL.
+- [The Hotel booking option object](https://www.ktemia.com/docs/api/objects/hotel-booking-option/): A seller for a stay, with a link to their booking page.
 - [The Hotel review object](https://www.ktemia.com/docs/api/objects/hotel-review/): One guest review, scored on the same 0–10 scale as the hotel.
 
 ### Machine-readable

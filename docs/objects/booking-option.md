@@ -3,15 +3,15 @@
 > Canonical, always current: [ktemia.com/docs/api/objects/booking-option/](https://www.ktemia.com/docs/api/objects/booking-option/). This repository is generated from it.
 
 
-A fare on an itinerary, with bags, amenities, and a provider URL.
+A fare on an itinerary, with bags, amenities, and a booking link.
 
-Results include a short form of this object - price, provider, flags. Details fills in `providerUrl`, bag fees, cabin amenities, and branded fare families. `cabin` values match the search field (`economy`, `premiumEconomy`, `business`, `first`).
+Results include a short form of this object - price, provider, flags. Details lists every fare with a `providerUrl`, bag fees, cabin amenities, and branded fare families. `cabin` values match the search field (`economy`, `premiumEconomy`, `business`, `first`).
 
 ## Attributes
 
 - `providerCode` (string, optional): IATA code of the seller.
-- `providerUrl` (string, optional): Booking link on the seller’s site. Open it as returned.
-- `providerDomain` (string, optional): Host of `providerUrl`.
+- `providerUrl` (string, optional): Link that opens the seller’s own booking page for this fare. Send the traveller to it unchanged; it redirects to the seller. Valid for one hour.
+- `providerDomain` (string, optional): Host the seller books on, for example `www.jetblue.com`. `null` when it is not known before the link is opened.
 - `price` (number, optional): Per-person fare in the country’s native currency.
 - `currency` (string, optional): ISO 4217 code of that country’s native currency.
 - `formattedPrice` (string, optional): Per-person fare, formatted.

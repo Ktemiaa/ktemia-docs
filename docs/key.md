@@ -124,14 +124,14 @@ Response:
   },
   "plan": {
     "name": "business",
-    "monthlyQuota": 250000,
-    "requestsPerSecond": 250,
-    "burst": 500
+    "monthlyQuota": 750000,
+    "requestsPerSecond": 100,
+    "burst": 200
   },
   "usage": {
     "month": "2026-11",
     "used": 18402,
-    "remaining": 231598,
+    "remaining": 731598,
     "resetsAt": "2026-12-01T00:00:00+00:00",
     "scope": "key"
   },

@@ -10,13 +10,17 @@ Authentication: send header `X-API-Key` on every request.
 
 `GET /flights/details`
 
-Expand one itinerary into booking options with provider URLs.
+Expand one itinerary into every fare, each with a booking link.
 
 Query parameters are `token` and `resultId`. You do not send the route, dates, cabin, or sort again. This call usually answers in 3–4 seconds and includes a booking link for each fare.
 
 ## The booking URL
 
-`bookingOptions[].providerUrl` opens the seller’s site with the trip filled in. Open it in a new tab and leave the query string as returned.
+`bookingOptions[].providerUrl` is a Ktemia link that opens the seller’s own booking page for this fare. Send the traveller to it unchanged: it resolves the seller at the moment of the click and answers a `302` to their site, with the trip filled in.
+
+Resolving on click rather than up front is what lets every fare carry a link. An itinerary can have thirty sellers, and fetching all of their pages while building this response meant most came back empty; one fetch per click means none do.
+
+A link is valid for one hour, the same as the search token that produced it. After that, or if the fare has gone, opening it returns `410 BOOKING_LINK_EXPIRED` instead of a redirect — search again for a current price and a fresh link.
 
 ## Read more
 
@@ -48,10 +52,10 @@ Why details hands off to the seller instead of booking: [GDS vs booking engine v
     - `arrival` (string, optional): Local arrival time, same format.
     - `duration` (integer, optional): Block time in minutes.
     - `aircraft` (string, optional): Aircraft name when the carrier publishes one.
-- `bookingOptions` (array of objects, optional): Every fare class on this itinerary, with a provider URL.
+- `bookingOptions` (array of objects, optional): Every fare class on this itinerary, each with a booking link.
   - `providerCode` (string, optional): IATA code of the seller.
-  - `providerUrl` (string, optional): Booking link on the seller’s site. Open it as returned.
-  - `providerDomain` (string, optional): Host of `providerUrl`.
+  - `providerUrl` (string, optional): Link that opens the seller’s own booking page for this fare. Send the traveller to it unchanged; it redirects to the seller. Valid for one hour.
+  - `providerDomain` (string, optional): Host the seller books on, for example `www.jetblue.com`. `null` when it is not known before the link is opened.
   - `price` (number, optional): Per-person fare in the country’s native currency.
   - `currency` (string, optional): ISO 4217 code of that country’s native currency.
   - `formattedPrice` (string, optional): Per-person fare, formatted.

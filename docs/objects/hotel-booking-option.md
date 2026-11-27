@@ -3,18 +3,20 @@
 > Canonical, always current: [ktemia.com/docs/api/objects/hotel-booking-option/](https://www.ktemia.com/docs/api/objects/hotel-booking-option/). This repository is generated from it.
 
 
-A seller for a stay, with a provider URL.
+A seller for a stay, with a link to their booking page.
 
-Results include a short form of this object on `bestOption` - price, provider, and a few flags. Details lists every seller and fills in `providerUrl`.
+Results include a short form of this object on `bestOption` - price, provider, and a few flags. Details lists every seller and gives each one a `providerUrl`.
+
+`price` is before taxes and `totalPrice` includes them. Sellers advertise one or the other, so compare the matching figure when checking a rate against the seller’s own page.
 
 ## Attributes
 
 - `provider` (string, optional): Seller name.
-- `price` (object, optional): Stay price before taxes.
+- `price` (object, optional): Stay price **before taxes**. Compare this with a seller that advertises pre-tax rates.
   - `amount` (number, optional): Numeric amount in the country’s native currency.
   - `currency` (string, optional): ISO 4217 code of that country’s native currency.
   - `formatted` (string, optional): Same amount, already formatted for display.
-- `totalPrice` (object, optional): Stay price with taxes included.
+- `totalPrice` (object, optional): Stay price **including taxes**. This is what the stay actually costs.
   - `amount` (number, optional): Numeric amount in the country’s native currency.
   - `currency` (string, optional): ISO 4217 code of that country’s native currency.
   - `formatted` (string, optional): Same amount, already formatted for display.
@@ -25,8 +27,8 @@ Results include a short form of this object on `bestOption` - price, provider, a
 - `instantBooking` (boolean, optional): True when the seller can confirm immediately.
 - `directWithProperty` (boolean, optional): True when this option is booked with the property itself.
 - `privateDeal` (boolean, optional): True when the rate is a private or member deal.
-- `providerUrl` (string, optional): URL that opens this seller’s site with the stay filled in. `null` when it did not resolve.
-- `providerDomain` (string, optional): Host of `providerUrl`.
+- `providerUrl` (string, optional): Link that opens this seller’s own booking page for the stay. Send the traveller to it unchanged; it redirects to the seller. Valid for one hour.
+- `providerDomain` (string, optional): Host the seller books on, for example `www.booking.com`. `null` when it is not known before the link is opened.
 
 ## Example
 

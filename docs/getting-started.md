@@ -10,7 +10,7 @@ The HTTP contract is live at `https://api.ktemia.com`. The full reference, with 
 
 **UI.** Open search in the [dashboard](https://app.ktemia.com). Fill the required fields. Compare the rows.
 
-**APIs.** POST the same fields. One request counts as one API request. On Free, the cap is 100 requests a month as one shared pool. Pro raises that to 20,000 a month at 20 requests per second, and Business to 250,000 at 250 per second. Numbers live on [pricing](https://www.ktemia.com/pricing/).
+**APIs.** POST the same fields. One request counts as one API request. On Free, the cap is 100 requests a month as one shared pool. Pro raises that to 20,000 a month at 20 requests per second, and Business to 750,000 at 100 per second. Numbers live on [pricing](https://www.ktemia.com/pricing/). What a full search costs in requests, next to other travel APIs, is in [travel API pricing](https://www.ktemia.com/blog/travel-api-pricing/).
 
 **Copilot.** Say the job in plain language. If a required field is missing, it asks. It does not invent Lisbon because you said soon. One copilot turn is one AI credit.
 
@@ -100,5 +100,5 @@ Four routes share the platform. **Flights, cars, and hotels are live.** Homes ke
 2. Read [required fields](https://www.ktemia.com/docs/copilot/) so an agent does not guess a city or a day.
 3. Open [use cases](https://www.ktemia.com/use-cases/) for the four verticals.
 4. Comparing providers? Read [which travel APIs you can get a key for in 2026](https://www.ktemia.com/blog/best-travel-api/).
-5. Working in Cursor, Claude Code, Claude Desktop, or Codex? Add the [MCP server](https://www.ktemia.com/docs/mcp/) and search from the editor: `npx -y @ktemia/mcp` with your key in the client config.
+5. Working in Cursor, Claude Code, Claude Desktop, Codex, or VS Code? Add the [MCP server](https://www.ktemia.com/docs/mcp/) and search from the editor: point the client at the hosted server, `https://mcp.ktemia.com/mcp`, with your key in an `X-API-Key` header, or run it locally with `npx -y @ktemia/mcp`. In Claude.ai or ChatGPT, add the same URL as a custom connector and sign in with your Ktemia account.
 6. Using Claude Code? Install the [Ktemia skills](https://github.com/Ktemiaa/ktemia-skills): `/plugin marketplace add Ktemiaa/ktemia-skills`, then `/plugin install ktemia@ktemia`. That loads `flight-search`, `car-search`, and `hotel-search`.

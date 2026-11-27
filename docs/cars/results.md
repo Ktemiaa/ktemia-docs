@@ -82,7 +82,7 @@ Why one car lists several booking sites: [car rental aggregator API](https://www
     - `freeCancellation` (boolean, optional): True when this option can be cancelled without a fee.
     - `mileage` (string, optional): Mileage allowance, already formatted.
     - `fuelPolicy` (string, optional): Fuel policy name, for example `full-to-full`.
-  - `bookingOptions` (array of objects, optional): Sellers for this car. Details fills in `providerUrl` on each one.
+  - `bookingOptions` (array of objects, optional): Sellers for this car. Details gives each one a `providerUrl`.
     - `provider` (string, optional): Seller code. `providers` on the page maps it to a display name.
     - `providerName` (string, optional): Display name of the seller.
     - `price` (object, optional): Total price for the hire.

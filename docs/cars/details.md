@@ -10,13 +10,17 @@ Authentication: send header `X-API-Key` on every request.
 
 `GET /cars/details`
 
-Expand one car into booking options with provider URLs.
+Expand one car into every seller, each with a booking link.
 
 Query parameters are `token` and `resultId`. You do not send the location, dates, or sort again. This call usually answers in 2–5 seconds and includes a booking link for each seller that resolved.
 
 ## The booking URL
 
-`bookingOptions[].providerUrl` opens the seller’s site with the hire filled in. Open it in a new tab and leave the query string as returned. A `null` URL means that seller did not resolve; the others on the same car are still usable.
+`bookingOptions[].providerUrl` is a Ktemia link that opens the seller’s own booking page for this hire. Send the traveller to it unchanged: it resolves the seller at the moment of the click and answers a `302` to their site, with the hire filled in.
+
+Resolving on click rather than up front is what lets every option carry a link. The seller’s page is fetched once per click, so no option is left without a way to book.
+
+A link is valid for one hour, the same as the search token that produced it. After that, or if the rate has gone, opening it returns `410 BOOKING_LINK_EXPIRED` instead of a redirect — search again for a current price and a fresh link.
 
 ## Read more
 
@@ -60,13 +64,13 @@ Why details hands off to the seller instead of booking: [GDS vs booking engine v
     - `count` (integer, optional): How many reviews the score is based on.
     - `breakdowns` (array of objects, optional): Per-category scores when the supplier publishes them.
   - `operatingHours` (array of objects, optional): Opening hours. `open` and `close` are `HHMM` integers, for example `730` is 07:30.
-- `bookingOptions` (array of objects, optional): Every seller for this car, with a provider URL when it resolved.
+- `bookingOptions` (array of objects, optional): Every seller for this car, each with a booking link.
   - `provider` (object, optional): The seller.
     - `code` (string, optional): Seller code.
     - `name` (string, optional): Display name.
     - `site` (string, optional): Seller hostname, without a scheme.
-  - `providerUrl` (string, optional): Booking link on the seller’s site. Open it as returned. Null when the seller did not resolve.
-  - `providerDomain` (string, optional): Host of `providerUrl`.
+  - `providerUrl` (string, optional): Link that opens the seller’s own booking page for this hire. Send the traveller to it unchanged; it redirects to the seller. Valid for one hour.
+  - `providerDomain` (string, optional): Host the seller books on, for example `www.wisecars.com`. `null` when it is not known before the link is opened.
   - `price` (object, optional): Displayed price.
     - `amount` (number, optional): Numeric amount in the country’s native currency.
     - `currency` (string, optional): ISO 4217 code of that country’s native currency.
