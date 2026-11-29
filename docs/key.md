@@ -57,6 +57,7 @@ What each plan includes: [pricing](https://www.ktemia.com/pricing/). What the er
   - `monthlyQuota` (integer, optional): Requests included per calendar month. Reflects any custom limit set on the key, so it can differ from the published plan.
   - `requestsPerSecond` (number, optional): Sustained request rate. Exceeding it answers `429 RATE_LIMIT_EXCEEDED` with `Retry-After`.
   - `burst` (integer, optional): How many requests can arrive at once before the per-second rate applies. This is the number in `X-RateLimit-Limit`.
+  - `maxConcurrent` (number, optional): Requests that can be running at the same time (2 on Free, 10 on Pro, 50 on Business). One more answers `429 RATE_LIMIT_EXCEEDED` with `Retry-After: 1`; it is not counted against the quota.
 - `usage` (object, optional): Month-to-date consumption and what is left.
   - `month` (string, optional): The month being reported, as `YYYY-MM` in UTC.
   - `used` (integer, optional): Requests counted this month. Can exceed `monthlyQuota`, because the request that crosses the limit is itself counted.
@@ -90,7 +91,8 @@ Response:
     "name": "free",
     "monthlyQuota": 100,
     "requestsPerSecond": 2,
-    "burst": 5
+    "burst": 5,
+    "maxConcurrent": 2
   },
   "usage": {
     "month": "2026-11",
@@ -126,7 +128,8 @@ Response:
     "name": "business",
     "monthlyQuota": 750000,
     "requestsPerSecond": 100,
-    "burst": 200
+    "burst": 200,
+    "maxConcurrent": 50
   },
   "usage": {
     "month": "2026-11",

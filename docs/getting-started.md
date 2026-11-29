@@ -10,7 +10,7 @@ The HTTP contract is live at `https://api.ktemia.com`. The full reference, with 
 
 **UI.** Open search in the [dashboard](https://app.ktemia.com). Fill the required fields. Compare the rows.
 
-**APIs.** POST the same fields. One request counts as one API request. On Free, the cap is 100 requests a month as one shared pool. Pro raises that to 20,000 a month at 20 requests per second, and Business to 750,000 at 100 per second. Numbers live on [pricing](https://www.ktemia.com/pricing/). What a full search costs in requests, next to other travel APIs, is in [travel API pricing](https://www.ktemia.com/blog/travel-api-pricing/).
+**APIs.** POST the same fields. One request counts as one API request. On Free, the cap is 100 requests a month as one shared pool. Pro raises that to 20,000 a month at 20 requests per second, and Business to 750,000 at 100 per second. Each plan also caps how many requests run at the same time: 2 on Free, 10 on Pro, 50 on Business. Numbers live on [pricing](https://www.ktemia.com/pricing/). What a full search costs in requests, next to other travel APIs, is in [travel API pricing](https://www.ktemia.com/blog/travel-api-pricing/).
 
 **Copilot.** Say the job in plain language. If a required field is missing, it asks. It does not invent Lisbon because you said soon. One copilot turn is one AI credit.
 
