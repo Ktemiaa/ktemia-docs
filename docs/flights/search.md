@@ -30,6 +30,14 @@ Origin and destination are codes, not names. Look them up with [Search airports]
 
 If there are no flights, the call returns `404 NO_RESULTS` and no token. Schedules are usually published under a year ahead, so a date further out is the usual cause.
 
+## Prices with bags
+
+Send `bags` with how many bags each traveller brings, for example `"bags": {"checked": 1}` for one checked bag each. Every `price` and `totalPrice` in the results then includes those bag fees: `price` per traveller, `totalPrice` for the whole party, both for the whole trip, so a round trip covers both directions.
+
+In a live search on 3 December 2026, Oslo–Barcelona round trip for two adults in the Norwegian market, one seller’s fare on the same Norwegian flights went from 2,053 to 3,451 NOK per person with one checked bag, and `totalPrice` from 4,106 to 6,902 NOK. That 1,398 NOK difference is the same amount `bagFees.checked.firstBag` reports for that seller in details.
+
+Sellers that do not publish their bag fees are left out of a bag search, so it returns fewer results than the same search without bags. The booking link still opens the seller’s page for the fare: travellers add the bags on the seller’s site before paying.
+
 ## Flights from one airline
 
 Send `airlines` with 2-letter IATA codes, for example `["UA"]` for United. Every itinerary in the results then uses only those airlines. Find a code with [Search airlines](https://www.ktemia.com/docs/api/flights/airlines/), or pick an airline on [Providers](https://www.ktemia.com/providers/#airlines) to open this page with the filter already in the examples.
@@ -67,6 +75,9 @@ What a flight search API does, and what it does not: [flight search API](https:/
   - `skyteam` - SkyTeam carriers only.
   - `starAlliance` - Star Alliance carriers only.
 - `maxPrice` (integer, optional): Highest per-person fare to return, as a whole number in the country’s native currency. Minimum is 1. Omit it for no price cap.
+- `bags` (object, optional): Bags each traveller brings. When set, `price` and `totalPrice` include those bag fees, per traveller, for the whole trip. Sellers that do not publish bag fees are left out, so expect fewer results. Omit it for the bare fare. See [Prices with bags](#bags).
+  - `checked` (integer, optional): Checked bags per traveller, 0 to 2. Defaults to 0.
+  - `carryOn` (integer, optional): Carry-on bags per traveller, 0 or 1. Defaults to 0.
 - `sortBy` (string, optional): How to order the results. Defaults to bestValue.
   - `bestValue` - Default. Recommended order.
   - `price` - By fare.
@@ -165,6 +176,7 @@ Request:
   "airlines": null,
   "alliances": null,
   "maxPrice": null,
+  "bags": null,
   "sortBy": "bestValue",
   "sortOrder": "asc",
   "country": null
@@ -203,6 +215,7 @@ Request:
   "airlines": null,
   "alliances": null,
   "maxPrice": null,
+  "bags": null,
   "sortBy": "bestValue",
   "sortOrder": "asc",
   "country": null
@@ -252,6 +265,7 @@ Request:
   "airlines": null,
   "alliances": null,
   "maxPrice": null,
+  "bags": null,
   "sortBy": "bestValue",
   "sortOrder": "asc",
   "country": null

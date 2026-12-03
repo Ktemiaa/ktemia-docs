@@ -92,13 +92,13 @@ Four routes share the platform. **Flights, cars, and hotels are live.** Homes ke
 - Hotels: a `locationId`, check-in, check-out, and guests. The full contract is the [hotel API reference](https://www.ktemia.com/docs/api/hotels/search/).
 - Homes: place and the constraints you name for a listing.
 
-[Use cases](https://www.ktemia.com/use-cases/) is the umbrella.
+Who builds on this: [business travel](https://www.ktemia.com/use-cases/business-travel/), [online travel agencies](https://www.ktemia.com/use-cases/ota/), and [AI travel agents](https://www.ktemia.com/use-cases/ai-travel-agents/).
 
 ## Next
 
 1. Open the [API reference](https://www.ktemia.com/docs/api/) and run the playground on search → results → details.
 2. Read [required fields](https://www.ktemia.com/docs/copilot/) so an agent does not guess a city or a day.
-3. Open [use cases](https://www.ktemia.com/use-cases/) for the four verticals.
+3. Building an assistant? Start from the [AI travel agents](https://www.ktemia.com/use-cases/ai-travel-agents/) use case.
 4. Comparing providers? Read [which travel APIs you can get a key for in 2026](https://www.ktemia.com/blog/best-travel-api/).
 5. Working in Cursor, Claude Code, Claude Desktop, Codex, or VS Code? Add the [MCP server](https://www.ktemia.com/docs/mcp/) and search from the editor: point the client at the hosted server, `https://mcp.ktemia.com/mcp`, with your key in an `X-API-Key` header, or run it locally with `npx -y @ktemia/mcp`. In Claude.ai or ChatGPT, add the same URL as a custom connector and sign in with your Ktemia account.
 6. Using Claude Code? Install the [Ktemia skills](https://github.com/Ktemiaa/ktemia-skills): `/plugin marketplace add Ktemiaa/ktemia-skills`, then `/plugin install ktemia@ktemia`. That loads `flight-search`, `car-search`, and `hotel-search`.
