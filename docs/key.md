@@ -126,15 +126,15 @@ Response:
   },
   "plan": {
     "name": "business",
-    "monthlyQuota": 750000,
-    "requestsPerSecond": 100,
-    "burst": 200,
+    "monthlyQuota": 500000,
+    "requestsPerSecond": 50,
+    "burst": 50,
     "maxConcurrent": 50
   },
   "usage": {
     "month": "2026-11",
     "used": 18402,
-    "remaining": 731598,
+    "remaining": 481598,
     "resetsAt": "2026-12-01T00:00:00+00:00",
     "scope": "key"
   },
