@@ -78,7 +78,12 @@ Every vertical works the same way: a search returns a token, results pages throu
 ## Links
 
 - [API reference](https://www.ktemia.com/docs/api/) · [Providers](https://www.ktemia.com/providers/) · [Pricing](https://www.ktemia.com/pricing/) · [Blog](https://www.ktemia.com/blog/)
-- Guides: [hotel price API](https://www.ktemia.com/blog/hotel-price-api/), [flight search API](https://www.ktemia.com/blog/flight-search-api/), [car rental API](https://www.ktemia.com/blog/car-rental-api/)
+- Guides:
+  - [Travel MCP server: flights, hotels, and cars](https://www.ktemia.com/blog/travel-mcp-server/) · [Flights MCP in Cursor and Claude](https://www.ktemia.com/blog/flights-mcp/)
+  - [Flight search API](https://www.ktemia.com/blog/flight-search-api/) · [Google Flights API alternative](https://www.ktemia.com/blog/google-flights-api/) · [Kiwi Tequila API](https://www.ktemia.com/blog/kiwi-tequila-api/) · [Amadeus API vs Skyscanner API](https://www.ktemia.com/blog/amadeus-api-vs-skyscanner-api/)
+  - [Hotel price API](https://www.ktemia.com/blog/hotel-price-api/) · [Hotel price drop alerts](https://www.ktemia.com/blog/hotel-price-drop-alerts/) · [Google Hotels API](https://www.ktemia.com/blog/google-hotels-api/) · [Booking.com API](https://www.ktemia.com/blog/booking-com-api/) · [Expedia API alternative](https://www.ktemia.com/blog/expedia-api-alternative/)
+  - [Car rental API](https://www.ktemia.com/blog/car-rental-api/)
+  - [Best travel API in 2026](https://www.ktemia.com/blog/best-travel-api/) · [Travel API pricing](https://www.ktemia.com/blog/travel-api-pricing/)
 
 Questions: contact@ktemia.com
 
