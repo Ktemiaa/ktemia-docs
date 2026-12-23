@@ -58,6 +58,7 @@ To compare two sites, send both, for example `["Booking.com", "Expedia"]`. `best
 - `freeCancellation` (boolean, optional): True to keep stays that can be cancelled without a fee. Defaults to false.
 - `amenities` (array of strings, optional): Amenity ids from `availableFilters.amenities` on a previous results page, for example `pool`. Up to 10. Letters, digits, `_`, and `-`.
 - `providers` (array of strings, optional): Keep only prices from these booking sites, for example `["Booking.com"]`. Use the `id` values from `availableFilters.bookingSites` on a previous results page. Up to 10. Omit it to allow every seller.
+- `propertyTypes` (array of strings, optional): Keep only these kinds of home: `house`, `apartment`, `condo`, `villa`. Up to 4, matched as any of them. Hotels and other stays are left out when this is set. Omit it to get every kind of stay.
 - `sortBy` (string, optional): How to order the results. Defaults to bestValue.
   - `bestValue` - Default. Recommended order. `sortOrder` does not change it.
   - `price` - By the before-tax stay price. `asc` is cheapest first, `desc` is dearest first.
