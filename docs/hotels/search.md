@@ -24,7 +24,7 @@ There is no `currency` field on this call. Sending one is rejected. You cannot a
 
 Send `location`, `checkin`, and `checkout`. `adults` defaults to 2 and `rooms` defaults to 1. Add `childAges` when children are staying, one age per child.
 
-`location` is an id, not a name. Look it up with [Search locations](https://www.ktemia.com/docs/api/hotels/locations/) and send `locationId`. A stay longer than 30 nights is rejected.
+`location` is an id, not a name. Look it up with [Search hotels and locations](https://www.ktemia.com/docs/api/hotels/locations/) and send `locationId`. A stay longer than 30 nights is rejected.
 
 ## When there is nothing to page
 
@@ -46,7 +46,7 @@ To compare two sites, send both, for example `["Booking.com", "Expedia"]`. `best
 
 ## Body parameters
 
-- `location` (string, required): A `locationId` from [Search locations](https://www.ktemia.com/docs/api/hotels/locations/). A name is rejected. A named hotel’s `locationId` is its city; use `hotelId` only for reviews.
+- `location` (string, required): A `locationId` from [Search hotels and locations](https://www.ktemia.com/docs/api/hotels/locations/). A name is rejected. A named hotel’s `locationId` is its city; its `hotelId` is for the single-property calls.
 - `checkin` (string, required): Check-in date, YYYY-MM-DD. Cannot be in the past. Searches are usually published under a year ahead.
 - `checkout` (string, required): Check-out date, YYYY-MM-DD. Must be at least one night after check-in, and at most 30 nights later.
 - `adults` (integer, optional): Adults, 1–16. Defaults to 2.

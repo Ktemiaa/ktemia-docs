@@ -28,7 +28,7 @@ When `usage.scope` is `account`, the number is the whole account’s. Every key 
 
 `key` means this key has its own counter, which applies to keys issued outside the dashboard.
 
-Nothing is ever reset. The month is part of the record, so `usage.resetsAt` is when a new month starts counting rather than when a counter is cleared.
+Nothing is ever reset. The period is part of the record, so `usage.resetsAt` is when a new period starts counting rather than when a counter is cleared. On Free that is the 1st of each month. On a paid plan it is your billing date: the allowance renews when the subscription payment is collected.
 
 ## What it does not tell you
 
@@ -58,11 +58,14 @@ What each plan includes: [pricing](https://www.ktemia.com/pricing/). What the er
   - `requestsPerSecond` (number, optional): Sustained request rate. Exceeding it answers `429 RATE_LIMIT_EXCEEDED` with `Retry-After`.
   - `burst` (integer, optional): How many requests can arrive at once before the per-second rate applies. This is the number in `X-RateLimit-Limit`.
   - `maxConcurrent` (number, optional): Requests that can be running at the same time (2 on Free, 10 on Pro, 50 on Business). One more answers `429 RATE_LIMIT_EXCEEDED` with `Retry-After: 1`; it is not counted against the quota.
-- `usage` (object, optional): Month-to-date consumption and what is left.
-  - `month` (string, optional): The month being reported, as `YYYY-MM` in UTC.
-  - `used` (integer, optional): Requests counted this month. Can exceed `monthlyQuota`, because the request that crosses the limit is itself counted.
+- `usage` (object, optional): Consumption in the current quota period and what is left.
+  - `month` (string, optional): The calendar month, as `YYYY-MM` in UTC. Kept for existing clients: on a paid plan the quota counts per billing period, which `period` says.
+  - `period` (string, optional): What `used` is counted over.
+    - `month` - The calendar month, in UTC. Free and custom plans.
+    - `billing_cycle` - The current billing period of a paid subscription. It renews when that subscription’s payment is collected, not on the 1st.
+  - `used` (integer, optional): Requests counted in this period. Can exceed `monthlyQuota`, because the request that crosses the limit is itself counted.
   - `remaining` (integer, optional): `monthlyQuota` minus `used`, floored at 0.
-  - `resetsAt` (string, optional): ISO 8601 timestamp of when the next month starts counting.
+  - `resetsAt` (string, optional): ISO 8601 timestamp of when the next period starts counting: the 1st of next month, or for `billing_cycle` the next billing date. A paid period renews once that payment is collected.
   - `scope` (string, optional): Whose allowance `used` describes.
     - `account` - Shared. Every key on the account draws from this one allowance, so `remaining` is not this key’s alone to spend.
     - `key` - This key has its own counter. Applies to keys issued outside the dashboard.
@@ -96,6 +99,7 @@ Response:
   },
   "usage": {
     "month": "2026-11",
+    "period": "month",
     "used": 37,
     "remaining": 63,
     "resetsAt": "2026-12-01T00:00:00+00:00",
@@ -126,15 +130,16 @@ Response:
   },
   "plan": {
     "name": "business",
-    "monthlyQuota": 750000,
-    "requestsPerSecond": 100,
-    "burst": 200,
+    "monthlyQuota": 500000,
+    "requestsPerSecond": 50,
+    "burst": 50,
     "maxConcurrent": 50
   },
   "usage": {
     "month": "2026-11",
+    "period": "month",
     "used": 18402,
-    "remaining": 731598,
+    "remaining": 481598,
     "resetsAt": "2026-12-01T00:00:00+00:00",
     "scope": "key"
   },

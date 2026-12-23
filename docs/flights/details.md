@@ -14,6 +14,12 @@ Expand one itinerary into every fare, each with a booking link.
 
 Query parameters are `token` and `resultId`. You do not send the route, dates, cabin, or sort again. This call usually answers in 3–4 seconds and includes a booking link for each fare.
 
+## What the price includes
+
+`price` is per traveller and `totalPrice` is for the whole party, both for the whole trip. Both include taxes and the airline’s mandatory fees, so they are the fare the seller quotes.
+
+Bags are only in the price when the search sent `bags`; otherwise read `bagFees` for what each bag costs on this fare. Seats, and any payment or service fee a seller adds at its own checkout, are not included, so the seller’s final total can be a little higher.
+
 ## The booking link
 
 `bookingOptions[].providerUrl` is a Ktemia link that opens the seller’s own booking page for this fare. Send the traveller to it unchanged: it resolves the seller at the moment of the click and answers a `302` to their site, with the trip filled in.
@@ -56,10 +62,10 @@ Why details hands off to the seller instead of booking: [GDS vs booking engine v
   - `providerCode` (string, optional): IATA code of the seller.
   - `providerUrl` (string, optional): Link that opens the seller’s own booking page for this fare. Send the traveller to it unchanged; it redirects to the seller. Valid for one hour.
   - `providerDomain` (string, optional): Host the seller books on, for example `www.jetblue.com`. `null` when it is not known before the link is opened.
-  - `price` (number, optional): Per-person fare in the country’s native currency.
+  - `price` (number, optional): Per-person fare in the country’s native currency. Includes taxes and mandatory carrier fees; see `bagFees` for bags.
   - `currency` (string, optional): ISO 4217 code of that country’s native currency.
   - `formattedPrice` (string, optional): Per-person fare, formatted.
-  - `totalPrice` (number, optional): Fare for the whole party.
+  - `totalPrice` (number, optional): Fare for the whole party, taxes and mandatory fees included. Optional extras and any seller checkout fee are not.
   - `formattedTotalPrice` (string, optional): Whole-party fare, formatted.
   - `bagFees` (object, optional): Carry-on and checked-bag policy for this fare.
     - `carryOn` (object, optional): Carry-on policy for this fare.

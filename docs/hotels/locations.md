@@ -10,9 +10,11 @@ Authentication: send header `X-API-Key` on every request.
 
 `GET /hotels/locations`
 
-Find the location ids a hotel search accepts.
+Turn a city or a property name into the id the other calls take.
 
-A hotel search takes a location id, not a name. This call turns a city, neighbourhood, landmark, airport, or property name into that id.
+The rest of the hotel calls take an id, not a name. This call turns a city, neighbourhood, landmark, airport, or property name into one.
+
+It answers two different questions. A city or an area gives you a `locationId`, which is where a [city search](https://www.ktemia.com/docs/api/hotels/search/) starts. A property name gives you a `hotelId`, which is what the [single hotel](https://www.ktemia.com/docs/api/hotels/price/) calls take - no search, no token, one property.
 
 Send `X-API-Key` the same way as on every other call. `query` is required. `country` and `locale` default to US and `en`.
 
@@ -20,7 +22,9 @@ Send `X-API-Key` the same way as on every other call. `query` is required. `coun
 
 Use `locations[].locationId` as `location` on [Search hotels](https://www.ktemia.com/docs/api/hotels/search/). `29230` is London. A neighbourhood and an airport in the same city have their own ids.
 
-A row with `locationType: hotel` is a specific property. Its `locationId` is still the city, so a search for that id returns the city. Its `hotelId` is what [Hotel reviews](https://www.ktemia.com/docs/api/hotels/reviews/) takes, and it matches `id` on a result from that city.
+A row with `locationType: hotel` is a specific property. Its `locationId` is still the city, so a search for that id returns the city. Its `hotelId` is the property, and it is the same id as `id` on a result from that city - so [Price](https://www.ktemia.com/docs/api/hotels/price/), [Track price](https://www.ktemia.com/docs/api/hotels/monitors/create/), and [Hotel reviews](https://www.ktemia.com/docs/api/hotels/reviews/) all take it, whether you found the property by name here or in a city search.
+
+Sending a `locationId` where a `hotelId` belongs answers `404 PROPERTY_NOT_FOUND`. The two are not interchangeable even though both are numbers.
 
 A query that matches nothing returns `200` with an empty `locations` list. A missing `query`, a blank `query`, a bad `locale`, or an unsupported `country` returns `400`. If the lookup itself fails, the response is `502 LOCATIONS_UNAVAILABLE`.
 

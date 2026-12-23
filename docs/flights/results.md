@@ -48,10 +48,10 @@ Why one search lists several providers for the same flight: [flight aggregator A
       - `aircraft` (string, optional): Aircraft name when the carrier publishes one.
   - `bookingOptions` (array of objects, optional): Fares on this itinerary. Details expands each option with a booking link, bags, and cabin amenities.
     - `providerCode` (string, optional): IATA code of the selling airline or agency.
-    - `price` (number, optional): Displayed fare in the country’s native currency, per person unless noted.
+    - `price` (number, optional): Displayed fare in the country’s native currency, per person unless noted. Includes taxes and mandatory carrier fees; excludes optional extras such as bags (unless you sent `bags`), seat selection, and any payment or service fee the seller adds at checkout.
     - `currency` (string, optional): ISO 4217 code of that country’s native currency.
     - `formattedPrice` (string, optional): Same fare, already formatted for display.
-    - `totalPrice` (number, optional): Fare for the whole party.
+    - `totalPrice` (number, optional): Fare for the whole party, with the same inclusions as `price`: taxes and mandatory fees are in, optional extras are not.
     - `formattedTotalPrice` (string, optional): Whole-party fare, formatted.
     - `isDirect` (boolean, optional): True when this option is sold by the operating carrier.
     - `isFreeCancellation` (boolean, optional): True when the fare can be cancelled without a fee.
@@ -69,7 +69,7 @@ Why one search lists several providers for the same flight: [flight aggregator A
     - `max` (number, optional): Highest fare.
     - `average` (number, optional): Mean fare.
     - `currency` (string, optional): ISO 4217 code of the country’s native currency.
-  - `stops` (array of objects, optional): `value` is `0`, `1`, or `2`. Send it back as `maxStops`.
+  - `stops` (array of objects, optional): `value` is `0`, `1`, or `2` (`2` counts itineraries with two or more stops on a leg). Send it back as `maxStops`.
     - `value` (string or integer, optional): The value to send back on a new search. For airlines this is the IATA code; for cabins it is `economy` / `premiumEconomy` / `business` / `first`; for alliances it is `oneworld` / `skyteam` / `starAlliance`.
     - `label` (string, optional): Display name.
     - `minPrice` (number, optional): Cheapest fare in this bucket, or `null` if none.

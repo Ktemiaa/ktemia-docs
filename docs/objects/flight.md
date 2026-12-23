@@ -26,10 +26,10 @@ A flight is one way of making the trip you searched. `legs` follows the trip: on
     - `aircraft` (string, optional): Aircraft name when the carrier publishes one.
 - `bookingOptions` (array of objects, optional): Fares on this itinerary. Details expands each option with a booking link, bags, and cabin amenities.
   - `providerCode` (string, optional): IATA code of the selling airline or agency.
-  - `price` (number, optional): Displayed fare in the country’s native currency, per person unless noted.
+  - `price` (number, optional): Displayed fare in the country’s native currency, per person unless noted. Includes taxes and mandatory carrier fees; excludes optional extras such as bags (unless you sent `bags`), seat selection, and any payment or service fee the seller adds at checkout.
   - `currency` (string, optional): ISO 4217 code of that country’s native currency.
   - `formattedPrice` (string, optional): Same fare, already formatted for display.
-  - `totalPrice` (number, optional): Fare for the whole party.
+  - `totalPrice` (number, optional): Fare for the whole party, with the same inclusions as `price`: taxes and mandatory fees are in, optional extras are not.
   - `formattedTotalPrice` (string, optional): Whole-party fare, formatted.
   - `isDirect` (boolean, optional): True when this option is sold by the operating carrier.
   - `isFreeCancellation` (boolean, optional): True when the fare can be cancelled without a fee.

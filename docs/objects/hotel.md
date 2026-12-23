@@ -15,6 +15,14 @@ A hotel is one property you can book for the dates you searched. `bestOption` is
 - `propertyType` (object, optional): What kind of stay this is.
   - `code` (string, optional): Type code, for example `hotel`.
   - `name` (string, optional): Display name, for example `Hotel`.
+- `rental` (object, optional): Bedrooms, beds, baths, guests, and size of a home such as an apartment, house, condo, or villa. `null` for hotels, and for homes that publish none of these. Cleaning fees are not listed separately: they are inside the taxes and fees in `totalPrice`.
+  - `bedrooms` (integer, optional): Bedrooms. `null` when the listing does not say.
+  - `beds` (integer, optional): Beds. `null` when the listing does not say.
+  - `baths` (integer, optional): Bathrooms. `null` when the listing does not say.
+  - `maxGuests` (integer, optional): Most guests the home sleeps. `null` when the listing does not say.
+  - `size` (object, optional): Floor area. `null` when the listing does not give one.
+    - `value` (integer, optional): Area, for example `54`.
+    - `unit` (string, optional): `sqm` or `sqft`, as the listing publishes it.
 - `stars` (number, optional): Star rating. `0` means the property is unrated, not zero stars.
 - `usesStarRating` (boolean, optional): True when `stars` is a star class rather than an unrated property.
 - `rating` (object, optional): Guest score.
@@ -29,6 +37,8 @@ A hotel is one property you can book for the dates you searched. `bestOption` is
   - `lat` (number, optional): Latitude.
   - `lng` (number, optional): Longitude.
 - `phone` (string, optional): Phone number when the property publishes one.
+- `website` (string, optional): The property’s own website, for example `https://www.vintryandmercer.com/`. `null` when none is published.
+- `brand` (string, optional): Chain or collection the property belongs to, for example `Small Luxury`. `null` for independents.
 - `image` (string, optional): Representative image URL.
 - `imageCount` (integer, optional): How many images details can return.
 - `amenities` (array of strings, optional): Amenity names. The ids you can filter on are in `availableFilters.amenities`.
@@ -54,6 +64,7 @@ A hotel is one property you can book for the dates you searched. `bestOption` is
   - `amount` (number, optional): Numeric amount in the country’s native currency.
   - `currency` (string, optional): ISO 4217 code of that country’s native currency.
   - `formatted` (string, optional): Same amount, already formatted for display.
+- `savingsPercent` (integer, optional): How far the cheapest seller undercuts the others, in percent. `null` when no seller is cheaper.
 - `viewRank` (integer, optional): Position of this hotel in the current sort, starting at 0.
 
 ## Example

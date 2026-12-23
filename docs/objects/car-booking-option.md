@@ -23,7 +23,7 @@ Results include a short form of this object - price, provider, payment type. Det
   - `amount` (number, optional): Numeric amount in the country’s native currency.
   - `currency` (string, optional): ISO 4217 code of that country’s native currency.
   - `formatted` (string, optional): Same amount, already formatted for display.
-- `totalPrice` (object, optional): Total for the hire.
+- `totalPrice` (object, optional): Total for the hire, taxes included. Fees in `knownFees` with `included: false` are on top.
   - `amount` (number, optional): Numeric amount in the country’s native currency.
   - `currency` (string, optional): ISO 4217 code of that country’s native currency.
   - `formatted` (string, optional): Same amount, already formatted for display.
@@ -41,8 +41,19 @@ Results include a short form of this object - price, provider, payment type. Det
 - `mileage` (object, optional): Mileage allowance.
 - `fuel` (object, optional): Fuel policy.
 - `insurance` (array of objects, optional): Insurance extras when the seller lists them.
-- `extras` (object, optional): Flags such as contactless pickup or a free additional driver.
-- `knownFees` (array of objects, optional): Fees that are not in the total, such as a security deposit.
+- `extras` (object, optional): Flags from the seller.
+  - `contactless` (boolean, optional): Contactless pickup.
+  - `enhancedCleaning` (boolean, optional): The seller states an enhanced cleaning policy.
+  - `freeAdditionalDriver` (boolean, optional): A second driver costs nothing extra.
+  - `hiddenCharges` (boolean, optional): The seller flags charges that are not shown in the price up front.
+- `knownFees` (array of objects, optional): Charges the seller names separately, such as a security deposit. Some are in `totalPrice` and some are not; `included` says which.
+  - `type` (string, optional): What the fee is for, for example `securityDeposit`.
+  - `status` (string, optional): How the seller states it, for example `amountKnown` or `notIncluded`.
+  - `amount` (object, optional): The fee, when the seller gives a figure.
+    - `amount` (number, optional): Numeric amount in the country’s native currency.
+    - `currency` (string, optional): ISO 4217 code of that country’s native currency.
+    - `formatted` (string, optional): Same amount, already formatted for display.
+  - `included` (boolean, optional): `true` when the fee is already in `totalPrice`; `false` when it is paid on top.
 - `vehicle` (object, optional): The vehicle this seller is quoting.
   - `name` (string, optional): Vehicle name as listed, for example `Nissan Versa`.
   - `class` (string, optional): Display class, for example `Compact` or `Intermediate SUV`.

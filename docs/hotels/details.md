@@ -28,6 +28,8 @@ Every option quotes two amounts: `price` is the stay **before taxes**, and `tota
 
 Sort order and `bestOption` both use `price`, because that is what the upstream ranks by. Show `totalPrice` to a traveller deciding what to pay, and set `taxEstimated` expectations: when it is `true` the tax portion is the seller’s estimate, so the final figure can move slightly at checkout.
 
+For homes such as apartments and villas, cleaning and property fees are inside `totalPrice` with the taxes; they are not listed on their own. Charges a property collects itself on arrival, such as a resort fee or a city tax, can be left out of `totalPrice`, so the seller’s page is the final word on what is paid at the property.
+
 `reviews.recent` is up to five of the newest guest reviews, on the same 0–10 scale as the hotel score. Page through the rest with [Hotel reviews](https://www.ktemia.com/docs/api/hotels/reviews/).
 
 ## Query parameters
@@ -44,15 +46,26 @@ Sort order and `bestOption` both use `price`, because that is what the upstream 
   - `propertyType` (object, optional): What kind of stay this is.
     - `code` (string, optional): Type code, for example `hotel`.
     - `name` (string, optional): Display name, for example `Hotel`.
+  - `rental` (object, optional): Bedrooms, beds, baths, guests, and size of a home. `null` for hotels, and for homes that publish none of these.
+    - `bedrooms` (integer, optional): Bedrooms. `null` when the listing does not say.
+    - `beds` (integer, optional): Beds. `null` when the listing does not say.
+    - `baths` (integer, optional): Bathrooms. `null` when the listing does not say.
+    - `maxGuests` (integer, optional): Most guests the home sleeps. `null` when the listing does not say.
+    - `size` (object, optional): Floor area. `null` when the listing does not give one.
+      - `value` (integer, optional): Area, for example `54`.
+      - `unit` (string, optional): `sqm` or `sqft`, as the listing publishes it.
   - `stars` (number, optional): Star rating. `0` means the property is unrated.
   - `usesStarRating` (boolean, optional): True when `stars` is a star class.
   - `phone` (string, optional): Phone number when the property publishes one.
+  - `website` (string, optional): The property’s own website. `null` when none is published.
+  - `brand` (string, optional): Chain or collection, for example `Small Luxury`. `null` for independents.
   - `rating` (object, optional): Guest score.
     - `score` (number, optional): Guest score on a 0–10 scale.
     - `label` (string, optional): Short label for the score, for example `Very good`.
     - `reviewCount` (integer, optional): How many reviews the score is based on.
   - `amenities` (array of objects, optional): Amenities, each with `code` and `name`. The `code` is what `amenities` on a new search accepts.
   - `badges` (array of objects, optional): Highlights. Each has `type` and `label`.
+  - `highlight` (string, optional): One line on what guests and the area are known for, for example `Near boardwalk, helpful staff`.
 - `location` (object, optional): Where the property is.
   - `city` (string, optional): City.
   - `neighborhood` (string, optional): Neighbourhood when the property publishes one.
@@ -65,13 +78,16 @@ Sort order and `bestOption` both use `price`, because that is what the upstream 
   - `amount` (number, optional): Numeric amount in the country’s native currency.
   - `currency` (string, optional): ISO 4217 code of that country’s native currency.
   - `formatted` (string, optional): Same amount, already formatted for display.
+- `savingsPercent` (integer, optional): How far the cheapest seller undercuts the others, in percent. `null` when no seller is cheaper.
 - `bookingOptions` (array of objects, optional): Every seller for this stay, each with a booking link.
   - `provider` (string, optional): Seller name.
+  - `providerCode` (string, optional): The seller’s own code, stable across calls where the display name is translated.
+  - `logo` (string, optional): The seller’s logo, 166×62 on a transparent background. `null` when the seller has no mark.
   - `price` (object, optional): Stay price **before taxes**. Compare this with a seller that advertises pre-tax rates.
     - `amount` (number, optional): Numeric amount in the country’s native currency.
     - `currency` (string, optional): ISO 4217 code of that country’s native currency.
     - `formatted` (string, optional): Same amount, already formatted for display.
-  - `totalPrice` (object, optional): Stay price **including taxes**. This is what the stay actually costs.
+  - `totalPrice` (object, optional): Stay price **including taxes**. This is what the stay costs through the seller; fees a property collects itself on arrival, such as a resort fee or city tax, can be on top.
     - `amount` (number, optional): Numeric amount in the country’s native currency.
     - `currency` (string, optional): ISO 4217 code of that country’s native currency.
     - `formatted` (string, optional): Same amount, already formatted for display.
@@ -93,12 +109,9 @@ Sort order and `bestOption` both use `price`, because that is what the upstream 
     - `score` (number, optional): Score on a 0–10 scale, the same scale as `rating.score` on a hotel.
     - `label` (string, optional): Short label for the score, for example `Excellent`.
     - `date` (string, optional): Month of the stay, `YYYY-MM`.
-    - `author` (string, optional): Reviewer name, or a generic label when the site withholds it.
     - `positive` (string, optional): What the guest liked.
     - `negative` (string, optional): What the guest disliked.
     - `comment` (string, optional): A single comment when the review is not split into positive and negative.
-    - `source` (string, optional): Site the review was written on, for example `Booking.com`.
-    - `url` (string, optional): That review on the source site. `null` when the source did not publish a link.
 
 ## Example: London stay
 
@@ -268,36 +281,27 @@ Response:
         "score": 10,
         "label": "Excellent",
         "date": "2026-11",
-        "author": "Debbie",
         "positive": "I've stayed here before and it is genuinely excellent. The staff are very attentive, rooms very well appointed and overall there is attention to detail and little things to make the stay special. Highly recommend.",
         "negative": "Nothing!",
-        "comment": null,
-        "source": "Booking.com",
-        "url": "https://www.booking.com/hotel/gb/vintry-amp-mercer.en.html?…"
+        "comment": null
       },
       {
         "id": "F_i_-qEBi1K4SmDc6wQD",
         "score": 10,
         "label": "Excellent",
         "date": "2026-11",
-        "author": "Justine",
         "positive": "Boutique and perfect. Great location, exceptional staff, comfortable bed and facilities. Very cool bar in the basement too",
         "negative": null,
-        "comment": null,
-        "source": "Booking.com",
-        "url": "https://www.booking.com/hotel/gb/vintry-amp-mercer.en.html?…"
+        "comment": null
       },
       {
         "id": "GPi_-qEBi1K4SmDc6wQD",
         "score": 9,
         "label": "Excellent",
         "date": "2026-11",
-        "author": "Sarah",
         "positive": "Wonderful hotel lovely staff and restaurants options excellent",
         "negative": "Bit far out",
-        "comment": null,
-        "source": "Booking.com",
-        "url": "https://www.booking.com/hotel/gb/vintry-amp-mercer.en.html?…"
+        "comment": null
       }
     ]
   }

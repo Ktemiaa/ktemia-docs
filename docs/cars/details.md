@@ -14,6 +14,14 @@ Expand one car into every seller, each with a booking link.
 
 Query parameters are `token` and `resultId`. You do not send the location, dates, or sort again. This call usually answers in 2–5 seconds and includes a booking link for each seller that resolved.
 
+## What the price includes
+
+`totalPrice` is the seller’s total for the whole hire, with taxes and the charges the seller builds in. `perDay` is that total spread over the rental days.
+
+`knownFees` lists the charges the seller names separately, such as a security deposit. Each one says whether it is in `totalPrice` (`included`), and its `amount` when the seller gives one. A fee with `included: false` is paid on top, usually at the counter.
+
+Check `paymentType` too: with `PAY_AT_PICKUP` nothing is charged at booking and the counter takes payment. Optional extras such as insurance upgrades, a child seat, or extra drivers are not in the price. `extras.hiddenCharges` is `true` when the seller itself flags charges it does not show up front.
+
 ## The booking link
 
 `bookingOptions[].providerUrl` is a Ktemia link that opens the seller’s own booking page for this hire. Send the traveller to it unchanged: it resolves the seller at the moment of the click and answers a `302` to their site, with the hire filled in.
@@ -79,7 +87,7 @@ Why details hands off to the seller instead of booking: [GDS vs booking engine v
     - `amount` (number, optional): Numeric amount in the country’s native currency.
     - `currency` (string, optional): ISO 4217 code of that country’s native currency.
     - `formatted` (string, optional): Same amount, already formatted for display.
-  - `totalPrice` (object, optional): Total for the hire.
+  - `totalPrice` (object, optional): Total for the hire, taxes included. Fees in `knownFees` with `included: false` are on top.
     - `amount` (number, optional): Numeric amount in the country’s native currency.
     - `currency` (string, optional): ISO 4217 code of that country’s native currency.
     - `formatted` (string, optional): Same amount, already formatted for display.
@@ -97,8 +105,19 @@ Why details hands off to the seller instead of booking: [GDS vs booking engine v
   - `mileage` (object, optional): Mileage allowance.
   - `fuel` (object, optional): Fuel policy.
   - `insurance` (array of objects, optional): Insurance extras when the seller lists them.
-  - `extras` (object, optional): Flags such as contactless pickup or a free additional driver.
-  - `knownFees` (array of objects, optional): Fees that are not in the total, such as a security deposit.
+  - `extras` (object, optional): Flags from the seller.
+    - `contactless` (boolean, optional): Contactless pickup.
+    - `enhancedCleaning` (boolean, optional): The seller states an enhanced cleaning policy.
+    - `freeAdditionalDriver` (boolean, optional): A second driver costs nothing extra.
+    - `hiddenCharges` (boolean, optional): The seller flags charges that are not shown in the price up front.
+  - `knownFees` (array of objects, optional): Charges the seller names separately, such as a security deposit. Some are in `totalPrice` and some are not; `included` says which.
+    - `type` (string, optional): What the fee is for, for example `securityDeposit`.
+    - `status` (string, optional): How the seller states it, for example `amountKnown` or `notIncluded`.
+    - `amount` (object, optional): The fee, when the seller gives a figure.
+      - `amount` (number, optional): Numeric amount in the country’s native currency.
+      - `currency` (string, optional): ISO 4217 code of that country’s native currency.
+      - `formatted` (string, optional): Same amount, already formatted for display.
+    - `included` (boolean, optional): `true` when the fee is already in `totalPrice`; `false` when it is paid on top.
   - `vehicle` (object, optional): The vehicle this seller is quoting.
     - `name` (string, optional): Vehicle name as listed, for example `Nissan Versa`.
     - `class` (string, optional): Display class, for example `Compact` or `Intermediate SUV`.

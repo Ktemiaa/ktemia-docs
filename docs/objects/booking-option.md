@@ -12,10 +12,10 @@ Results include a short form of this object - price, provider, flags. Details li
 - `providerCode` (string, optional): IATA code of the seller.
 - `providerUrl` (string, optional): Link that opens the seller’s own booking page for this fare. Send the traveller to it unchanged; it redirects to the seller. Valid for one hour.
 - `providerDomain` (string, optional): Host the seller books on, for example `www.jetblue.com`. `null` when it is not known before the link is opened.
-- `price` (number, optional): Per-person fare in the country’s native currency.
+- `price` (number, optional): Per-person fare in the country’s native currency. Includes taxes and mandatory carrier fees; see `bagFees` for bags.
 - `currency` (string, optional): ISO 4217 code of that country’s native currency.
 - `formattedPrice` (string, optional): Per-person fare, formatted.
-- `totalPrice` (number, optional): Fare for the whole party.
+- `totalPrice` (number, optional): Fare for the whole party, taxes and mandatory fees included. Optional extras and any seller checkout fee are not.
 - `formattedTotalPrice` (string, optional): Whole-party fare, formatted.
 - `bagFees` (object, optional): Carry-on and checked-bag policy for this fare.
   - `carryOn` (object, optional): Carry-on policy for this fare.

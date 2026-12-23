@@ -65,10 +65,11 @@ What a flight search API does, and what it does not: [flight search API](https:/
   - `adults` (integer, optional): Ages 12 and over. Defaults to 1. Each count is 0–9, and all counts together must be at least 1 and at most 9. Count seniors, students and youths here.
   - `children` (integer, optional): Ages 2–11. Defaults to 0. Count an infant in their own seat here.
   - `infantsOnLap` (integer, optional): Under 2, on an adult’s lap. Defaults to 0. Cannot be higher than adults.
-- `maxStops` (integer, optional): How many stops to allow. Omit it to allow any number of stops.
-  - `0` - Nonstop only.
-  - `1` - At most one stop.
-  - `2` - At most two stops.
+- `maxStops` (integer, optional): Most stops allowed on each leg, counted per leg: on a round trip with `maxStops: 1`, the outbound and the return each have at most one stop. Omit it to allow any number of stops.
+  - `0` - Nonstop only, every leg.
+  - `1` - At most one stop on each leg.
+  - `2` - At most two stops on each leg.
+  - `3` - At most three stops on each leg.
 - `airlines` (array of strings, optional): IATA airline codes to keep, 2 characters each, for example ["B6", "DL"]. Look a name up with [Search airlines](https://www.ktemia.com/docs/api/flights/airlines/) and send `code`. Send 1 to 20 codes. Every itinerary in the results uses only these airlines. Omit it to allow any airline.
 - `alliances` (array of strings, optional): Alliances to keep. Send one or more. Every itinerary in the results belongs to one of them.
   - `oneworld` - oneworld carriers only.

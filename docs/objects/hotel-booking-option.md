@@ -12,11 +12,13 @@ Results include a short form of this object on `bestOption` - price, provider, a
 ## Attributes
 
 - `provider` (string, optional): Seller name.
+- `providerCode` (string, optional): The seller’s own code, stable across calls where the display name is translated.
+- `logo` (string, optional): The seller’s logo, 166×62 on a transparent background. `null` when the seller has no mark.
 - `price` (object, optional): Stay price **before taxes**. Compare this with a seller that advertises pre-tax rates.
   - `amount` (number, optional): Numeric amount in the country’s native currency.
   - `currency` (string, optional): ISO 4217 code of that country’s native currency.
   - `formatted` (string, optional): Same amount, already formatted for display.
-- `totalPrice` (object, optional): Stay price **including taxes**. This is what the stay actually costs.
+- `totalPrice` (object, optional): Stay price **including taxes**. This is what the stay costs through the seller; fees a property collects itself on arrival, such as a resort fee or city tax, can be on top.
   - `amount` (number, optional): Numeric amount in the country’s native currency.
   - `currency` (string, optional): ISO 4217 code of that country’s native currency.
   - `formatted` (string, optional): Same amount, already formatted for display.

@@ -16,7 +16,7 @@ This call needs a hotel id and no search token. The id is `id` on a result, or `
 
 ## Filters
 
-`sortBy` is `recent`, `oldest`, `highestScore`, or `lowestScore`. `travelerTypes` is a comma-separated list of `families`, `couples`, `solo`, `friends`, and `business`. `months` is a comma-separated list of month numbers, `1` through `12`. `sources` is `booking`, `agoda`, `priceline`, or a mix. `search` keeps reviews that mention the text.
+`sortBy` is `recent`, `oldest`, `highestScore`, or `lowestScore`. `travelerTypes` is a comma-separated list of `families`, `couples`, `solo`, `friends`, and `business`. `months` is a comma-separated list of month numbers, `1` through `12`. `search` keeps reviews that mention the text.
 
 An unknown hotel id returns `200` with `totalReviews: 0` and an empty `reviews` list. A non-numeric id, a bad sort, or a month outside 1–12 returns `400` and names the parameter. If the review service itself fails, the response is `502 REVIEWS_UNAVAILABLE`.
 
@@ -35,10 +35,6 @@ An unknown hotel id returns `200` with `totalReviews: 0` and an empty `reviews` 
   - `friends` - Friends.
   - `business` - Business travellers.
 - `months` (string, optional): Comma-separated months of the stay, `1` through `12`. `10,11` is October and November. Month names are rejected.
-- `sources` (string, optional): Comma-separated sites to read reviews from. Omit it to read all three.
-  - `booking` - Booking.com.
-  - `agoda` - Agoda.
-  - `priceline` - Priceline.
 - `search` (string, optional): Only reviews that mention this text. Up to 100 characters.
 - `page` (integer, optional): 1-based page. Each page has 10 reviews. Defaults to 1.
 
@@ -53,12 +49,9 @@ An unknown hotel id returns `200` with `totalReviews: 0` and an empty `reviews` 
   - `score` (number, optional): Score on a 0–10 scale, the same scale as `rating.score` on a hotel.
   - `label` (string, optional): Short label for the score, for example `Excellent`.
   - `date` (string, optional): Month of the stay, `YYYY-MM`.
-  - `author` (string, optional): Reviewer name, or a generic label when the site withholds it.
   - `positive` (string, optional): What the guest liked.
   - `negative` (string, optional): What the guest disliked.
   - `comment` (string, optional): A single comment when the review is not split into positive and negative.
-  - `source` (string, optional): Site the review was written on, for example `Booking.com`.
-  - `url` (string, optional): That review on the source site. `null` when the source did not publish a link.
 
 ## Example: Recent reviews
 
@@ -87,36 +80,27 @@ Response:
       "score": 10,
       "label": "Excellent",
       "date": "2026-11",
-      "author": "Debbie",
       "positive": "I've stayed here before and it is genuinely excellent. The staff are very attentive, rooms very well appointed and overall there is attention to detail and little things to make the stay special. Highly recommend.",
       "negative": "Nothing!",
-      "comment": null,
-      "source": "Booking.com",
-      "url": "https://www.booking.com/hotel/gb/vintry-amp-mercer.en.html?…"
+      "comment": null
     },
     {
       "id": "F_i_-qEBi1K4SmDc6wQD",
       "score": 10,
       "label": "Excellent",
       "date": "2026-11",
-      "author": "Justine",
       "positive": "Boutique and perfect. Great location, exceptional staff, comfortable bed and facilities. Very cool bar in the basement too",
       "negative": null,
-      "comment": null,
-      "source": "Booking.com",
-      "url": "https://www.booking.com/hotel/gb/vintry-amp-mercer.en.html?…"
+      "comment": null
     },
     {
       "id": "GPi_-qEBi1K4SmDc6wQD",
       "score": 9,
       "label": "Excellent",
       "date": "2026-11",
-      "author": "Sarah",
       "positive": "Wonderful hotel lovely staff and restaurants options excellent",
       "negative": "Bit far out",
-      "comment": null,
-      "source": "Booking.com",
-      "url": "https://www.booking.com/hotel/gb/vintry-amp-mercer.en.html?…"
+      "comment": null
     }
   ]
 }

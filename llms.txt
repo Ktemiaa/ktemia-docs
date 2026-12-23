@@ -37,7 +37,7 @@ Each offer names the provider and the price, so you can show a person the choice
 
 To get data from one provider only, filter the search: `airlines` on flights, `providers` on hotels and cars, and `agencies` on cars. [Providers](https://www.ktemia.com/providers/) lists every airline, booking site, and rental company we have seen, with the id to send.
 
-Look up an airport or city code with [Search airports](https://www.ktemia.com/docs/api/flights/airports/), and an airline code with [Search airlines](https://www.ktemia.com/docs/api/flights/airlines/). Then start a flight search at [Search flights](https://www.ktemia.com/docs/api/flights/search/). For a car hire, look up a place with [Search locations](https://www.ktemia.com/docs/api/cars/locations/), then start at [Search cars](https://www.ktemia.com/docs/api/cars/search/). For a stay, look up a place with [Search locations](https://www.ktemia.com/docs/api/hotels/locations/), then start at [Search hotels](https://www.ktemia.com/docs/api/hotels/search/). Authentication, errors, and pagination are the sections below. They apply to every call.
+Look up an airport or city code with [Search airports](https://www.ktemia.com/docs/api/flights/airports/), and an airline code with [Search airlines](https://www.ktemia.com/docs/api/flights/airlines/). Then start a flight search at [Search flights](https://www.ktemia.com/docs/api/flights/search/). For a car hire, look up a place with [Search locations](https://www.ktemia.com/docs/api/cars/locations/), then start at [Search cars](https://www.ktemia.com/docs/api/cars/search/). For a stay, look up a place with [Search hotels and locations](https://www.ktemia.com/docs/api/hotels/locations/), then start at [Search hotels](https://www.ktemia.com/docs/api/hotels/search/). To follow one property instead of searching a city, start at [Price one property](https://www.ktemia.com/docs/api/hotels/price/). Authentication, errors, and pagination are the sections below. They apply to every call.
 
 ## Read more
 
@@ -173,6 +173,14 @@ Every page of the docs. Append `.md` to a URL (without the trailing slash) for t
 - [List results](https://www.ktemia.com/docs/api/hotels/results/): Hotel API results in Python, JavaScript, Go, Ruby, Java, and PHP. Fetch a page of up to 30 hotels, a nextToken, and an exact total. cURL included.
 - [Retrieve hotel details](https://www.ktemia.com/docs/api/hotels/details/): Hotel API details in Python, JavaScript, Go, Ruby, Java, and PHP. Expand one hotel into every seller, with a URL that opens that booking site. cURL included.
 - [Hotel reviews](https://www.ktemia.com/docs/api/hotels/reviews/): Hotel reviews API in Python, JavaScript, Go, Ruby, Java, and PHP. Page guest reviews for one hotel by date, score, traveller, month, or source. cURL included.
+- [Price one property](https://www.ktemia.com/docs/api/hotels/price/): Hotel price API in Python, JavaScript, Go, Ruby, Java, and PHP. Price one property for one stay without running a search, with every seller listed. cURL included.
+- [Track a price](https://www.ktemia.com/docs/api/hotels/monitors/create/): Hotel price monitoring API in Python, JavaScript, Go, Ruby, Java, and PHP. Follow one property for one stay, re-priced on a schedule, with a history to chart or export. cURL included.
+- [List monitors](https://www.ktemia.com/docs/api/hotels/monitors/list/): List every hotel price monitor on your account in Python, JavaScript, Go, Ruby, Java, and PHP, with plan allowances and what is left. cURL included.
+- [Retrieve a monitor](https://www.ktemia.com/docs/api/hotels/monitors/get/): Read one hotel price monitor in Python, JavaScript, Go, Ruby, Java, and PHP: its stay, its schedule, and what the price has done. cURL included.
+- [Price history](https://www.ktemia.com/docs/api/hotels/monitors/history/): Hotel price history API in Python, JavaScript, Go, Ruby, Java, and PHP. Every recorded price for one stay, as JSON or CSV, ready to chart. cURL included.
+- [Check now](https://www.ktemia.com/docs/api/hotels/monitors/check/): Re-price a monitored hotel stay on demand in Python, JavaScript, Go, Ruby, Java, and PHP, and add the result to its history. cURL included.
+- [Update a monitor](https://www.ktemia.com/docs/api/hotels/monitors/update/): Update a hotel price monitor in Python, JavaScript, Go, Ruby, Java, and PHP: pause it, rename it, re-schedule it, or set a target price. cURL included.
+- [Delete a monitor](https://www.ktemia.com/docs/api/hotels/monitors/delete/): Delete a hotel price monitor and its history in Python, JavaScript, Go, Ruby, Java, and PHP. cURL included.
 
 ### Cars
 
@@ -187,6 +195,7 @@ Every page of the docs. Append `.md` to a URL (without the trailing slash) for t
 - [The Booking option object](https://www.ktemia.com/docs/api/objects/booking-option/): A fare on an itinerary, with bags, amenities, and a booking link.
 - [The Car object](https://www.ktemia.com/docs/api/objects/car/): One vehicle: the car, the desk, and the sellers on it.
 - [The Car booking option object](https://www.ktemia.com/docs/api/objects/car-booking-option/): A seller for a car, with terms and a link to their booking page.
+- [The Price monitor object](https://www.ktemia.com/docs/api/objects/price-monitor/): One followed stay: its schedule, its alerts, and what the price has done.
 - [The Hotel object](https://www.ktemia.com/docs/api/objects/hotel/): One property: the stay, the place, and the cheapest seller.
 - [The Hotel booking option object](https://www.ktemia.com/docs/api/objects/hotel-booking-option/): A seller for a stay, with a link to their booking page.
 - [The Hotel review object](https://www.ktemia.com/docs/api/objects/hotel-review/): One guest review, scored on the same 0–10 scale as the hotel.
